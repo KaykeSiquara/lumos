@@ -1,0 +1,49 @@
+{
+  "name": "lumos",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@kaykesiquara/s-system": "github:KaykeSiquara/s-system",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^4.7.0",
+    "axe-core": "^4.14.1",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "jsdom": "^25.0.1",
+    "typescript": "^5",
+    "vitest": "^3.2.7"
+  },
+  "allowScripts": {
+    "github:KaykeSiquara/react-keyboard-primitives#f41f8c10fe72e4d5a90bc4cce15a3c7e0aa6f42d": true,
+    "esbuild@0.28.2": true,
+    "github:KaykeSiquara/s-system#a485d9ae201ff10791b203c6f1c5fddaca6b204e": true
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

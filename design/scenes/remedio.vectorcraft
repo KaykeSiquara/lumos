@@ -1,0 +1,2444 @@
+{
+  "format": "vectorcraft",
+  "version": 4,
+  "generator": "VectorCraft 0.25.1",
+  "pdfCompatible": true,
+  "pdf": {
+    "mime": "application/pdf",
+    "blob": [
+      0,
+      59799
+    ]
+  },
+  "document": {
+    "version": 3,
+    "title": "Untitled-2",
+    "units": "Points",
+    "rulers": "artboard",
+    "color_mode": "Rgb",
+    "artboards": [
+      {
+        "id": 1,
+        "name": "Artboard 1",
+        "rect": {
+          "x0": 0.0,
+          "y0": 0.0,
+          "x1": 800.0,
+          "y1": 600.0
+        },
+        "show_center_mark": false,
+        "show_cross_hairs": false
+      }
+    ],
+    "layers": [
+      {
+        "id": 1,
+        "name": "Layer 1",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 0
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 2,
+              "name": "table",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9137255,
+                        "g": 0.89411765,
+                        "b": 0.85490197
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            0.0,
+                            0.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            800.0,
+                            0.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            800.0,
+                            600.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            0.0,
+                            600.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "rectangle",
+                  "w": 800.0,
+                  "h": 600.0,
+                  "radii": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "xf": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            {
+              "id": 3,
+              "name": "table edge",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.8666667,
+                        "g": 0.8392157,
+                        "b": 0.78431374
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            0.0,
+                            430.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            800.0,
+                            430.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            800.0,
+                            600.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            0.0,
+                            600.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "rectangle",
+                  "w": 800.0,
+                  "h": 170.0,
+                  "radii": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "xf": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    0.0,
+                    430.0
+                  ]
+                }
+              }
+            },
+            {
+              "id": 4,
+              "name": "shadow",
+              "opacity": 0.7,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.7490196,
+                        "g": 0.7137255,
+                        "b": 0.6509804
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ],
+                "effects": [
+                  {
+                    "id": "blur.gaussian",
+                    "params": {
+                      "radius": 12
+                    },
+                    "visible": true
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            215.0,
+                            490.0
+                          ],
+                          "in": [
+                            215.0,
+                            501.04569499661585
+                          ],
+                          "out": [
+                            215.0,
+                            478.95430500338415
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            425.0,
+                            470.0
+                          ],
+                          "in": [
+                            309.0202025355334,
+                            470.0
+                          ],
+                          "out": [
+                            540.9797974644666,
+                            470.0
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            635.0,
+                            490.0
+                          ],
+                          "in": [
+                            635.0,
+                            478.95430500338415
+                          ],
+                          "out": [
+                            635.0,
+                            501.04569499661585
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            425.0,
+                            510.0
+                          ],
+                          "in": [
+                            540.9797974644666,
+                            510.0
+                          ],
+                          "out": [
+                            309.0202025355334,
+                            510.0
+                          ],
+                          "kind": "Smooth"
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "ellipse",
+                  "w": 420.0,
+                  "h": 40.0,
+                  "pie": [
+                    0.0,
+                    360.0
+                  ],
+                  "xf": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    215.0,
+                    470.0
+                  ]
+                }
+              }
+            },
+            {
+              "id": 5,
+              "name": "box side",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.84705883,
+                        "g": 0.8666667,
+                        "b": 0.9019608
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            560.0,
+                            110.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            610.0,
+                            80.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            610.0,
+                            450.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            560.0,
+                            490.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 6,
+              "name": "box front",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.7882353,
+                        "g": 0.80784315,
+                        "b": 0.8392157
+                      }
+                    },
+                    "width": 1.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            220.0,
+                            110.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            560.0,
+                            110.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            560.0,
+                            490.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            220.0,
+                            490.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "rectangle",
+                  "w": 340.0,
+                  "h": 380.0,
+                  "radii": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "xf": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    220.0,
+                    110.0
+                  ]
+                }
+              }
+            },
+            {
+              "id": 7,
+              "name": "box top",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9490196,
+                        "g": 0.95686275,
+                        "b": 0.96862745
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.7882353,
+                        "g": 0.80784315,
+                        "b": 0.8392157
+                      }
+                    },
+                    "width": 1.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            220.0,
+                            110.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            270.0,
+                            80.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            610.0,
+                            80.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            560.0,
+                            110.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 8,
+              "name": "blue band",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.12156863,
+                        "g": 0.37254903,
+                        "b": 0.7490196
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            220.0,
+                            110.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            560.0,
+                            110.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            560.0,
+                            180.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            220.0,
+                            180.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "rectangle",
+                  "w": 340.0,
+                  "h": 70.0,
+                  "radii": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "xf": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    220.0,
+                    110.0
+                  ]
+                }
+              }
+            },
+            {
+              "id": 9,
+              "name": "red band",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.7764706,
+                        "g": 0.15686275,
+                        "b": 0.15686275
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            220.0,
+                            420.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            560.0,
+                            420.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            560.0,
+                            460.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            220.0,
+                            460.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "rectangle",
+                  "w": 340.0,
+                  "h": 40.0,
+                  "radii": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "xf": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    220.0,
+                    420.0
+                  ]
+                }
+              }
+            },
+            {
+              "id": 10,
+              "kind": {
+                "type": "text",
+                "kind": {
+                  "kind": "point"
+                },
+                "xf": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  240.0,
+                  155.0
+                ],
+                "runs": [
+                  {
+                    "text": "LaboratÃ³rio Aurora",
+                    "style": {
+                      "font_family": "Arial",
+                      "font_style": "Bold",
+                      "size": 20.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "solid",
+                        "color": {
+                          "model": "rgb",
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0
+                        }
+                      },
+                      "stroke": {
+                        "type": "none"
+                      },
+                      "stroke_width": 0.0,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  }
+                ],
+                "para": {
+                  "justify": "Left",
+                  "justify_auto": true,
+                  "left_indent": 0.0,
+                  "right_indent": 0.0,
+                  "first_line_indent": 0.0,
+                  "space_before": 0.0,
+                  "space_after": 0.0,
+                  "hyphenate": false,
+                  "mojikumi": "lineEndHalf",
+                  "burasagari": "standard",
+                  "korean_line_break_anywhere": false
+                }
+              }
+            },
+            {
+              "id": 11,
+              "kind": {
+                "type": "text",
+                "kind": {
+                  "kind": "point"
+                },
+                "xf": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  240.0,
+                  250.0
+                ],
+                "runs": [
+                  {
+                    "text": "Dipirona",
+                    "style": {
+                      "font_family": "Arial",
+                      "font_style": "Bold",
+                      "size": 46.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "solid",
+                        "color": {
+                          "model": "rgb",
+                          "r": 0.105882354,
+                          "g": 0.12156863,
+                          "b": 0.15294118
+                        }
+                      },
+                      "stroke": {
+                        "type": "none"
+                      },
+                      "stroke_width": 0.0,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  }
+                ],
+                "para": {
+                  "justify": "Left",
+                  "justify_auto": true,
+                  "left_indent": 0.0,
+                  "right_indent": 0.0,
+                  "first_line_indent": 0.0,
+                  "space_before": 0.0,
+                  "space_after": 0.0,
+                  "hyphenate": false,
+                  "mojikumi": "lineEndHalf",
+                  "burasagari": "standard",
+                  "korean_line_break_anywhere": false
+                }
+              }
+            },
+            {
+              "id": 12,
+              "kind": {
+                "type": "text",
+                "kind": {
+                  "kind": "point"
+                },
+                "xf": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  240.0,
+                  290.0
+                ],
+                "runs": [
+                  {
+                    "text": "SÃ³dica",
+                    "style": {
+                      "font_family": "Arial",
+                      "font_style": "Bold",
+                      "size": 46.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "solid",
+                        "color": {
+                          "model": "rgb",
+                          "r": 0.105882354,
+                          "g": 0.12156863,
+                          "b": 0.15294118
+                        }
+                      },
+                      "stroke": {
+                        "type": "none"
+                      },
+                      "stroke_width": 0.0,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  }
+                ],
+                "para": {
+                  "justify": "Left",
+                  "justify_auto": true,
+                  "left_indent": 0.0,
+                  "right_indent": 0.0,
+                  "first_line_indent": 0.0,
+                  "space_before": 0.0,
+                  "space_after": 0.0,
+                  "hyphenate": false,
+                  "mojikumi": "lineEndHalf",
+                  "burasagari": "standard",
+                  "korean_line_break_anywhere": false
+                }
+              }
+            },
+            {
+              "id": 13,
+              "kind": {
+                "type": "text",
+                "kind": {
+                  "kind": "point"
+                },
+                "xf": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  240.0,
+                  340.0
+                ],
+                "runs": [
+                  {
+                    "text": "500 mg",
+                    "style": {
+                      "font_family": "Arial",
+                      "font_style": "Bold",
+                      "size": 34.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "solid",
+                        "color": {
+                          "model": "rgb",
+                          "r": 0.12156863,
+                          "g": 0.37254903,
+                          "b": 0.7490196
+                        }
+                      },
+                      "stroke": {
+                        "type": "none"
+                      },
+                      "stroke_width": 0.0,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  }
+                ],
+                "para": {
+                  "justify": "Left",
+                  "justify_auto": true,
+                  "left_indent": 0.0,
+                  "right_indent": 0.0,
+                  "first_line_indent": 0.0,
+                  "space_before": 0.0,
+                  "space_after": 0.0,
+                  "hyphenate": false,
+                  "mojikumi": "lineEndHalf",
+                  "burasagari": "standard",
+                  "korean_line_break_anywhere": false
+                }
+              }
+            },
+            {
+              "id": 14,
+              "kind": {
+                "type": "text",
+                "kind": {
+                  "kind": "point"
+                },
+                "xf": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  240.0,
+                  385.0
+                ],
+                "runs": [
+                  {
+                    "text": "10 comprimidos Â· Uso oral Â· Uso adulto",
+                    "style": {
+                      "font_family": "Arial",
+                      "font_style": "Regular",
+                      "size": 15.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "solid",
+                        "color": {
+                          "model": "rgb",
+                          "r": 0.105882354,
+                          "g": 0.12156863,
+                          "b": 0.15294118
+                        }
+                      },
+                      "stroke": {
+                        "type": "none"
+                      },
+                      "stroke_width": 0.0,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  }
+                ],
+                "para": {
+                  "justify": "Left",
+                  "justify_auto": true,
+                  "left_indent": 0.0,
+                  "right_indent": 0.0,
+                  "first_line_indent": 0.0,
+                  "space_before": 0.0,
+                  "space_after": 0.0,
+                  "hyphenate": false,
+                  "mojikumi": "lineEndHalf",
+                  "burasagari": "standard",
+                  "korean_line_break_anywhere": false
+                }
+              }
+            },
+            {
+              "id": 15,
+              "kind": {
+                "type": "text",
+                "kind": {
+                  "kind": "point"
+                },
+                "xf": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  390.0,
+                  446.0
+                ],
+                "runs": [
+                  {
+                    "text": "VENDA SEM PRESCRIÃ‡ÃƒO MÃ‰DICA",
+                    "style": {
+                      "font_family": "Arial",
+                      "font_style": "Bold",
+                      "size": 14.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "solid",
+                        "color": {
+                          "model": "rgb",
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0
+                        }
+                      },
+                      "stroke": {
+                        "type": "none"
+                      },
+                      "stroke_width": 0.0,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  }
+                ],
+                "para": {
+                  "justify": "Center",
+                  "left_indent": 0.0,
+                  "right_indent": 0.0,
+                  "first_line_indent": 0.0,
+                  "space_before": 0.0,
+                  "space_after": 0.0,
+                  "hyphenate": false,
+                  "mojikumi": "lineEndHalf",
+                  "burasagari": "standard",
+                  "korean_line_break_anywhere": false
+                }
+              }
+            },
+            {
+              "id": 16,
+              "kind": {
+                "type": "text",
+                "kind": {
+                  "kind": "point"
+                },
+                "xf": [
+                  0.0,
+                  1.0,
+                  -1.0,
+                  0.0,
+                  575.0,
+                  300.0
+                ],
+                "runs": [
+                  {
+                    "text": "LOTE 24B117   FAB 08/2025   VAL 08/2027",
+                    "style": {
+                      "font_family": "Arial",
+                      "font_style": "Bold",
+                      "size": 11.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "solid",
+                        "color": {
+                          "model": "rgb",
+                          "r": 0.105882354,
+                          "g": 0.12156863,
+                          "b": 0.15294118
+                        }
+                      },
+                      "stroke": {
+                        "type": "none"
+                      },
+                      "stroke_width": 0.0,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  }
+                ],
+                "para": {
+                  "justify": "Center",
+                  "left_indent": 0.0,
+                  "right_indent": 0.0,
+                  "first_line_indent": 0.0,
+                  "space_before": 0.0,
+                  "space_after": 0.0,
+                  "hyphenate": false,
+                  "mojikumi": "lineEndHalf",
+                  "burasagari": "standard",
+                  "korean_line_break_anywhere": false
+                }
+              },
+              "bbox_angle": -90.0
+            }
+          ]
+        }
+      }
+    ],
+    "swatches": [
+      {
+        "name": "[None]",
+        "paint": {
+          "type": "none"
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Black",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.10980392,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.94509804,
+            "g": 0.3529412,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.96862745,
+            "g": 0.5764706,
+            "b": 0.11764706
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Amber",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9843137,
+            "g": 0.6901961,
+            "b": 0.23137255
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9882353,
+            "g": 0.93333334,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.8509804,
+            "g": 0.8784314,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Lime",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.7764706,
+            "b": 0.24705882
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.22352941,
+            "g": 0.70980394,
+            "b": 0.2901961
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Emerald",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.57254905,
+            "b": 0.27058825
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Teal",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.40784314,
+            "b": 0.21568628
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Aqua",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.13333334,
+            "g": 0.70980394,
+            "b": 0.4509804
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.6627451,
+            "b": 0.6156863
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.16078432,
+            "g": 0.67058825,
+            "b": 0.8862745
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Azure",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.44313726,
+            "b": 0.7372549
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Blue",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.18039216,
+            "g": 0.19215687,
+            "b": 0.57254905
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Indigo",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.105882354,
+            "g": 0.078431375,
+            "b": 0.39215687
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Violet",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4,
+            "g": 0.1764706,
+            "b": 0.5686275
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Purple",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.5764706,
+            "g": 0.15294118,
+            "b": 0.56078434
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Magenta",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.61960787,
+            "g": 0.0,
+            "b": 0.3647059
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rose",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.83137256,
+            "g": 0.078431375,
+            "b": 0.3529412
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Pink",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.11764706,
+            "b": 0.4745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Brown",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.78039217,
+            "g": 0.69803923,
+            "b": 0.6
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Tan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6,
+            "g": 0.5254902,
+            "b": 0.45882353
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Coffee",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4509804,
+            "g": 0.3882353,
+            "b": 0.34117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Chocolate",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3254902,
+            "g": 0.2784314,
+            "b": 0.25490198
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sand",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.7764706,
+            "g": 0.6117647,
+            "b": 0.42745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Copper",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6509804,
+            "g": 0.4862745,
+            "b": 0.32156864
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rust",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.38431373,
+            "b": 0.22352941
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Walnut",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.45882353,
+            "g": 0.29803923,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Espresso",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3764706,
+            "g": 0.21960784,
+            "b": 0.07450981
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Radial White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Radial",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sunset",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.83137256,
+                  "g": 0.078431375,
+                  "b": 0.3529412
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Ocean",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.16078432,
+                  "g": 0.67058825,
+                  "b": 0.8862745
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.18039216,
+                  "g": 0.19215687,
+                  "b": 0.57254905
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      }
+    ],
+    "swatch_groups": [
+      {
+        "name": "Grays",
+        "swatches": [
+          {
+            "name": "K=90",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.9
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=80",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.8
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=70",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.7
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=60",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.6
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=50",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.5
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=40",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.4
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=30",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.3
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=20",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.2
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=10",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.1
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      },
+      {
+        "name": "Brights",
+        "swatches": [
+          {
+            "name": "Bright Red",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.11372549,
+                "b": 0.14509805
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Yellow",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.9019608,
+                "b": 0.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Green",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.0,
+                "g": 0.9019608,
+                "b": 0.4627451
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Blue",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.16078432,
+                "g": 0.4745098,
+                "b": 1.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Violet",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.8352941,
+                "g": 0.0,
+                "b": 0.9764706
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      }
+    ],
+    "graphic_styles": [
+      {
+        "name": "Default Graphic Style",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 1,
+        "unit_box": true
+      },
+      {
+        "name": "Black Outline",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "none"
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 2,
+        "unit_box": true
+      },
+      {
+        "name": "Heavy Ink",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.105882354,
+                  "g": 0.078431375,
+                  "b": 0.39215687
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 4.0
+            }
+          ]
+        },
+        "id": 3,
+        "unit_box": true
+      },
+      {
+        "name": "Sunshine",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.94509804,
+                  "g": 0.3529412,
+                  "b": 0.14117648
+                }
+              },
+              "width": 2.0
+            }
+          ]
+        },
+        "id": 4,
+        "unit_box": true
+      }
+    ],
+    "symbols": [],
+    "guides": [],
+    "grid": {
+      "spacing": 72.0,
+      "subdivisions": 8
+    },
+    "raster_effects_ppi": 72.0,
+    "images": {},
+    "next_id": 17,
+    "metadata": {
+      "author": "",
+      "authorTitle": "",
+      "description": "",
+      "keywords": [],
+      "rating": 0,
+      "copyrightStatus": "unknown",
+      "copyrightNotice": "",
+      "copyrightUrl": "",
+      "created": 1796367604,
+      "modified": 1796367623
+    }
+  },
+  "images": {}
+}
+ VCBLOBS %PDF-1.7
+%€€€€
+
+1 0 obj
+<</Type/Pages/Count 1/Kids[11 0 R]>>
+endobj
+2 0 obj
+<</Type/ExtGState/ca 0.7/CA 0.7>>
+endobj
+3 0 obj
+<</ProcSet[/PDF/Text/ImageC/ImageB]/XObject<</x0 21 0 R>>>>
+endobj
+4 0 obj
+<</ProcSet[/PDF/Text/ImageC/ImageB]/ExtGState<</g0 2 0 R>>/XObject<</x0 19 0 R>>/Font<</f0 5 0 R/f1 8 0 R>>>>
+endobj
+5 0 obj
+<</Type/Font/Subtype/Type0/BaseFont/CVKWGD+Arial-BoldMT/Encoding/Identity-H/DescendantFonts[6 0 R]/ToUnicode 13 0 R>>
+endobj
+6 0 obj
+<</Type/Font/Subtype/CIDFontType2/BaseFont/CVKWGD+Arial-BoldMT/CIDSystemInfo<</Registry(Adobe)/Ordering(Identity)/Supplement 0>>/FontDescriptor 7 0 R/DW 0/CIDToGIDMap/Identity/W[0 0 750 1 1 610.83984 2 2 556.15234 3 4 610.83984 5 5 389.16016 6 6 333.0078 7 7 610.83984 8 9 277.83203 10 10 722.16797 11 11 610.83984 12 12 722.16797 13 14 610.83984 15 15 666.9922 16 16 610.83984 17 19 556.15234 20 20 889.16016 21 21 610.83984 22 23 666.9922 24 24 722.16797 25 25 833.0078 26 26 666.9922 27 28 722.16797 29 29 277.83203 30 31 722.16797 32 32 777.83203 33 33 666.9922 34 34 610.83984 35 36 556.15234 37 37 722.16797 38 39 556.15234 40 40 610.83984 41 41 556.15234 42 42 277.83203]>>
+endobj
+7 0 obj
+<</Type/FontDescriptor/FontName/CVKWGD+Arial-BoldMT/Flags 131076/FontBBox[-6.3476562 -210.44922 824.21875 902.83203]/ItalicAngle 0/Ascent 728.02734/Descent -210.44922/CapHeight 715.8203/StemV 168.6/CIDSet 12 0 R/FontFile2 14 0 R>>
+endobj
+8 0 obj
+<</Type/Font/Subtype/Type0/BaseFont/LIPXKJ+ArialMT/Encoding/Identity-H/DescendantFonts[9 0 R]/ToUnicode 16 0 R>>
+endobj
+9 0 obj
+<</Type/Font/Subtype/CIDFontType2/BaseFont/LIPXKJ+ArialMT/CIDSystemInfo<</Registry(Adobe)/Ordering(Identity)/Supplement 0>>/FontDescriptor 10 0 R/DW 0/CIDToGIDMap/Identity/W[0 0 750 1 2 556.15234 3 3 277.83203 4 4 500 5 5 556.15234 6 6 833.0078 7 7 556.15234 8 8 333.0078 9 9 222.16797 10 10 556.15234 11 11 500 12 12 333.0078 13 13 722.16797 14 14 556.15234 15 15 222.16797 16 16 556.15234 17 17 277.83203]>>
+endobj
+10 0 obj
+<</Type/FontDescriptor/FontName/LIPXKJ+ArialMT/Flags 131076/FontBBox[17.578125 -198.73047 768.5547 718.75]/ItalicAngle 0/Ascent 728.02734/Descent -210.44922/CapHeight 716.3086/StemV 95.4/CIDSet 15 0 R/FontFile2 17 0 R>>
+endobj
+11 0 obj
+<</Type/Page/Resources 4 0 R/MediaBox[0 0 800 600]/BleedBox[0 0 800 600]/TrimBox[0 0 800 600]/Parent 1 0 R/Contents 18 0 R>>
+endobj
+12 0 obj
+<</Length 14/Filter/FlateDecode>>
+stream
+xœûÿÿÿÿÿ îø
+endstream
+endobj
+13 0 obj
+<</Length 536/Type/CMap/Filter/FlateDecode/WMode 0>>
+stream
+xœm”Koâ0…÷ùw‘è‚‰í<hBj‘Xô¡RÍ¬C|a"9É‚?Ši«Ñ, ßÇ¹_rMüãm?ÔöÀóô§ wîíè—ÏuÅñÆ6ã…ÍğÂ¬Yß¢ı’:g›*w›i‡(w¦9šo9ÿKyâSk¾&*Ç~°—(?ÚáÌKšá€üL´Ól†v¸’¸‹âø»¾µfI2Šã­Ñ¥½LÃõQ<(ys¶Ùó@ÇÖhœè0ùFR‘n›!(ÿİ\êÎï¯ıÀ—9ZJ‘¥Ç.d%ï|jûÁ]iæ»#ÍGD^f×šÍnÃ~îÇ®;ó4$	ÊFûßd‚©/LI ş<”$¿>®‡Éïg«oBbÄÆjî»ºaW›G+!„XÓªªªj=9şÏÊÇæOí|º\ÓJˆ¬\{¥¼*$T
+¥ 2¨
+*÷jbTµğªJ¡îQ÷ õà•Pp~Oè’C•ˆ…ÄBİ=·P•W9üäô „(P'ÁW„øR8Hğ¥è)ß
+|Å
+|y¾,t_†Y$ø²Ğ|yp _g&_˜|’_ÜÁW"S/Ã{Pà+Q§À—ƒ]>ø)ğ¥!¾,ÄÀ—â=(ğ¥pWì
+|é=ø–-lÕ´vÓíúÜóftÍà/—_êiƒ[ÃŸ·´³İTå?şzßş)&õZıŞø9«
+endstream
+endobj
+14 0 obj
+<</Length 17599/Filter/FlateDecode>>
+stream
+xœì½	tTU¶7ş;çÜ[·æ)•š’P·RI%¡2‘T‘Üˆ`„„ÑD-I€0ˆBAâ‚­ØÎİ*qB•"A,ÛhÛÚ³t;¡İıÌ×b£¶yòºÑ¶•Tı×¹U	Aí^ß{k}ÿõ}kY¡îÙ÷Ì{8{ï³Ï½ #zÀ 4Í-)K_wiÀ¯´-¾²[Nüô™ó RHmK;—]q(Ï¶ĞŞ
+h¦,»üª¥Gï,[	˜=»¼£}É×¿:ú@Í5 *—/ïh·oÒ~Ôì³üŠî¿;mjØùêÅízË.àœ[\zEû†Nm^úmÀ9ŸWµ_Ñ1|7uSŒ@şË«×v'Æã`éQ^Ş¹¦£“5U>,=	Ø>coÒ#¡$–$#™²ßa)µkEjÊ?Â ŠØp1  Ì›Y/C†œ8-¾ŸMÊ¥)¤OI$€ñÑ.B¦ú}™B™@âøÈ7¾"qœ—ñ”~¬ä7õéÃÓx‡äıä+¸ğ%ñ	˜ÿ Ã^ãn80÷;ràÄ|Ì ñn%?N\™øçà‡x$ñ<¹>±NÜWñ%2ñAfa>æ£³Ñšø´Ø&cq¢oãm|àNÜ…Ÿk_B€×ã‡¨Aê/%Nc<nvˆÇtÏá&šÄâÄ
+ŒC6¶ÑPâíÄû¢âi"¦Ã•¸	÷{+q7Cœi„Õ‹/˜X…õØ†İø%±“fñ˜x2quâ4HC>Ú±“
+2“>.SïábÄÏ‰Gı./×&L¼Œt<OôäyI,o¾.ñpâYÄœƒYX€E¸/áø/ünNlÆtÌÅzüŒd™I>y›zè&º‰½bÔ!‚•X‡ˆ¢‡p/àmüƒø8H9Ÿ,"w¿Q#]B_g?fûÙ›‚äb<ºñ8à×ø^'"‘I)i&—‘Õä^ò ¤Qú)ı‡ n¾†Å`|0şubVâs¸áÅØˆÍ¸¢ûñ[¼…¿áïø‚XÉD²œ<L¢d|Ju4›6ÑNz}œ>Ãf±;ØKB…p®°Røğx³¸]j—â§wÅïŒ?ÿ]âùÄïÀ`†A4`®Ãíx/â¼…wñ'ü™Ë™H&“‹È¥d9YK¶’»È3ägäwäò7
+õ/›N¦Si]M×ĞMôzz'½‹>N_§¯Ó£ô=ú'úWú9Y6«d]ìae1v”ıE°
+A¡X˜ 4			±L,ÏçŠOŠ{Ä—Å“šÍM§æ#ézéFí¯‡ÇÿGñåñh¼?±Z´b#îÀCx{±‡ñKü¿Å»Ä)â ^â'y$DªIi$3É…äÒA®'[ÈÉ}äÇäò,ùÇJ4›†hKÛi½‘n¡? ûé~zˆş‚¾MÑ!ú9s± ±	l»ˆ]ÌV±.ÖÍ6±Ùì¶›½ÎŞ`'ØGlHĞ
+.aœ°NØ(Ü/<!ì~'^ ^!^!>"¾(ˆ¿O‹§5TãÕdjJ4—iÔüYÒH•R³t‹ô¦ôwm'É$ã‰—È£ë õÀ€qt7u›É€,"À‚;"[É\b'G-‹“åÄÌËÙ*–N=Bo©Q„(@»ÉaTŸa³†2ƒè#¤ƒÂOé9x‹´ğ[%ş’ú±Gb=B“s±ŸÖĞôò!yb%6à.²’¬Å2D&‘kIÙŒ7©“Í%7¢&ñˆÌ '±Š¥ã:a	.Å¿ıjüÇLÂ5$„îA+Æûä)|EÄÄ§pa>Ú!àV<Š›Àµ^oc3	Èåš×±Ÿh ©J3EØˆ“ø'>	Aá\ q"¾BxHø Q•("2_exİXóğ7|ˆwñTï.Átè‘2Ô¡a	®ÅÜ‘ˆ&HÜ¸*±¿"2¾"…ä+Ò‹·Ã%¨ÁÏñsÜwÉvôã<ü>ñ%À'ÄMrI‹²!ñJq‡¸[Ü/şDüf6àFü¿ÆŸqŠè‰Lãwøÿ Zr.<(Du˜ˆéhÁå´•½€zâE'Ş@>ªpn
+“µØ€ëq+Àãx¿ÅIb%—à'8F(q‘B²Ÿ-êĞˆùXˆµØEtäÒ:,Á8ŒÇ_ñ1“‰´…Pp=îÁà×ø#ş‚“H¨ó*$“ÉT²€,Æ?p!–+©D3Ù$ ³0•ı"‡Xq.É&á$Ú03²P-~@(
+ã³é
+öq"3z18‡t¡4cé¤	ñ9(Ä„	Qò{u÷ÓÄ¶>~9~…§p	áJiª°F¸IøZ9wş<¥vÊ95“'UO¬ª——M(-).*/ÈÏææ²ı²o\Vf†×ãv9Óiv›Õb6zVÒˆ£…Ómr4Ø‚éÓ‹ø} ]ÛÇd´Eåv9Úpv¨ÌÛµGå³k*írté7j*ÉšÊhMb•kPST(OÈÑßLÈ1rÑì–€ıÁÔ@«Rá™*¼C…MS­~Q¡,Os/Ÿ*GI›<-ÚpåòmÓÚ¦’}}} ¾C_Tˆ}zC} ŞPTˆ¨+Ğ¹¸¦ ®i“öQhME…Ó¢ŞÀÔiQO`*ŸA”åNk_mİ2mj†ßßZT%õ‹‹¢œµ„Ô*¨W‡‰jê£’:Œ¼‚cƒíò¾Âm·Æ¬XÔ2.	,i¿¤%ÊÚ[ù¶PÔ˜um<î>s[Tµ×·l[šÁ¶Ms¯ùí¶m[äèÀì–±¥~~mmuFinCÛ¶†¨Ò~ëô¢ÂÆ¹ò%-QzSkK”ÜÔZT(sL8VIü:ÓxNÛerT87°|ÛemírÔ»-Š9Wùû¼^å`bŞiò¶y-´6#ĞÚ>5sŸÛæ\ÕïQdÏÙ%E…û¬¶$a÷™-)ÀhtŒ–©ZCsF)KøŒ3¢J[T^,G1§%¥¹ù¥c"¶-˜áçŸVRTØ]2»eÚŠ¨®¾m›uÏçí£b®5 oûQÒúôìœöT&×ú98ÈådTÔ¢¤}†BÑñã¹ˆHõQÇ`Šz_QTxeŒV:­rŒVN“£hn‰’öÖI%î¢B¿Ÿ3x{LÁ¢¢B´gvKò^Æ¢Œ>(%¡Ö(mã%#%éóyIÏHÉhó¶€¿¨p?øN"=ªş³XiÓ–OŠç¿)îH–7Î4Î¾¨E¶­-EÛÆygİ%Ë'–¥ hZ}Ë )ˆf0µ4j¯¿d´2¿i1F…Ü¨«Q…zI”ÍnIf¹!jm›¼¶êışÙ&&iÇ4Š%NòVjr¦Yj–ÑI¡³ï'ŸuÖìŒÛXã¼¨¤ó.Ú¶MVYC ¡mÛ¶†€Ü°­m[{,Ñ³( [ÛÒ'èÛ:§µ04–8´=#ÚpkkÔÚ¶œL**ÜGqî¾ Ù:{ŸB¶Î½¨å ·Îké£„Ö·Ûº/‡lİrP5—ò\Éod~ƒFÒ8§¥jÕú G-Ôõ~qŒ@ÍKV:¨€`qŒ&ó¬É‚ê@
+(Ç„d‰2R[Àâ˜6™×“¬Ÿª­Åâ˜•—%€Z˜üp¥Q?¯e¬8¨k¬µˆ»\\ÆDˆ ƒ„s÷S×H1Z«¤AâzIˆx´1NÙ„D‰îõ‹šášYÖS53‡kP[3\c=]3\3¡ÔoóÛrı6?€Ó28­ˆø²0 <‹ÏBÄ9Š·Y"”PåŠĞ
+¢W¢L&2JA£Ûû5ºC³¬§"|€YÖ8dæpMmÍ„R)·ùmşôI>ŸızÆ? Š‰„ba
+(#]ÊrÉ«Í³œŞó3¦gÎÈıƒõ}›®ÒÓà¹0¸Ô³,xsğ‡;½»¼3^óş<Ã¨Ñ˜Ò3OSŞêYOo¦»4Ïi^Õ_¿k¥Y9el…¦%TÎQ²óÃ9Š'+¼:çtÍiÈŠ%”R³%|NA–5+šõÏ,!+«”C1[Âø@1ß¯dÚjıJ†µÖ¯¸½aŒv?'HF“¾0–èÏ´Õªi†5™º½áÂíV‡aÜ„ ¶@—ojõw©ÏHFbTÌÎ°ÑÛ&á6ÜVJ)/ğ/t‘÷]¤ÉµĞµÚÅ\òuIúu­™9tªk(2Ëù"”¼;ÎY6
+…jkj‡C¡Ğ©Hè¸½º$ÒÚ§á¢ÒW’EºZ‡’7‘“x>#+</gI„Z#¡PÈf¯ffkMçFW‘.’WYY^æt¦3‡Óåæó4š@v°"\YYUYU²5D£‘4égyYUeUeéH„~ÿú‘X#ËÈb°Jlúc‘Ç^Xğãşì‚æÕóÈ¥•ŸäTµL½`Z¹Õ@ÿ\ü£»Zoy>»õ¦2«<Ú††¾­ı 13WÎœ=mrü÷ö2w^ÍäeÁªœPlI|$Ü%‚™xğ ì‰/•	†êªŒó2¨}f~s»5ó’¦B˜lšœV‘1Mh45¦MË¸Kº_§7š	%ğÆhwŸ(98/Òô.¿ÖÛ9Œ³P´ÄHb$è…'«6Iï®š™CÃ5™eíúbæjkj‡j‡¸Ğ¢+B"õ-Ša©f©~©s©{E¦iE$Äe¹²¼Ìn³"ÌKOs¸œåe•I’m!ëû^Ç‡^¼O±‡g\¹áÆe7‹‡†OŞ?ÿgüdü½‹[ ãoêÜ¹çÀÃò•0'ñ‘ğ#a
+Lğà^eúGä„öiÿH^£‰Ôî=:Új]¶ÀÙê¾—Ş§¹O{¯1¦{‹şAü£î-ã	ñ„æ#“õ	í¯è¯5?Õ¾j×ioÑÜ¨e6N½ÁÅ©á$GµämËèÌ f?<Ş–$ö3‡FªJ!İUß¢èVX—Ú—:W¸Â‘&‘´°½²¼é²s‚¹3(ÏÙ6üÀ‘püŸş0şmD¾gÕª»ï^µêš}+Ñl‹¿öÙÅzcâÉ‡|²÷'ŸäZeÀª„)°âI%ÿ^‘èÌd®¸T\'²{‹y¹¹Ó.èu£ÏHo7&Œ´ÖØd¤Æ]¯HQ>:«®T×©tŞÍövºĞ¾Ù¾×~Ô.Ø­ÆYm ´‡ôJ<¶Úƒ$#ì¶Y¹†Št}ñÌ<wmçz¤kMu×Uˆt¡1êšÛ­˜}QË>}ÙÄVDü\ñã’8ÎéŸ bıÊ©m­wÎä9%BğŞ•S+>/®Ûÿ/øÑ;ÄáÁo”2	è,“Ìç›[-’'næL‡Ëæ .;u7ÓIzÉè¢XàêuE]¬ÍÕëp1WŒ}é„u?Ò¹®ïVÌFƒ®D_”…„’”|7ºìóÓk;{¬ÍÑãØá8ê8éá°:dG©Cpx¼zGtLc´jnctòì‹ZÂ‘˜ØZ3“ÛƒS‘ë)'Êj#NEºÛìÕ¶r‹ÅbáÔ!é›ÃÉU‚‹ë‹`^°Â¨(¯ÈµÑ†¼Ì¼óİ‹®¹`cµAwİuÄ+ãó®ef¼7¾|ö´	w“×ßx,~K"‘”yñ„ 	!Â­›_I£Ö,ÒœÕ–5˜Å²„²é!J²Ò
+ DB‘®
+¾^îÈÓâ!Õ®?]b@©µék]³öè¢ºİQİg:Ñ§kÓmÖõê¢:‘i$ˆ³€(8ŠA0D(FÔH‚JA"p« óç„¶¶F¥Q(e(ùßp¤«†‰ÖškJ®	¥Ùü6bóÛî$ø	â!~úëó…à×ïò=´ø¢xô¤î ¤Ä1EWUÖäWU‡%u¬üŠ°FÉ¯àwÇ”f^X“ïÏ`¼0^Ì×—'¢J¬5^†Ëh[*.×.ÓÄ,çkÕêÓët‚¤#D†ä $NdQãEV¯x³¦èùoVXŸKÓº9¢˜5@kt¹¼ˆÑvÅà#jˆ¯‡0£9ŠÎ§#¥ºÕ¢9h»¢“E"z—.NÊÍÌaÏ‘®S‘.÷ğ¬iSÿ‚ZN“Úš™C6{uIÍp(T³E,m¹ö•-ÅnHÖšš-¯¼’´Lûua)ŒPë„RÒ5ÌmŒSå%â}ZA(‡”8½O#LäŸVÒÅ-W(òû™Ÿù‰?1ñÅøOz†\•N&Õãù*™ïŞFåáA®[~øH˜+áÄŠëBÛ2Û="Ói<šZck¤¶T²ğ%dNèÓ½N“æ¦§ƒ«³S‘sÂ{$á$N¯›“Ñ™ŞáîuÓN÷I7ıÌMÜzCP§åE9'Ü«%'µDëq¥Ä¦k*8\½¬	}Ñµ&4s¨Æª
+’J(UÉFHÄ_¡šÛ`…ÍŸ\N••d³&½°båîˆÇ7§vúšñÄ³sş¢KwßC{ãîÁÉMë“¯ßãkà.@lÁ
+6+åùb¾ş<W‡ĞaÇ»ª]Ó­ÎåN±ÚU™±%ã~ñƒè³åĞ4{®Åªõäí•Ã~!,Åè­JZŸÈşR?õÛì2dk©•Z¹S'O˜{Æ©›ÉUf¨Kµ’Ü±ãŞ#÷$"iş2—ÓiOwHşğ[yYÕZæú!pÍz¾íºX[QÕÒ™7,zlø’ÿ§kª¦/¬©¹|î”çÄC™Á—ã'~ûÜ½‹Çû„—OW˜í~¶{÷¥v3Çt{ürá^ÕZdâGJñÄ´éiÔfÕ¦ê´pÆT6Ã4#mjÆ?3tÜKhµ'ı„/¤fh	4c=§Á`µ˜G<[Ùl	Z­Dµßô	’L³ÿ–WÀÍ©oQLÜ+XaOún"Ó’ö)·Àæ'cläv¢)ö²ƒ„ÆOl¹½)~‚8o[ºèú›/Û*h^ÿøpü‹ø»ó‡?fû÷<ØÿÄ#;Ap ´
+SàÄNÅ-¥¹Ò.Ò.×
+1„µaëTíTËÇVQÃ‘Ë²If“Æh0è)	:¡Ê1HÿFæ)è3™Œ£âl$'Äx¶8Ì¤D§ãXyîâ2TMcºêëW–—£éBküDÎìêİ!n-·¿ùQ“{ºcbó}qŸ|`ıò¯æëöüÄ_„¿‰o UÎ9h‹eÈµPÒ¤tWš+İê;ò»5Lİùïß[õóÍó³[ËKíËü+ò—®Ïº9ë¿Ñˆ%ûÇùÂ<U:<ŞğììÙ—²_
+]Ù]ë²¯ü¯ìÿĞ„ôãM9Ù9jS8Ğ¨o4MÍ®\fê\eÚ˜}‹i[ö.ı¦'³ÓtzI“­	xô“3[ÊèMq-p+9¼ÚMV»wº©ûí@Fb@1z«}$£ÈÁ0pŠÎğÊáR¢fÒFv^%DKşSP¼ÕVEãuîÏ.âRÒ\aW£”ôûòz­Q+µ6’ÏlÉÍ•§è÷©EØ8·e”‰­3‡NE†fY¿˜9t*´fµÃ]ê ™®	·»ª#œY¡úKZ";1ØŸ‘5%KM¥ô¥UgÇƒ}iÕXâ}v~wT±Ø«M²½Z¯~-<ï#Ål¬6É¦j½›ÓªCc?­I­®¤OÒO2UdWõ3LõÙ]ú§²õˆ´¨‡\UÁU„ù.ƒ;áÊÊrYp‰\^øÃåœÎt‡FÈ8ŸÈŞ[n¿ãœÂÿ³mËæÏ"â’âÇÒ®½öº%…Iôõu·&ğbü“øÛäO™wl½jvxF†½xò‚«íüéÒ¿ıÒÔµ¸"»:œ[²ôŠ¶oúãJÂw×˜—øHhOí/v(EöVMë¨¶¸Oº_÷¥N×9®gÄÂÆIéaÏùlªñüô©ûu:®=úD×%ŠÙ ™- Ğ»
+Ì¦ ª<,xoç{¿Ö“ÕR3Æ­Nî,’>ÄĞèJáÚc…fÅXíáOšØ¬öò2Wc¶B{üëº}=ÿ:şrßõÄ3l/™º±}ëË–lyàâV’G´ÄL<wQëéÎİ¬zü±çæšc~â#¡V˜ş—2»ÅÒjou.·¬°¯p^ë¾Ês/½×øªõU÷;Ö·İk>Ö~œöqú—š´‰iÓÏ·Ÿïlp·W¥Iö*g•›­×[¶ˆ7[nñ<iÂyĞ~À©3«»ŞŒ0OŸ³;ÂærÏñŒ«©Å6"ô´[±ÛPÜa(vGå;!‡@»Ù%Kü(1qÀäo2³7Cò;ÎÚ |™9:5Bíğ©ÈñP¨vøT(t<JÊWW„¨’”Ü©VV‰)R¢¼Ì)LˆÿÕ¼¸iÅµ›W6/M'Ğ©ß|ÿ+q½ü!ı´lî¼;v¿ğÀÅ«K~ò2	H$÷	®‹.Nœ*Ä]È"V¥@k–UöiöûM™ïµ¿gÖÙmiv¿-`¿É.B &½Ñh²Ûl1Ú«8Í&‡Ùl²ëÜ­Rk&;T}ÁsVA(÷3Ÿ·;ÃÂ®“1F/RL>}‰ê»3¬ßåPİ6‡3ÌİuÅÁ1²GqØl>k‰•–Xk­MVfåU­|¬4‹Å,X¬ƒÒ±£.¢¸ˆËë3Çˆ_±›Ö“#G¹§»{Áà÷ÆAr^r÷éâÑNQp-nEºj¬_DBÃ¡®ãµüé²Ù«¹g¾Öú
+±Uƒo ìÕªã{f-²¥¼4¿Í/%·…’&s1q¯œÙ²ñªö«Úï '†ÿ³ğÒE‡‰°âöø¯ We-\}û-[Vúé×ñş³$~òİçn{™ûË'³8 3dÜ©4nĞoÕ?AvK»uO˜Ÿ×ı\§]`ku¶zø–Ù–;—{—ù´Õ´ZS©«4Í 34Ót¦'t¿¢¿Ğ¼¢{Åô.ıƒæMİ›&›Õ-»©júríÎ°{—Öä³”X¨…Ğ²bÖ±&ŞlÇ1ƒÇÿÆËg¤Mõp†B]ü›´øRærÚ¬GØ¬U•®l¤±YURTUÚ¬Á -{kÃí;Ö¿õvü«ëß*ovf…›Ê“‰8pßşøÂxÛ{È²‹<tàëæ]Çã/)uó.ç1µ—ê@°	ĞÜ'LA™|‰%bÓ×Š1]ã4†YXv‡Sé4í4÷Ô€Qf%sum=;Ó<!í2>§yÎ-8Z0X`FAIAsÁÎ‚Ş/Ğ(ŞÌpmAsAZ(J~Aòf9Õè€Ä#[Ê8A²Úly™™Á<=ÆbÚmÊEm6²ÚFl1Ú X¼Á¬Lå¢ŠÕ™¤-“dÆhÃşÜ`0kÀ> O]öºZ*•6}mrQERW‘§ÔTä)9yá<eÒ9á’¼×óŞÏc–<_^OCœWš—Èò<ù$õ¦jµÔOÊëø"Òª®ù¢+ÂU•ÖXÕ?®Q‰Í®Jç„R²&ÄÃZ$Äİ°ò2§Kn¹œÜ	çú%g\”M„mXzOiÃ#—¬{$?+~"+oöäåÅñãj+ë–ÅOÁ;š7ş¼…—L½o¸•.|¨¸fúö{â”6üø¢Â†ï>Í­J|¶Ğ¦Æ0KÈ,eÑú¬-YÔn4uN¸ÙÔ3AI€X))§åL!õ´]liu´æ.(Xj-YiùÒöeš}²©Ü99¿¼°Ñ4ÕÙ˜?µğ¤qØ¥¿ÍHŒ£É0ŞhÊ3;]éE&£Ë)¸s¸Wñœ'#LÊÁ)n¶MQSƒ1™æ«i 7™N«©¢KÏPCEÎuŸ%'f}g¾!]r{4ãA¯››3ÇãõŞ>L 1Sô(ÏñÛ=¥£víTÊ²qîqŒ‡O¥Ø6„:9uğ>1
+µ›İ¥r‹+“jIk­o2­°¬p¬È]V°4´¢Dõ§]¢Ó5y¬Ğ²ó‚\¥»*ü6‡™ä`E8mŒ‡}©Ófå/XU•›fÚ4ğöµ‹yñg=DšÒyøöøßş|ú†¶e·m]ŞqCCŞÄôq~ç„À¥?~ú¹Ûß"â}æîÓç9tYÍÁÛÌô†§|ø¡Ç{äFâ<ñ4ÄÜF´±DOŸ½šÅ=Ê<ï¤ğ€ömò6}WxW¯¤W	Ä{É=ô~á>q§VË`Ğ”h—ÑåB›v=‘<pj
+ÔÌÀyš!Q*8†îÜYŒ.RhEA ”Pñm‡Àİr{µA ›…á}aP„1(úÍ¬‡½Ï™ÀT\m`„"P¾gçf4fÏ~*ŠœŠDBn¾•QOÍĞÙûôÆ±Ä@¿5/¬öª3…ç1‚HHİ°wE"ƒAÄOü„ø	5Ÿ"ud-YF&ÿ]<ôõO…s¾jàöón@8)‚;”s´¢ is5vŸHJÅ½"Er)¡z]®ZIÓÈèt=Äà•M¥&ÅÄL‚nìÁ‚qì”Å#53OÕ¨Æ+¹µñH¸êêŠ‰¾¬j‘sÊ«&ûT—µµf8¾™PZnó§ûSß»…ÚÓÓÁa™•‹‡¾ŒşG¼ë ¸â!èÈo³i´æÒ
+v-e,–@¿İPË©ÓqD¥’2~î¼0+“´IÒ2-¥Ó	”ê$-”‹#aA™;/,”i^‰£Ûbh6´X§¡Ç@{*JÔ Õ¥:å©b;7¬+S‰0 ¦’A?aİ(TõÈ]ü/RwªbäÚ°öêê-Å|-ÅÕAEgÎkes’·ÏëLa­¢c8}&”Ö«µz*´=†
+±s¼Åaí\oqXdNVÆ&4°›´;´½Ú>íq¦y…½®}OËdV¢³ÉÚ&íÙNm/Û«²µ†d«¼"L•r5È5¨˜JÊÂTæÉQ!Å÷*:q˜Îó'Cbãä07Nk©$¹)sI…4OšLË¥YT‘.¡$ƒfH3é4éGÒéWô]ú=!ı“òh¾t¾´AÚ*=M5$ÒµfÄˆ„BHn„B¡VğC(±óÛ}D¦-$-şÎğ>ñĞé"öÆWìÈé©\vï 4ñŒÔ­,¨˜Àˆºìu™“ÂzyÒdÎ£ÁşTª<–YÖË™ÅaN«ÿ@÷©^tz}Í¬:Ÿ>@YW¢çÊ Cw™~=İ <¦Û­NwHÿ…î+½s§°C·Sÿªîúwè1ámİ»úô#áCİ'zÓzİıôVáİ­úTj1tĞË„eºåz®p¤©´Q˜ªkÔ_¨½P×¢—Üús˜NÂºÉúZ³Ä¨QĞètútê\:)µUóQéu¢Q’Ê4fcÀ¬Œj›µ¦°_T,Í.æ¼°_X,ñ€bå€AËB%=´|û_[Ãz’ÌR2d}sˆgdÄ“•"¦×É‚V§+c‚ƒ1ôú2FŒQƒ–1£@©Q¯×é$­ÏLÌ1bêç·¢ùæ«@äáš;/,–IŠ´YK´/lf„½`F£;øú__(ó‰‘wcâ«Äzªk(²Öü§µÆë±wwÕxİÖáPè?­5Öã]£:Ğîª>[¦"“is[B›Ügy2¢~’b„P—*G„›?±İA=‘È‘øPüOñâÿ!:íf}Õ \ÿõ&şUõá—êŞ3ë•\xĞqĞÍÎÉ2ñm‘Úm¹&³V®-Ğ:¿sú²J³Ú²:³z²Ä,«e¬rÌ<;@7ŸãzQÈÄèÊm~Ù¥î²y„.à¡jÈ‘oÉw“?óœM»İ;ë²_¼ôÈŞ+ë/^Ñ+rúÿ´wKl…-}øáåx[ñ¢ºæå&=(îÄ#â!¤Ã/•ë«-3,J—.3r½7pÀ|L§×h5z—Ö©¯47˜,’Öª³9Ì‹ÃZi®´œgYg¾Êú†Ş°A·ÁseÖVİVÏÍYÓ¡3ZÌsÍëÌ7šï2?jÍ²Éè0™ŒcºÉåÌM³:H›£×AÈ~N.“Ùœ­™‡·ó`²š¨éÍŒ¼^MT3 9ª4[:D”hÀŸ>–jÙŸ¡šzÄ#*#1-•r‘®šá¤FİRŠŒÙ	¥vñœ üøÔ¡‘œNWšŸÓ@Àf;CÕÀ=tõ_ßêyù¥¶k/ë?ôöšy—.­ùÃ[—Õ4MÏÙB<ÔôËë'sâÍ{â&µ{ZıÃ°Y9-ç±Qäz¨=qB¼T|^¼­ÌºYw‹ãçNÜ§yM÷&{Óğ9Óåêòù¦Gs¸Nw³¨•Ò$—+Íå* ãY®(å‹÷‹÷ê~Á~fkI¡dd'9ı6wÒCÔ›Âˆ‘‹—»HĞš³=ln\h!MbQÒİaKŒä+Ùö"=³|f^€Ï vå-Í$™éy½±H>©Tb\Jû36¥D±‹ï¢"|Ó~Š§N…"]Ç“{öH×ñH2ş‰Q÷Ø¬à‚™ñ=UyY¥PK|çÆóiüñ­d#	Ó“KÊâğ>~å£¿úyï•»iÆÅ'?&·“‹È*r÷ÎK£knü$şUü“Oïá”» ûÕÓ¡ÕªGĞ_VÕ	÷ŠUµRëp…!*b³Ø#Š¢Ol;Å“¢Ğ#ò½ƒ–²w	åçDœb\pø©‘€UÂ„#•Ñó!¾GTµ?¾•ä‹‡¾jH$ĞpRõ)z"¡ˆì­xÈìh6E¶5»-;š-d»s¦‡¯9ââ'??’ô4½Ú¶\M PI£Åé	ƒ)5ÕbĞÅ÷óc²Ìƒ4œ<&ãç& hMœOˆo¨zçeş½â½ÚûŒ÷™-‘ÌZ‹äÎsoĞ­·KëmÒonÑŞb¼Ù|“ıÇÖô­®­î›½FÉ®uHŞt»×áu§{¥´"“ÎS$1gŞ^=Şª—õLÏõ“\š¥¤ôSo–FÎ:™E³¬y½ üiŠRÕ¹µ?sÓOGÅC=Ià@êØ™D"]ˆ¤…«øÃå)¡ qØGİûÖú²g–İÒO¦’›â›â/ÄÆ7‘	Ù·ïƒ?=ÿü }sğ¾Î¾Ğ¤øªøâÆW“ÛÉòÆ‰Äé/¿F"‘ôG¥j„+uÖ8‡,E¡’NdK“åvƒE¶ì´ìµZD‰Ñúıœ!–QzòcG‚B@8¨é­Q%ºR¡TlÖuêzt;t’†ˆ4W`T‚Vçry…ÍÜÛ#EŠ^#É¤›ùª#EŠ™›i'í¡;¨@=Úá§SqİÙ-û¨Â`OE’g°Ó:¦ª›«šáä#¿Í_Á½Vò~|¦ğƒø,áå/¿üz
+ÊÁ( ‹Ô*ŸsğÌø¥ğšû¨û¨ç¨W[ŸQŸYŸµÀócán÷naW¦Vã•‘¯©òNêİõz¯6ÇãÉñ2gPX lu?ñ@æY»3wgiíüé9kBÖ•Y7fíÈz;K«>:ãt¤‡³¨ÕhÉ²BN.…s81Ğow†£÷Sb´ÄÈ%à3–©‘Ç[Œ»ÒDİ1§“4ñóŸå˜u=õŒ	ºğ=å]5|S	5U[£F¥löjb+ETß>+1Ğg«æsè³¨‰b¶VZkµ¨µUZ[õÙAiƒ.Ã“A3ÒŞ<ÀâiÂ‰ı2ƒÈL"+1˜:iŒDˆÍ_iW·›ªÄI¹•9åeª‚×I0Î³ö~ú“Ğ¤Ö–åÚøG¢}õİ/Ï›Yÿâ<'ã_ßEtØW{áüK;.»:ó£_~òìâşEu§šƒ<ú„©â ô0á}¥Ú(›ªuF1dœk\iü³Q3d"Á)ä
+ù¦é¦‹MO˜7½jÒª…Qc’D½Á$Áh4™bäYÅ›t©¸ƒgb&*è!)¦ÓQ3&ùĞ‚’ı 0#-ûÅÛõD#T±[¥Ò‹“¼–Zº™Rê1"éjhğx³ªò‡ÚZë©šáˆjşø–BM¸§$\k}Åb±Œ¸Èxq¦ñ7Æ?E5ÚO"DB\TI¹­<=`#6B7?I¯ùôÀøÉø^’÷{ôô¥ÿˆ¿KÇ‘Ïã0Õ—X$Bdâ˜R»~<YnŞ0ş/Â‚ ó§ë4ù…ş\§İ—Ş”NKÓ÷¦ÓôtG ;×¦•üH3#¯SÓ£¡šÆü¼½Ü	LúMF®—ü¥ÅJqsq[qgqOñâŞb­\\ZL‹Ù2ä´Ò4šÆ¢ï<ãLúßÜ`¦'zú²ªÓ¹zy2fƒ9&•<Û¶¨OÈÜä§ƒü8Lu’.˜˜<$ñ˜ÍŸº	î¡ç?»gËE«Ş¼#òğ•çÇ?Œ›HşËÏŒ¿àÂÆó·›Ø{CçÎU®ú¥x(ë’û.{:”wdó’ºLZ*¼FÔ]xŞÔù:qø`|ƒÎ™uî%ã¹U|`Aq :,Pt+éÕt;eTˆ‘‚ş…êÎôÒçµ:‘À¨ÃaÒ
+B#ŠI„àd!*‚Gˆ<AzSaäš™üiBUCŠ©>‘ßoÓH•9Uå,?ñ£ß­"´ô¸Ø1-‘ó‹›ù.·¸Ü|BbP™`±…õ¯a’0Q?]\`Ømø‰á7†wz¿˜Ÿ¡Ä@Kµ†&3p-b8D{ÁÈÓÏSJIkÔÆHK	w–i›b¦MŒ0¯‰ÀcL)–®UfŠ«µ©J…ó)Âe•?Â‘®¡Ôå·Û«.d/­ÿâ:ÿ/ièUáa"şz]üüxÚË¤”nø'î„yL k”Z­(hÄ\IÖ–j_Ô¾¯J´;´T«E2¬¡ƒVªÕ4i¨f%Ô›ÜßŸÓĞWL#’$è÷ó[1‹{ÙĞğdºdø¯xüËá;øS s\â ÜÈA)1=WªÍò…ƒ±Ä—ÊåY¾ğk¶×ÒŞß‘„uÖ+7ZYã•˜llÀÆUÂbí2Ûòôõy[òî5İç~Ìô”û)ï®qOäí*|ªô ÷ùq®õi7§İìØ’'Ük$Æ{AY|Ÿ‘C:ç²bÎ–Úâ¦bZ|ˆŞ†ÌÄ€buºÃ™=™´7“dfjìùj$Àî—æ+ù4?FoSLvSmvS6Íæ­³yW#úéÖ‡qÇÓ[æ9ÆÖçsz&Œ†å“&"éQ…"µÃ‘U]–¡¡,VGø—¯¿ˆÊİ®¸D‚ü´1¥ÆùÒÔ@b¸rlèÉô+øÆïN\Ö¶qs|øŸßôà•65·-œ5»Í»¾õÂ5İ­Ë:˜«øá¶ÇŞ~û±¥;ÇO8rõ¯â+®9¶ş52{Ş¥ç5-l>§ûúk¯\vím I'NĞÉâ`˜¨d”9(å¯q0èÉ_©Wd…G¸óò3ç©W¸×Z_™P*‘rÂÈÊ7âwxÄO¿rğµtXx’ö¨½Ö+iD¶§‡‰<.'ÜÌˆº£g1ÒªèØ‡°RBc´ıy²
+á/×ŒÜ7µC~¾
+¥¥ùÉámdr|Hx’„âoñyÿ]x>!î‡ûjm‡c£öJ‡Ğªï !PÍ<âVhÌ¦“g¹40M³˜}fjöz1x<Ş§üç\î…fä¡vè°lø”êÙDÒ)©§)åüô.Oİt÷¥ÍšErHs=Y<+ÛïŠ—s„ç\¦]–óòK¶tKš†<N`<BÏKœ‚ÍŠ)ÏQå8ÏÁ‚iá4¾ÚîTÎ?ËŒ°Ûõ¶è¥v»×£>[h¬ğÀãöüÁÿh½:ÃÈÌã‘ı‡NE†'O¼*Ô(tòÄ«*)Kü (¸lAkÈ?¥N©÷ÎºèÚë§·?w]üŠ+²;˜]æXœ±ª©¥ª‘¿J@²}ºåÀ/nZh©ù\ëÑªoX=òAúæì_O\şÕW§‡­Ğ®N­¯¾‚HSâ³PoÅW_}µÑšìiì§Pá<(¬Åál>À–…-t7|¦Õ¸“Vâkàõ~ ¾†»„°]ø wˆp¾ğæ	k1_X‹‹…µX eaÏ$âÜ-¾†û4»Õº¾G|í´·ò”÷©©F+/>@¡°åÂZy=a-ÖâBáÜ+¬Å\Z¦»q8ñwî¡KÈJò1m§o°Åì:ö{ö{áv‘‰Ä/4+¥kÓ´ût—é>Õ¿jØoœmŒšöšßµÔYşnİa}Óú7[ºí~Û»d/m™#Ãq‰ãPº6ı'u–;·9ßIÑ»˜ş5¸PXQ‚€Ôhû¢údŞt¶\oò‡é½*%9ÌŸ›ñ¦`
+-ÍIÁSha
+à —¥`nº)kà¦÷¤`	Kè³)X‹RfOÁ:lcç¦`“Y`¿(Ì¶£)X€×ö*Ìgª·}™‚8íT…9F»;°ÛÇ©°Äçl/MÁö‰*¬…Ñ~A
+à¶·¨° ãì)8‰{Nâ„“¸'á$îI8‰{Nâ„%,rÜ–‚“¸'á$îIØdv8Nª0$™B
+à$ë@a$Ç5@À¸À6ò¹.IÁ%*læ\lHÁ2[UØªöóX
+æıPá4NÃÀ›)X€=ğ
+;Ôù|š‚ù|¾RátP8r)X€œ“¯ÂN^?gz
+àÍY Âµ~’¶µş*œÁyš“œOçiÎ³*œÅç“óJ
+`Ïù¥
+óô9LÁ¼ş_T8‡ó4çt
+àÎÕªğxNŸ\9pä&çYÄûÉ­IÁœ¹Ö¡¿vıµcğÒÁË8¦¾qL}ã¾Gøòd”¡e¨„ŒyXÈ˜‰ÕX…ÕèÆUèTsê±kĞ©^ÛÑjbÈ¨Ãå¸2æ`–a9º±V½ëÀZt`®D–¨5M0a::°kĞõÑ¤ö¾
+óFÇ¹ í¸
+«±İq9VcV`1d,Æjtâ*¬G})Ê!#8zW…Buí¸XÓÑUj‹±2U÷|¬Ær¬RK×©oºàÄé°BÅãò9Ÿ¥*-dœ‹X„ËÕ\>ü“ı¬Na*«£¬Ã,VñåwKÑõhW[ÈX‡UX¢RNVß5Nòcæ©Ôá£ğ~8m'«í;Ô¸‹TJó¶KÔ¹­+«ùk±X¥_ç(ÏàÁË»Õ_C¸kÕß'à59Fçb5.Ç’oIÅ¤1uäÑZ2ò1S{VâWğu¨x®KŠUî©[4fôygõ1BÙv•N\*9W¨täæãşO$ú¿ÛâÛõÎHóTµæz¬À*,Så})–¦ø"£H•ÑÕX¤–Ë˜¥–,WñmÇZU†›Õ‘8Ö‹UÌeÌEûá˜€jLDÙwPËÇ:t¢S•†¤\p~¯B·*ç­ª,Ê*Õ®Re/)+\î’Ô©ÍóV««K)ŸS‡:¿%j=Ş?ïçğuÆÇéTglË×‡:R÷;^ƒcpV [-ã­©ó‘ûoÊpwªErE­ùVÎÒQ
+GïÏ¬¡oS‡Ïq5–`ƒ¿Ÿ.ê¬ä¸…£ã|ƒ$ÇÖ«tâ<ûnšñU½6U{1.WµÌˆ6ü&íy›ËU(+PpÖšşîŞ“søŸÒv¬Æ‘OÎÛµ£ò6"áß…ÁÈèß×ä12À1IâÂçpÅèÚáı'q]‚ÕX¯b¾Z]ÁÿNöÚÏ’ª¤†Lrgu
+«$ÌuugJcóÙps¤^“Û…'£IË¶*Å™3½¬ä“òÃçË×p’ÎÅªÑ"n9–#T>[ª¹Œ-R¹–¤kR~Sós%ä«ã9	%(QKŠÕ1Vªú÷ÅõE±J¡e(-+Iõ¹ğÖ¤ µzÏh‹µ£™ÍÇ^ÿoÚG9ó}\0Ò‡œ5*Í—auŠO#RÃ¹Ê¹˜´«g¤ûßÙü©ü×vŸs®ytå¬c™’üNJAGj¬eª,'ef‰J½¥jiÇ¨îášKû²ŸGä8)WÉ5š·X”²¿«F%¥}ŒßóM}ö€£âTçóJÚœıÁ×êb¬Ã©5rÆòøŠNÊLşÈÿ5oU;v–ç#g¥$0I#ÎáäÏè™oãøoúSµ/_“ËGk·v+ü†v¡ı7[sª%õéX¼GæuÆ+=³jÎX¢rø
+Õâ¬ÀÒÑû1ÂõV’Ck±|Œ…MÎz‘:—dMnÙ}‡.Iò°$Åq›ôÏ“sY×gËÒÿ>UÇZø$–c-ÍÙ2}†ÜN®ÆÿC>Xî5¯JQfÄ*&e…_ù˜gèr:TSƒ}—>Nj~Nç3oÒYZ¼‹°ZÕ8ß½Iú#Væ}F,Yçwê”³[q¬ÚS¼âvù_ÛÜöÁÑ5£ØsyIj¦o9iyÇZôÿ©ŒØ·é˜¦–6¡óp!ê0GÍ™¹ªß:MX€˜Ši˜
+y¨SKxyÊ©U;4M˜¯Ú¸dsP‡Y˜‡VUÇ5¨vx–z×ˆü·€Ô¶ÓĞ¢1sÕ^›0Gí{&šqf¨còz¼E=.À|LUáóT-˜ošR»*ŞÏ%9ÓyhR¯IÏïyîèÌfbæ ÓS¥u83Ôşøüùø*<kt©™Ö©4â=ó>ë1¨w<w>æ M˜«Ï{šší,‡ÌIá2M™[/—¬Çé³ UÂyÄçw.ƒUJNû9cèW&4£Uíÿ<LW[ó:¨\LÖ<WmÏqäØ^ ŞÁ*É)Nñ:•ªœSQ‡™¨Sç{f¬¦Ô\æŒéílÚ]¨–Ÿ©•Ä¯.u­W)Çi2Â>{ñœTiaŠ—œÆß•K§0¯Å)ÏïF$„S¸)5ûéL1"g³FÇã¼;—©–ÿÍIö2R>?ÅéoÓ…Ss.9¯äê™õoz.Æ,t¨~Ir/?v¿|vI7ÖVáã³êœÉ]ªjœ±eÉœµ}÷Y%©<¶•½À^a/²Ø¾±ågåÿÿoâ§øúïcNÿÆœşOEw¾‘|#ù>FòCŒ$©›¿“ü¿'IrïûXÉ÷±’ïc%ßÇJ¾©Í¿—œ/¡Î÷1“ïc&ßÇLşo™¬ø—1“d	ß	óí•ª—ÕugÕıvéyêŞsíYµFòğ1.ÇJ|+ñ1Ö|#rvÙH›µ©ØËêïìñL)ªâìM2‡ûy—ãJ5’svùÙ%Íªg¹F$'÷ÍWUû»ÊÇRêìùU"ø„)Âd¡^¨&
+ŠpĞ(T­ıåó¾3Vu&7úvDª‘ß‘	XuVÙ™ÜFU?wbå7f<&ŸØğgÀcËGó¸<e=[FrSÏ.‰<şÿÄ|ûSgÄ<¶—ÿÑ
+dÁÇeÏ >öL¿&Ë×SgbOc/{š?6Ç†ÌF/{šÿç8ìé~ÉT¦ÄØÓıv‡šö9Ceìé¾Iåj~Ñ]e=GØ,Dyb€íé›Ï³÷ô+Syõ=ıå““iÉ5íÓ&‹%G™¯ÎËö „í…%5±=¸íÁN¶/²=ĞÀÊöà}¶	¶Œ=Éékğ)1öxŸ¶ÜRç`ƒ@aãuö8ìq0Èìqìeã³T`öëŒ|øGÕVìQXØ£°²GÑÃÅ^ö(^gBÄjö(v²G‘`‚a'{{Ù# ìöpŸÕg­Ó³‡°™=Ê~á?ê9Àîë·ª´¹¿ß’V¦ÔYÙİhfwƒ"Êfb€ÍÅjv6³;@¬±¯h‚JÂÆ~½¹ÌZgeÛ!³íèaÛÁĞË¶ƒ¨÷
+Û®ÖßŞŸæäİßĞg±©í®î+'~«»¬¹ÎÁ6€°¶
+øØ&¶
+ãàc‹Ù*•Õ‹Ø˜Ôy*ıkYO•Õ‚°Z–øXs¢>6•y‘¡V[×gN³®/|YÕ3·ZÅÂLÃÇ´Lê+óÉ‡ÿék…mí×øü¶öYÓË^`71	øX“ú\>ËL¦W1™×¯3•í¨3²yèeó@ác«@°S½*lUŸÎPVgcÓX&œğ±•,éğ±6NMŸ`£>ö`0Ó7p˜İ©¶ú!ïT‰±)IÑšÒo2—Ôé.ÊnÃ »M|Gpbê‚,¥,2ÛŒRÆ_Ä³²m(eÛĞÌ¶a5Û†Ílv²mĞ ì”²[@QÂ6¢“­Ç¶;ÙFU¬Òû,V•Ré}9ùe™‡¹ûÊ|ÖÃÌ’`Ş~™ÏÌİgOS«¹ûæ²ÚØZ4±µ PXw¿Ë]¶ú0¯¢RØïÎà:ûtÆ²˜+ÉšÄ sr–¼À2Ù8•0Yl\_º/ZçcãTAöĞ_Ò£œHôúg7ÿŸlÔôW©ô7©ô·É41@&ı=Oë2é‡ü÷`èŸ°“~JÓŸ¢>úñYĞwéAÔÂGÑ–ÀGÒÊá£‡úü?÷Åh¬ßÿs¾0ÜgrrdéOûB%)À—›\)Àî,«Ë¥/Ó—	}‡¾„øèKt ÙğÑ)wÅGh7~}V`2|t*}…á"NŸ§0>ÚßgæSˆöI<ÙÛ§áÉ³}HŞ5—øĞgéxá£Ïô½¾}²?˜ã³¦ ôqÚİ—å³×ééÃ¤…œ‚öâOa§ôUñNvô‘}éºCqW)¹J‘²‹•æ–•îbr®\$WÉ»ä:+½"vÒí t;İ*Èô”Ò[ Ğ[°ƒŞÒ'TEë†i78^=´½*ÔF»Ñ©B İ°–T¡ZzšèM ØA7aİŒ´;èu°ƒnÄz5vĞk°ƒ^«ætc]‡t=:é&tÒÍè¤=èT[tÒè¤W£“^ƒNµ¹“®C§Ú¢nBİŒ6Úƒ6µEİˆ6z5Úè5hS[ğù¶ÑuhS[4ÓMh¦›ÑL{Ğ¬¶h¦ÑL¯F3½Íj‹fÚfºÍj…n‚B7C¡=PÔ
+İ…^…^Em¡Ğn(tµE)İ„Rº¥´¥j‹Rº¥ôj”ÒkPª¶(¥İ(¥ëPª¶é&Èt3dÚYm!ÓéÕé5Õ2í†L×AV[Xé&XéfXi¬j+İ+½Vz¬jÎ+]«ÚbnÂ İŒAÚƒAµÅ İˆAz5é5T[ÒnÒu¤ë÷±£u?£›p”nÆQÚƒ£j“£t#Ò«q”^ƒ£j“£´Gé:M¡Î	Áa€nÂ İŒÚƒµí İˆz5è5PÛrÑ ë0 ¶ÒMˆÒÍˆÒDÕQºQz5¢ôDÕQÚ(]‡¨Ú¢—nB/İŒ^Úƒ^µE/İˆ^z5zé5èU[p¡í¥ëĞ«¶øïå›5ô:Ò¢%ğÑR ¦›ñ©šnÂ15½ûÔôìRÓ«q½šnD•š®GPM×AVÓnø´¤ÏWe©sÒ
+4Ñ
+,¤XM+°“V€;I/Ò
+H*ô:­Àû´	Z¡d©IÚ)í•^”Ä½Ò D-š&ÍNÍ^Í‹q¯fPCåºjRõ(Aüvõº™Và3Ê_¿/¡¨U¡ZFƒÒ
+ZAÃ4¬Ø†äÏÆ“×Ç“Ç“½ãÉíãIGUÓÉ¨¢>Ò¢ƒS|Ç‚S|UÁ¼)¾½íÀ§.__°Ò#G’I
+Vú>Vúö+}»‚•¾ëƒ•¾ª`¥¯,Xé+
+Vúrƒ•>Ÿš7Ş#-JvªË#Á)¾¼àŸ?8Å'ó!àt°Û´ÊAj"»úfÿİè¾¼|_ŒîË+õÅH¬/¯É#Ï÷å-òÕéÈäq¯ˆ<™îìíó÷ÅÈ3Éäé>ßa_Œ<Ùçûb$Ò—Wì‹‘‹ûò~ã«3‘ùğ	¼é¼T:>ç9}¾¾™İç+ğÅH¨//ÈkGÉ…‡Ãj«œäH>ßd_Œd÷ùªym-ò8ã‰EêôDøÔ”õûû>;HZ¢|C¾;}Ÿúûşê‹QÒç{W	¤Ï÷z.u]ï;Rôï°¯Î×W§çõáÃ¾Tåés¾]¹·ø~|´Ü¾û}Å¾ÛŠbZòœï¾ß-ê}¾ëåİ£¤ùz|¥¾î¢ã¾µ¾ó}í¾9¾HnŒîéó]â;Â§‰VÒB÷ğ5çŞâ›á‹‘Ü>ßy¹1uŠ¾«|Š/ÏW-áôÅÄd¿UEG8P–½ĞöÏqŸ_#6e¼tRÚ!],+M–R¶4NÊ’Z»Öª5kZ½V«Õh-ÕBëà?`âo?94ê+fşkìTØJù•¿2ÅA•h)ÎG45ÒÆ¹ç’ÆèÀbü¥]ÏkA~³±115¿ÁjÅµ‹6ÍbE!MJBÔÍl/{Ic3i&EHNìn¼Ùöh))9õl/!ô4«PÜ@!à?‘? C¯–7k~”zëç=ß÷íûdXæòµ§ŠßU­K"/wÄ=Í bÖkÛ+ºÕ÷·Ä²n‰ğæ+æò…‹](»¶Y—ô1uœÀÑJã“„„<8>ábóG¥Xiv}æù:d©Ö;hcwÃ¤øjU™øä¢ˆA?É-ñ/ùÊ”5©¯L¢ãÌ*SææC‡”sKü’4P•I“úğgş˜*Ò@3Ö%™€—U¦—FÇ™‰BVò²‘¨ä…ò¼+Õ¤ªJNàJr®2p‡ãY“zÙ¬di*aÈ"LSå{"¥R&õr)I!QHÉB)"ÅDş–’P–n(KRk„ÜrpáÌŸ[¸æÌ-PÎõÿ´º¡“NÁmöp–UM3ë5Í¬‰ÏGû1ñ~OU½¦;r•­í½ÙG¿[®V§¢©QÕ+ô†À=„õ gn3¯W®Óv¡\0µ]Ê;¥5VùKëÓ[Rl‹1Ô*U†À„K¨UA­
+j•Ê%©eà¹ßdŞ|ãuà;ÊDdvƒÕinÌO®ãöWÓ±fâ"ä&t.îk†ˆj†„r•\¡Hh– Xs5¸ çhZ3ÄŒfÈm²õ’p(…%ÒÕ†GE”w‡ÿg6š„c`Pó€Ú¶íÈc;w™`5g˜¹®kãâê6€%«–x†MÂaS”k”ƒ%^çFFdÎ7»ıËåºy@‰ƒré›S—#0
+a¥5Ú
++xUp:ñdñíO¥ï”Şã”F;/¯ÏJ£ó(ƒ÷§“_
+üÂ¢ôíxºˆM–ãIé3/ÏäâÉâiæ4wºÜÊ´r­åÑnÿòÇY<YLá«´?G·¯7ÂÑm‡CĞ3»©|k?LJáºÎu›Àş1™ÇM¿ÙX{PÕ–å1-75ÈÛƒ"¶Àº{ıXÈœí¸ò¡ Hğíf¹5ÇÅR¸Ÿ ğ³ï†‡
+endstream
+endobj
+15 0 obj
+<</Length 11/Filter/FlateDecode>>
+stream
+xœûÿÿ  ¾¿
+endstream
+endobj
+16 0 obj
+<</Length 426/Type/CMap/Filter/FlateDecode/WMode 0>>
+stream
+xœm’MoÛ0†ïşÜA@zÈ,ÇIİA€Æ©ú¦èÎÄdbIåCşı QN‡aÛxÈ—æKJìÇûaş$ÍçåO8˜Ñ	œ×/ÍÛ1ö¨ı+¢D9e‡5XgÄ€êvßjå3ÆZ-.£ÄIó?ÉÏJB¨ÇÁ›>cìSù®aFˆ •¨½òWàwc_èeôŠŒ±g-kÓsC–§¿;#èá¤´t©Cß¬X€TÂ'ŠoÑw6®ƒÇ¾Õ'%©äh“  ÿÀ³¼»Â,»‰'Ê¼9‰Né3Ì&³%£µ&Ç(j¿yşµëò4ğ-š¦„â;ôyµ˜~ÿz1r‚‚,
+#q°@×é3fÎ9ßÂ¦išf:ş“/**;ÄïÎEy±…çe±´ âDe¤E¢e¤û’hEÔİí‰ªHUª{ Z=’ò‘è‰hI´#eêPGÚUDûH«Ñ3Õ%×Q©à¼"eAóUË¸4wXL8ÿÛIˆÑ9Ô>\{Ø±Òx»GÖØPŸx§»è­ùF¦õÙ
+endstream
+endobj
+17 0 obj
+<</Length 13763/Filter/FlateDecode>>
+stream
+xœí}tTÕ¹ÿoïsæıÎcf’™dÎd2dI "™„W bIá	T*j¨"_Ôkmµ½E[k}´õä! ®X½Z)ÜJ¹·¶j±ÚÊuqm«’ó_{Ÿ™É±ëşïZÿÿºw-‡Ì9ßÙû;{ûÛ¿ïûöşÎÌ ÀŒ~ˆ4.+.ÉXØ~€7 ttİ°]úÑÑ³÷¤ĞnYÓ»vóŒï;Ã€îÛ€I^»içšzcxH_ä{]wçêOw¿P”¿`úºuİi¥ú_3$ ùë6o¿iîõµ æoêéê\şEg÷ mî¼©W«·}Ì méÜÜ]üá3¬ş4\×ÛÓ·])ÀCÀõ•¬¾w[wïcCïÿ¸¾0Cö‘ıĞ@¯yDS
+zşkhš^CMZ‘²—x“•c¸é:  h^\#!IùLóæèRRª›M†" Š¢ bHs„õ†LÍadi#[ód‰!¸å=@yŸG×+ï³zv¦‹¿'ñ#²?ÂQ¼D.Âgq#ø¸P‹ocÄ^h±ÿ‚»Ğ„&hP‹I–2‚b<á\¸·â0œÄ­ü·ağ&öb,ÈC5– ÷’EÊ´á¬x;Ê±[ĞKú•Vå>ååq|‡„Q.Ã„lt¡'”4ÿ®üEhÃ×ñ0Î’Ï!‚kÑCÂ?bÚE¢¬U> ?nÄ	ˆXŒäcºñq“]Bæß•ï)²ò2xÑux‡É42ú5mÊbåœ(ÂMèÇÃÂAD/â-bÖ\TW."…X€Û0‚Ÿ‘cÂèåİ£U 4pc*° =ø'¼ŠS$@ş™öhÌšMDóå420Ëq-~€üü…ŞJo¥·	¯ˆs•9°b¾Æ´Ÿà·$›“FÒB'Ñúaô(ÄTLÅj¬Ç]ø&^ÅoH˜¤fzRøøŒø©6gôœb…!|ÿˆ&â&é#_%gÈïh]I¿EßŸ®ë„×c3îÅ3øI#3ÈRrYGv‘½äkäar‚œ"ïÓjÚL7Ò…uÂVáEq8G\&ö‰·kîÔÜ­}´uôåÑı‹R¢Ü‰¥Ø…İø¾ï`‡p¿Ä/qï1+±‰øÉrr3¹™ÜJî%ß%O’§È9EN‘wÈÈGä?É§TK=ÔOóhĞmôFú ı6=IOÒSôÏôo‚KÈÂÂ4¡Rˆ
+=ÂVa¯°_Ø/<'üVÌOŠŠ¦DS¢yHs@ó¤æÍKš‹Z³î«zèßøì{—.ÿf£ûFQ~‹Ld!^øP‰¥èD'6à&<„ïãY¼IÌÄM²I™M‘¥d%Ù@¶’›ÈWÉäò}.ûÉäù7ò!µP/—y2FçĞFÚH¯§İt+İO #ôıDĞ	&Á&d
+Â<¡]è¶;…‡YxCx[xGøXøLøLPD£èóÄç‰+ÅâwÄ÷Ä÷4mšŸjŞÕµ›µwjcÚÿĞM×ÍÖ-Ñ-Õµëî×ÔÖwà ã9<”9'ìê„çp-³èÏèÏP„•X-,¦U }’ì£·š¯¹I;‹Î"¸(†èƒôz€~Lg	‹I=Y†tªÚš6C|@¥xÄh7ı™ğnÒšÉ­ôC­C´ ?¦ˆaá§xK8Ktâcø•h$.rş@XBLäEq¶¦~áÛø±°•Ü‚çh`üT	“ò4ö¢™”¿
+
+Ú€”¿ÃíØHÿp#öádµ¸÷¡”ìÂ{x‚~G˜¤Ù¢-Ğf’×èzq€¦“Pñ)€V|"h2piÑ~H‰8)ñá‡âô$ı±°X¼¨i"ë°·àNlUvc§¦Uü9Y´ (ÃƒØ%”ˆ~<ˆÛ°m(ÆA¸q1T‹±nø°ˆl Ëñ0Á#ø&† â&¬G®Åü#ÚfÃZ•tã=@üéhV(Oàae-¶( H9½Ê.Äğ$ŞÅıx’ì½½ÈÅ/ñ²H3—ÔÌUŠè ı%]F?¿ 	7şˆ?âÇ fk`@ü7,C•ròdb"òğ0Va!Îc3>À»˜/CéhTæ
+½Ø©9‹¥Ê1b²	xß×iĞ©ã‚(“Ÿã nF7mR¶İ£ëñ îG"¸;pî·Š·‹Ã=øÂ·ğ(¾§ñ,·}D®Û³½oÛÖŞ-›7mÜ°~İÚ5İ«Ú[¯mYŞÜØP©š}Må¬™3Ê§••–LR<¹¨0\0iâ„P0?ç—|¹9^Ov–ÛåÌÌHOsØmV‹Ùd4èuZ(P‚ÂºÀÜIuÈb(0~»tJr¨3¥ C–:%yîxYb÷uÊÒxÎH§$¯¹‚3¢rF’œÄ.U¢²¨PªHò‰Ú€#+–¶$ùŞÚ@T’/pz1§÷sÚRˆúıE…’Tç^W+É¤Cª“çŞ°n ®£¶¨šŒ5šncQ!¦š@©¨²+Ğ;H\³	'¨«næ …ŞRTX'gjëä¬@-“@‚u«å%K[ëj=~´¨P&5]U2sd[˜³ †w#kkdïFZÏFƒ»¥ÁÂc÷ÄìXÕ6¯¬îlk•…Î(ëÃ–]ZÙõ•óî±Ë¢B9­¦uoj­G¨s¯—ØåÀÀ^I~tikj­Ÿ£QwQaQ¡Lƒs;æÊ‘Î{æÖ/“ÚZeº'Ú*“=Ñ¢B‰„J_w •tldC`N`İÀ†NIÎÑ´Ó?”9¤œCv4ĞÜğËU@´³Ö;˜¦ÃY)k|MQá İ¡*vĞj‹fK*Ñ¬ãggT}SR³„IX G:d©K’ÑÔip;tÏÀ@×Ÿ½¢¤¨°^^½´µn½l¨é°Ïdåì~Y´¤ÿ„L:ş<¾¤3^¢ÚÿŒd8IBM&	Z‡å‚]¬e#˜Í¯§Ş£@¯]ŠQ¦>,i•Igtf±»¨Ğïg|w,‚UE…~¹i«z-a•g‘âpT¦¬æX¢&s9«éOÔ$oïø‹
+GÀ–Ü™²>”ü³ÙéuëfÊÄùwª»Õúúeú¥+Z¥º¸në›Ç]©õ3’uqJN¯i<4NQÀkå´š¶$3»h5ËbPƒZêÕ1~i«ZB¤¹²½c¾zŒışÿâM1å"»‹ŸÆn‹‹)Ï¿5îzœxæ¡¾YC´¾yÅÀ€q\]}S¼ÃñS§$£¹Õ/ÕÈXŞ*AYÆ”c3Ø;ê‘#Í­¬¦¹U¦¼8ê‰_côÄéh4eè,*œ˜Û1007 ÍèèŒ)ı«’=0pˆ¾D_è­ëH '¦¾Û#Ï½'*Û;Ö‘™E…V30°zB°¹Ux	'ÊkîÊáh@^ø­İÑ¢ÂÁ™0û›;jŠ
+)æÈ¾¥ƒ²oÙŠÖCv@Ú×Ü:D	­é˜Ì'û–¶’€/¥¬”²‰] Ô7µQ=ç÷Š ı¼Väüº+FÀËT¦CtÅ¨ZfW;
+ñ" èŠ‰jM$Á-¢+¦WËúUî‰qn=ºbvVs” ¼R}‚Ö4·FŒå‘™‘Y‘Ù´Šz	+*Ì<L€YÃ³IñöÓš&^#ıƒ³"C¼%µè0éÇ,ÂÊú“e1
+Æ–ÒP4ªtßò±,_Ñ:<UÄÃÑht{1O[ÓÜšjCÜ11œ_n5Óúe²b•ÆcJµÄn”I@^¸ÉÏF'·vúeZ%©­Õï÷b7:0 H˜]-­ê‘U‘BoÔãÊı«¼o4riöF8®†½Ì‡${»9ÑÛ¶ÀNN$º“»®Ú›,†dr;ò?.şàtÔşÅP¼Ó¶À/ç°ãrü²ÕË˜¸$ßä’œºd©c³%‰9¹UE……ƒ´!ÌÏ„ŸêVË4ÈŞ«åi5M­~iu”q˜Ñ0à!Iab„7>`Ÿ•¸"ñ+Õ|äµã/×%/ç²w‡,'«nBCÜdıò¼)N²t²1HöÀLfà3ùÍóØ»CÖçÉı]2ÊÚà‚®€¬	.”û»¤ÖUªY `+§®Î¢B®åxOò–ğ¸&’Lš[ı2²áÈıK¤¨ÔÑ!Édi«ßï‘dÍÒV¿´¦S:™ßX¢gÉŠV6êÎe­~lÚ<²®¹UZÓÙ`ÎUfxWµÏdƒe,k•áÈ$*‹Á¹ÒšNIÖ„dmh;iBro8ĞÙÍVvkØÂ®[]rHªvXkº€?ÚÙ-Ó ×¥’b«Ø¡k€­Û;Â²&èH*Z£İÎR']-á€_²Ks%>Õ€Ÿ)a»ŠÎ**TAÆ(k‚ü/$o¶ë‚c%ü¯'¬2ëy«|!/I°èøŸ&(oËÔ5CF<iZÁã‚6¸€)O\Ğ!É‘¦V¿‡İ-É´96Ôû°[=‰	So£.îÿy ğÉ¾%©°MN«oºÎ#“hwrĞ@ĞaÎ%çµº}8’x^€Q''ÈÒk5ç©ğ
+y˜L†;lÿ¸òreƒıRåâË•¨ª¼\iÿ¬òråÔ)~‡ßô;ü">“„cŸE4ø’x 8ĞO5Ç`$VyO¸uØh6›c$2Ò‚a´šLjI‚0ê-µD%"ş!bq”mo£÷Ó‡õâEb€VCƒ†˜)yİˆ˜r,bôÊ¦€H ˆ)çFìvº1å‡ÍF—Ãk6Óå°Z,¼ôb$ËfÓ.‡İlfG‹E»ÙfMÄb+Ó°¶¬¬-‘4Õd™“J²îpƒı|ûÖpØşqX}µo«Ú¨rUGÅÔ)¤ía¢Vz"fJÚˆFc fƒîªª´Šâì´Š)S£ş€C«ÕM›>½¼”~:Rıfó7Ş)Ş.Ş<{—ïÇó^_	ŠåÊ{¢CsväQ¦»Aª†£ì\Q“‘k±¸1åı68FD²ØĞ˜ùp|¸f>Üâp8|¢8>ªU¦Nñj?ßÒ¥¦CLùıÓ†!¦|É2™´¬IU?q]±²d“cmFDí^ºÏ´ÏöšUcĞ™Ü´.}QæÂ¬Osz[f[V“g£n£©+}SæÆ¬ÏNz£öÓWl{µßÔ=dÍı=£=cú•-;)Rµ]¹3Ì$‚¸”`‚)NÿXH$âhqõ"l¦»ªÊ¥$£Ay_e|¾Å°ßçHàÍ‘€™CE×p‹£ãÇì”±+MBú4UÖƒ-ØŸûêİÌØä‡/„U,´oåd\¤}+ÚeZ#G–´h¥,»7¦\¢’éŸ”sp*ç¦œƒM9‡ìEfÌ`¶ë´dÄ„â‘M‹˜Š‡6‰1áªğ”©Ñt{ÚôÒ§3-ÓNµ¼	¡t»³´dºÃ
+äé´Ë7¾ùèCÛçlxó±Ó;¿vè©]»zêÖ]Ûé›D$×üpåğ¨òÖèèèñ}óyò£ßøğ"YG6|°şN,QŞ.ˆ³‘M;Â^€K¹¨*Ya\†aKöáĞ›Í‡˜²ãØ,³Şf#6¦ş%è… 1ÍkÒ¹½¢‰X3uz«•.×qHêÌ:»ÉD—ëŒÂ'N¿ÂÕg¹½„½¢æÌÄç­I¯q-K_æêHïp}‹~KxÄò¸ıñl³Ş’eÜ@×4;Ì½–~ËæçÏ™ÍNóæßQÁš·ÒÖc»Í&ØHŒ>	Mª½ØGqa€ÍfÂ˜Œ^±q %PgK .bk±å[õÌ
+¬yŒcƒòA’ù¦°B"Ö0×‰Ä½‰ÄµF¦sXE¤aÖD"v»v9™Ïì‹d³^ÈofÂ	f&Ğ˜©7âoÉÌ?©#>]•ê¬¬‘5 Kc0sv¦cYİTOÙËqÌ2¬&PwaÛâÉC lq!Şv‰ÁyŸ´ŠbGE±½ı¼½ıüÔ)hßJÚ·F“ÎH€4«Í–&º9xE“)ƒ×¤SÁë¨(.eï)S£Ä¥Õòà(ãXvéB¡@63ƒY¨ÌùğÇoşeÛîúÑ¯}Ïfİ¶bßÓß±á>²ÇõüI’CŒ?$t÷³y6n:şæ™—¾
+ŠZå}q‚8d…a÷`¦›i.ùDFØ˜OìfT¯HÓ³Ìó´óõ-Ú¨~­v½^_fŸ™6Ó9Í]g¯O«wÖ¹Û4m†&{{Z»³É½Y³Ù°Ú¾9m³sµûF’iĞj,×	ÍšfãuæMB·¦Û¸ÉltyEÃk2eTÛSÜSF
+22’®ÊŞ’‘ï‰0è{"ôÉÀ¤ssƒPM!¦\áÊ&5'˜cæŸ_òƒeSt:»NÒ	º#Ê%µ6Ùg=ÄÃxL¹²)âa¸å€°&€d©ºÅš³•…‹4(¸UÂËDaÁXËã¥v9Ì^,¤h—#’,ó¡ŠyÉD”é¼İƒ-˜š]Vô’‰ÇİÖpûÇáö±Âqsk;¶Ö´µFË4Ë«4«"i‚CmĞäà3™D—êu)î±|zi	238ÀÒ9¤¦•1xÕ>~×O~Eœ7ÿéî³£í½shxÏŞ!šN&ÜwÃèo/ŸøÓWI.±¼ñÓ7şõ'?}{mHœ€ĞÃ0Uı ÒS¦6ušÓRhG
+£|¦NZàM¡=)tv
+Íøpñ¦Ğ:;…6+£IÚ’B[Sh[
+ÍäOĞö:-…fòñÇ!ËùÇè´Ú‘B[”K¨z¶‚ˆ/ş=²Ød)ŠçÅó†ßºŞ•4¿Ğ|,Q—^
+ÜÉ \¯6Ók2iuDÈÎ²OÉşà£At¹²­ÁıâÙòÍáfâˆ)˜Xğpd0€:˜e»H”ÔÁáéĞ23qÄ”O¸™8bÊ_¹<iv'–;üİ¢º´´´¸ƒû=ÄÃ{ò${òğ<lä`=yDÖ“‡ûYOL˜XÛ3ëÓS>ã}zb¤ı hi ÑI azÕD"- 9ÂBeVÔ¬¹Ö)[g±£ºtãVèäVÈ:à&S.E2øÂÕÈQ5Ï¬ü`ŒÜ4ìŸ·Ä7\JšVûÖm•‹/‡Ãáóö”Bfpc—áöËuİµ¿ßºU•••UU•‹íìl=›V‘V1uJÍÎˆÕœ‘Ê0;<$Í’é!`+Üİ|©N,v?ÿòDŒvc¶F¢5eÆ„)7™tA›¦mÒrë-)©
+WUUUM™-u”fNç2G™ 8ÈÓj3{+ybÃßğİúúw´Íî}p¤uõ¢İ3ÅĞ×V®j=üìÁËè?nZ9óë_şºé¦%|íò/Š½£ëE¿8iÈ%¿`–Ùn¶Ù¯±×ÛÅ*I–¨Ošdä”d–äÌÉé•öKú™®™…®…¨ş:s›«Í³A¿Ñ¼Ş¾ÙµÑsLz3ãm÷ÛÙoæÏ8Ÿ{NR$g@ÛÃ™ÓÄ™ö¹âBû
+û»¦?åŒÚM«àôzÈ^«	Ö¬q"+%Pd%…·%+ÿ”‘Øc‡±ß(J<\H<tcÊï#&T#Fìœø€Çcbod6bc1n'é¥´4-Å´8Óâ˜ÌjIÇÙO%2¹HD©"D 1å3˜„“p`©ˆ™/\bÊÇ˜œÕÉ:&f¾ŠIã«˜,ß¼r7	7Ø¯À¤òÒy~JY” ªêBUÕ‡ÚIûÖmØêÕauÆ„âç7YMD+h½1¡(‰ ªªpÃOz?ÎÌ¶FMp)`ïã3X·ïÔ†go^qÿdÇ7ÜôÌ¶÷®×¼8°té=Ê7¿7úéİ‹f^şTxüÄË?ıÅO_ÿ7ìè+âl8ˆcfVq:±‹$ –‰5â2q¸]ÔzƒŞ`Iw,ôÄÄ§FÃÄız¢Ï“ÒI:Í»rÇ1Ò2¶	²Íê±ˆ½tzÙE–T—p
+ç ‚¹¯øö¯÷"÷ZîÆy®xh¹Gà‹T4¤Í[ñÅ÷©ª#h¿´í<ª¸–+ÜÈ+`m¯õ–—™Î·‘vÏóÌd‚Ö¦§Xjª•ºtL©:m¦cÏwg¯¯ºîúÙsæÌº>#W=¶uşÌL˜WÕ±íòifyû R©9ÌrÔÈ3 Ô×† ´	Bg4™ª³¸Eå³¤¥ …Ö¤Ğb‚i¡¦¸B…¡M:“ÙœlôrÊª}ŒÖ¤Ğb‚i¡jŒi„6AèD‹%EÒD4D
+­I¡™¤ª}—·¦³l4ì7<jÇg:|†^C¿á@¼èœA1}¢©`Ğ
+G”cñ
+Z„[	´­hÔê‚ˆÄGEY<&µÇÄ‹"…(‰§Äs¢(&@$Æ”O"."‘ƒH42ÄfÃbLù#‡’SFyÄ™1óø"6èYLIÅÑ¶Jî¨¬ºæØao¶åİ¶õ‹â@Øó¼hÔh!€»*ûRú´ÒLÁQêØ722"şéäÉO3ÅĞ§ob®ò¾pVsäĞtnu»ŒT´-e–Z‹fZÆ4ïµ´ÙØ”±Ì»–®Ötº2:¼Ç|§5¿H;ëİôw3>tı)ëİœs>ÅçôùÂÙ•ÎÊìúì^ß~Ÿn2Í·LvÎ¤Ó,õ´Î27c÷Zc‹e­å]í{ÎOÈ%«d
+V“İ×¤sÀ˜éLîjcÊZÇ­ü5w)Á‘„3iAĞa«N].Ù®ºÌo±íöSbwD~‡èãîİÇİ»#¯y˜EóCË×<ÜÕ;bÊG_íXùj‡yüñëœ#	é¶8¶¹û„§‰ûıƒ-iù:{Â4ìê"hVËQİIİY¢Ù®²Q'èrù~ÄÍ·é¹ê–oLÌ|W’Íw"Y¹eKÜcŞeÆ3?të¼°ÒÎş—Ã•çÕ•~%{;r¸—g‹~Ï Š#ÆM‚‰X­0š<êj_gc ©
+W•¦Uğµ¾sî¡iñ]¤£ÔARÜ¼0£ûåÛ~±cÃéÛ;*¾,ıpÇßòæ›»ó;÷|ú½DXZM­ŸÌ¥io¼şÏ¯¼õÆË,CY¥¼/Š³1EÌåşÉ•\"&ˆ,«ÉT]ÎçrbÊ¼NH¡C)t0…ÎO¡)t^
+íO¡¥ÙÕ"æeäÍ4,4Ôæ·äuçí2Üg¸#ÿ‰ôg
+_,W¶Û5¥¾ğŒKã¡Ë)µ—£»Mßfh3¶™ÚÌm–ú†Æ¦æ–‘ĞÈÛ„Pş„üIÓóW£¦Õ¡Õ·¶ç÷çÿƒñÛæ&~£ğëS7>eşŞ„Ç'‡~rNL,æóD Aä'ÎÃ`— 	"?AäÄ”ßDÒr+Vè'ÍF1[
+eŠ¦É9Ù,!“—UÈ¡ŸU•Õ˜µ2ëÙ¬“YZ[–/«'ël–èËº?‹f½H—# O³ÌD$ƒ±ÛI„P;9E(ˆPSg8ËØ9b·:Ê™Ü–³)‡æx3u"ƒ;:–ÔŒ»¸ßGÒY´½“M¾l’ŸIw—•°ÛK˜Íeñ} ËĞåY<‡š%±;³$vWOf9yVÁi6WÔÕ½º„‘·èòbÊ±ç¼§
+Hëš5SÈÕr‚5SÀ/k©àHbÒ‡[
+²¹,ş	e%ÇJhUI	-±BòÁ…Šçb%uèrN0	ñ<RŠïî-R¾/Öl| 6‰ñÛX(È`‚Ø¬L
+7h›V]:ZlygAØ¾„"k*ÛÄ7Ø/µo]œXÀ1SÛÃáÛìí[Ãj`ØÊÌ>eKq¥ÂápÕ…­iÅ<j„ÏÛ/ó“#>q¤¹Ô­EdBQn@“QrØÓìévA›g‘<0LÔyˆ¦Hç!¹’~kÀƒ¼€Å¬Ÿdô‰FmXôÀgÏa›‘°½Ò^©øf¤ ¼{÷n¤x ÚÇ
+“'b!9¦P(g²È×–“MYÙÙ™9<·©®yŠKYË‘H`¥—;UO3!4a2V6½\]p&SY.§ËéÊ¥j"T5d»ëæ]7MşÃ+7VÏ(øÚ²[^\áÍ}ëwmp:‹=wıFËúWn9ùKrwã¶îÚkî`É‚İóvNô…çß¼ÖİÔÖTğæ¤óK«wµ­8píAğ½…B€Ä¼Õs´´(¾@ŠY~ıîâìñûÁ	zË‰ xLyO“§9Œ2‹GUcÈÖ*¶ê_Ó‹N8gzfY™8K?W\¨¿Áö„æ}›ÎêˆÑ#CZKpe2Æ%»>†™…¼á–Œ)æ§<X1´Q¾e 1å\$›…Ú.9‰ä\â¤Î^g¿SpZh<YŞÖb4«¹vKH2#²“Yf”Xt4²ß1"±	Š˜ø.ˆïÑ1å/Ü¾Œlåldè6¶gÎŠ¦ªø&x±½½}+G0Z<4±¥LíA­#&”Ü¤5€š(A<úRGyùtš£Ô‘Áñà;^Z=úééŸ~ÒûÒ¼İræ æğgƒo~ö½ûˆåBãgCGŸ[õÉ`«á…Êû¢Wœ‰(òø<,†‚,KvÁ$KAA…ezf¹gfÁ‚‚vK{ÁËú‚)–;'=âüVöS–Ì‰Ìu°1NàÏ{õDÖÓf™ørÖÉ‰?Ï|{¢¾ÖIrù
+‚© g„5|K6MB#£|.Ÿ;\XPV!V.ç¶è£á5úõáÌ{Í¯™ÿfù[ØQ^f%¢½8¿ÌUâÏp¯œÔ3‰Nò[«¬÷[X«æ€õYë‡VÁzDùDÅÂó-VşÜÉª®&9q)’Á“•{+OÏXC‰\¤›Oûs-V«WpÅèÓÃîBÕmY[Ü…Fãœåî¯gx½:$Ç‚º	Æ¯`šÔiïDµ]ù8e{_ø¤.À#¦h¹Ãúó0™PŒP™Ï×Áù1å<<b1}æÇ”_GLLì|.p~"·“£×E¬"ÙCRhJèÙ¦"¦aK´PL9£ÉDìpKh*«XX¶âX}´‚T¸˜f»Ô|TÄĞâ
+ºóŠ‹µâÄb­8îÃ-ÅùGµ'µÔ§­ÒRmFbÃ”‘ØÄÛ™Ü¢µ2õkùÓ-_¶iy‰µËµ<Q¤åáK;uÆØ‚>±õ¾t!N8ôöI;á›Æğ»ï2Û8®ºp9Ì=xqÊÍ[Upé<'&[ÛÃalõ<!6›­“bBÑó›¬Vï£PÂiÁäv¹¼ì‘×Ğ&ï˜»­rT‡™ËåÏHƒÜ‘N+›>½œÿc®—í;'Ì¦Üñ:333œ®@HĞê¬T}”P>}šP¹úĞ†g_˜×7ÚÆ·Ö’Òº}·íÌ‘İ[Nİµïé%vƒ+ï¯kÕË=m%›×¯ûn(çöåsŸÙÓ°»!ÃjÉÎ·]İêŞzw}¤sáä›.~ºçšäí‰^ûÄÅÅó;®k¼æF¶f¼ ålWKv~O[mùâì;Õ$ëUö¥Wì?SZıÜnóùßT²G×Ãå3ø#ìá²iêyÊTõœTm3]e6Os@sV#6jÎj.jŸ¦WÓ¯Q4"ŒTP“¬%œÈ,Vv ä.‚^5CñI<©f(øæ|s	}<I¡î,SnMHn1Ñ ßbòÕBXİeòg©Û®²£{òäNä$·h2—ÏŒò¾p}ï…<Ïfæ²•cC¦«ŒJéÎ2òŸ–QN'ùút§™¤;MZ^Á„Rç¸-œ3%Î9“Ëro‹3èvEJ§—eGØè]ù1ß•t/.®	fîê¦ÍÅ=¡‹E$8vñÄ±+¦|±0-(.rÌE\Ù<—M/“³/fÓŞìG³ål%[dO;U$˜QÒ¬ºŠásĞL ±Çà’á”áœA4$¦ÇL ¸P#¨Ïºæy#e(Ïİ7d›ŒøsmîØî.ùR“IÌ+TUªI$¾˜ËíV‹ÍBµ:½V¯ÑZ»höÀ¢wxÀrÆ»ÑÎW_#0ÁÁ“Â‚É©5jÕ[R5¶Ã›â!ÖÅcìtFU»~qı÷í¦“cËÒ¥÷ÍùöÈüÍÓúè—‡ï:oé²û÷ÑŠOßA¾ò-Ğ<ÙÂŸãHã›˜Rh}
+­K¡µ)´Q96•q=çBeıYÄl1N»!l3j^Ád³ç!X®’h5ªN:¯%-h&ŠN_g¨ëĞõêúuûu"t’îQ¬;¦;¥ÓêØ®MšNÍãrâ#Ztê>?Nğm9Ëşòç¾Ô&şç u‰G ºÃtÜdúàš+ìÒyû>…•öó—*ùÂçr%K»:JKí¯ñ5PÜĞgL(aÛrÄ„’ˆa1Z,«ÑÀ“°|âÂ¥%%ÅñGqA—º=w¦•:Ê¥™u•DíÙ‹*Wm*¼ãáçKOÌ}ì€}v÷wi×=D·iôŞ{.ÿÃâÂlf¿€Îñçè=OOXi«üO½GÏ¿ığİßM(`çß™±æ“g/¯µC¿”+$¾èf6 ÆOıä+vµ¥ÔWšbÎŠ}XÎ¾¿"KÄ>ÔjŸÆ^±{éÓØC^Å>±sE Š>4¯â1±É«¸]ìÃí´ùì;ƒx“j¨FX%Ş«İ©{P?İĞ`ÜkşùË‹¶Çì[[ÓT™FŸC%^‡vş}
+h\æbh˜#E1	ö), 4›KÉh#¿b4…•æÇiµ´$N‹)<¸éqZ+½/Në°š~;Në1…wÃSâ´Å*
+,7KD=Ğuü§™tvÇëœÖòò·8ÍGáø=§õœş˜Ó€æ¦iã´*¿J«ò«´*¿J«ò«´*¿J«ò«´«2÷ªò«´*¿J[¬wrÚ˜"¿‰É–÷§Í)åVFç=Íi;“-ï §ÓA‘–Ç¾HÄŒşLŞÎN;SÊ³ø½ª<œç§sRx|)t>ãˆœ.àt§‹8-1ZŸ"¿>¥/sJ¹91–§ ¡SP‚éĞŒuè†„ÅèÁô`;v¢——Ô ÛĞËØõœc2$Tc6ABÖc-Öa;úøU7úĞm¸İXÍ9-°`>º±
+ÛĞ!¡‘·¾ÍÉ~¡;ÑƒØ	›ĞƒµX.HèBz±Û’ıHIé§ BÉ«rr:±	½X	óÑ‰-¼.lŒó.DÖa¯İÕèK‰éa=Ç¦/”g×…„9XUØÄKYÒcTÛé‰Tâ½ìÀ6tññ²«5ØÑÉï°[°škNÂöä|,@3×ë…µÃt;‹ßßÍ9º±«¸¦Ù½«¹¬©¼/ïC×_orÇÆÁê·£ë±	}˜ŒjÎÉFÄær-vp]lû6f¦pJWğJ˜ˆÅ\mèIuZøøú’2”c2Ÿµ±–£y\»	=vr­02y7ó^Ø|²–ÿ;øı¿½ãó|cØ­åœ7b=¶`-G÷¬‰Ï‚„"®¬âõxÍ:ôp]õqÄ.á=±Qwñ‘KX†ÎD0LEf ä*zehØ^ôò¹WQÀfw¶sTG9ò$®µi*2ÊTí&¸YY·9†I&S7—}‡¸·ÏZ`%ÌªX?½\jõ^feŒê_³Ñ16‚ÍXí¼İµŠË‘@ù•ˆİ¿CµŸmŸ+Y“CaòzÌb>¯&cVcº°ß“ğPj¿…É~®:c7r=±9»ºÎ˜÷Å¹»°‰û”„ï»R÷ìMœšˆõ˜4Î‚¯Şº*ÃW·©ş!O6·}I¼%~µ$zÿ¼\³R0ÀF¢…É°9i;¬}u¬«ÑƒùÈ{¸ÿ=ìuC•êÕÙé‰J¥™gîûg&mb6í0NşFÕ8¶%>3c­',D•PÅ“—Ù°ªçÉ<ª%¼‹†l”	-G5ÃØ*>kª^Uÿw¥Ÿ¿Ò&òxÇÆ9Å(æ5“y¹7gm11™kh-Š“uÅñ6W^;&Å­wÌ[ô%5–æÿ&:ÿ£¡ä½¢E‰6¤œ$š7 '>O	Ô°Ye³¨FÑ1tÿ½Ÿ@åGy6sK’–Ó—ÔùVQĞïk-Ç²Š™Õ\{kxmwÒ÷0ÏÀĞ¾6>Ï	«¸RmTíİ±*m·$‘Ò™²Ê¹ÒŸı?˜‹¤†˜Ö™\jÌIøf«]ØÍq‹¬fÑ*f&&düâ¹åqlÜ:GÊ‰#PÕ›aUÂ1?óù1şö¸÷e6¹.É}uïVx…wKèşÊ»™ÖTš:î„\ckĞ1«‹D‰9dôfqÖcMòº;!Ìo©3Ô‡u)V•z—Eåd‘}ÕU|‰:‡Åñg¥êj\•!a×ã±ô_×jj„WG™iÆczL,Nö`ósÑ€­‘·Ä5“ˆŠ*VØ‘õ9¦—èæs|¥»š?V=?ÓóXÄ›9Î‹wbz¸Ç¹ú®C]ÿ%¢Ì˜~‘¬÷ª>eü]lTñ¹bqù‹cnçÌè¶äè^TÏ”X-«‘75¢ÿwˆoóQÇk1Í¸Õhâ%°Œ¯[›Ğˆ,@-êP	PÍkXı>S×ò84XÎcœÚFªÑ€fD¹›Ëãp¿ªÇ4 –ß[‡VŞG–ñVÑÄÛ^Œ%X„¼OÆÇî¨Á",G-§çq/¨ö×€ÆøŠİÇdQ%mF#?ª#/kyYR²Å¨Cj0?^[9XÀÛcò³şçrº!)çÜ¸¤Õ\G¬eÖf–c¿b¥ËÑ„%hÄ2Ş?k¹6.mÃ\4ÅÇRÇ%`=³èÅÊT>¦Ÿ–x›#&ß",JU5×Ó}SŠşjĞˆ%ˆòöça>¿›ñ,â³¨rÎá÷³1²Ñ.âWc£RgŠi¼šk•é ÕXŒj.ïX_qYšRZ¯»kyı—:¾êø±†ké$1Lz6â¦xma|.™?ß+CÓ0ãbšgW	„07Æ¥O Sí#³†dlnSeI Zú;6¢¶’¨_ŸéÏë…iÍœ*—j=§åÉhàvÎöÌÇ­ÂNbA76`şÀıM¢nYÜC¬æV½ZxD^
+/
+‡„ÃÂÿ?gŒüıe&è_&èÿUæË\Æ—¹Œ/sÿrªoş2Ÿñ¿3Ÿ¡ÎŞ—9/s_æ4¾Ìi\éÍ¿ÌkŒÏk$´óenãËÜÆ—¹ÿ¹¹¶&ZŸ¼ş-6Ë{tËnğüÆ¸ú-Ø)æŠSÅzqxX/VŒkiºÑ€NÜÀ÷²ênu‘Écx¾˜í}·ñ8ëƒğ	P&°ßdÿük°yOµI(dÿhràÂB*á
+†´9¾˜0q8äözA˜„sÂ$PaÒP8ÇwH˜ äÍòEbB`8-³ÄV]$°*æGIĞ#HxVpT b¥»‹Û„\ô¹xVÈÅQ!§„\h!—×JB.z„\rqÕ9‚wHòÙ«'Y¸M`=²	.|(¸ .ğ	..4
+.¬\¸_pá€à‚–ó±’Á…Û
+.\ä5Á5ô@i$&¸†îæ§á›Jøe§zÙÖÎ/‡¯ªçÅKÕsí•m¦Ê6µL-<G=O(TÏiÁ’~v6ZJU;'N	ì3M½‚„¾!ğáQ!²	*hã%!m8?Trà¨ ‚T XŸrL CGIµ‘*ôC¤ÁG? ÔzaØê(9P½¾ƒgé;8Jß@ß¡ïĞßÒßâ6zéœC=‡ôÒs8IÏáCzZz£géYúúØèÛ(¦o£Š¾•ôm oã(}Ò·¡£oÓ·a§¿féãGFWÑ_ƒÒ_Ó_ÃNBE}„¾EßRÑ7‡Ê+Jq"\'|Á8áòÄ‰4gIŒş|èo“|‡„àeˆ:"äa6J…¼¡àT_LpU®÷Åèï†¥°ïÑê)ô4dzš}|††DOc	=z½ô4´è gĞKÏ ŸÁ~zÒ3é†2zvz}}=ƒ)ô"ô–Ğ3ĞÓSCRØ£'‡Bs|ÕNú3ú*\ğÑ”ıO >ú}…ŸJÂÏ¯ÑŸ >ú:}e(×‡j} ¯ÂN_¾Šbúhè?ç§ù”j=
+=ŠbzUô(éQ¬¤Gq?=
+-=Jó†VûÒªMô^×>:„?ğóø®‘¾H¨fAIDb‡ĞÌkJ"ÒÌkJHB4zèá’ˆÄ¡û(‰Hìºã’ˆÄ¡¯ì.‰HìÚtCIDb‡Ğê%‰B+V–D$v56—D¤Ææ’ıÎóù|å‰Tm£7b
+½z#–Ğ!ÒÙ?üMd²}k¨ À£DÂ“
+|ı‡Iÿ¤¿‰ô—ôw“ş[IÿnÒ_Iú¯'ıaÒï%ı¹¤?Bú è'‘‘q—7éôÿˆô÷‘şé’ş|Ò/‘òHŒú‡”òS?W3££şákf—ØªmÔ*êÇmÔG©'©
+¿ŠPÿ°”§2gå²sŞpA•z=yfIOõBz·Ñã¸ŸÇYz"ŠéqtĞã8IC€G=•ô8Ñãø‡BC‹³4÷ó£æ¡˜æ¡Šæa%ÍÃm4Ò<h¹8R?(zâ">ËcBÇo¤~ˆô8=Îÿ7 ?õGrì^{Ø>_¸ßKl¹¤1WÉ¥åp:Ù§jzGŒXşÅò×¿X`¨6ĞûèıÌuÓıñóıCËñÅÈ7‡BG|Õ™äÈ	|¤!„Ì@¿¯Ëà¥ÏÀGJ†¼-¾±…
+}‡‰•İuĞ÷7ïyß¼1JúŞ÷ñı›ÉïŞ}æ ï´÷.ßkÅ1=ò½Š2ä;,qÖCŞ¾½ÎYw‡bä‘!ß­ìtĞw‹wo£—Wt«×÷ÅD±ùšB+|ó½wùj½«|‘¾˜ôUy¯÷Uª\ÓØ=}S¼G|a•,ğ¶ø&yy§Ü˜HF|Ó–//‘u‘BİCºV]£nº®DW¨óë|ºG—¡OÓÛõV½YoÔëõZ½¨§zè3Ø÷ÂÂìcÇZş¹i­È"§í”Ùg•™ë#zŠ…Ó…zZ¿l©—u¡~•$¼,#Æ¥+dM`‘ÓêQß<G®é”&¹<\/ë–\×:HÈ}QyFX¦ûbÍ­1¢°¢=ö“ã‡@ˆcÏ½v¸çŞhnçUîª´ÙŠ¹µW9tÄ)ßIp£sæÈÕ/kšöôÓ9s¢r	§%gN´^şöÓä‡ÈGäb]í!òìm=$Ì&Õ5±ravm4Z#-œùºÚC±S´õ>ãƒ¤ÏUùQù‚ä#Æ—ÏNÑÖC‚œ/h0p>‘0¾Á¾üºÚÁü|Îã’ĞÇyú\R*ÏëÁºÚÁ`ó8ûñ:çyİÙÏxäÙœÅë­«Ìõr’/gñ’lÎÒ2ÆRg¹+ÉrïI c<ìm=d9—à±œ«FÃÿÕW÷œp˜ÏŠvµ±ŸuïÔuwê:ä»oXçf¿P+vEã¿÷êXÕµ;»åh »Vî
+ÔJƒ³Ú®RİÆªgjÑV×Ü:Øé®š™Uè¬Ï[RV>®¯»’}•-¹JcKXce¬¯yåW©.gÕóX_å¬¯rÖ×¼È<Ş8Ô—´ê1'ZÓ¦‡©É˜VÓÚáñGç8í½³9†gùİ·z‹ OÂÊæÀÙ˜Ã«Šª‹ªY•^ee¿İ¯rß:Ëï9LŒWÙsdG`ÂÛwôí€»n}­ú××××·}GßöLáê1Ü÷E¯p8\'G:kû¶õrÁ²z¹jéŠÖA®Nt°!É3e&S]L9¦N^V/Ïd…‚dde•¬Ì`ˆ3~~şUiÂáfıôÈ0‰ä’íè‹
+rn}3•Óê›ã?’~x¬è‹"¼½„	59NÄ¿§6æÄ{û8×ÅöøY½3Œp_B%ÉS?ğŠí¼Y®Îp[kµU˜.£>aŠPŒ"ø„"¡%ğ	%Bq$-äh¹Ï /÷™Œµ>¶Ö—h5Æÿ‡jH
+endstream
+endobj
+18 0 obj
+<</Length 637/Filter/FlateDecode>>
+stream
+xœ­TMoÛ0½çWp_m3`.I‘’|6Øm[në.ìĞfX–Ã~ş@Yr$·NÚ¢ Ò¥ÈÇG>û  ¼3ãáç-`×“¬
+ØÅ^ˆ‚O®JÔØmRÊ-D4{“¬åŞÀÁ"Ü,~-Ö‹/‹?÷BDoÁ<×3©y!Š#d@W0Ì»%E
+Îåaó÷òÂ‡ßó¸PctMÆËc4\õD†ì	!Œ9¢æYPúâÙµc$)ıv`.5Ç´ª”EŞ©¢6¥ÈNLÓjˆ_?=	íÛ,ZŸ–îÍS=Cë“'Ú’ãP,9‡›ÚC±æ‰“20»ôhnÈtl\ŠÆGP^Úé0ÇÑÍpÂÎ¼¼6?®íàñ½p,"Zkoñ~«İåVëº9„Õí÷‹+D¼B¤l9[—­d«“¸Ï64ñë&k¿t¡#ì]Ğf;„ÉMŠŞYşX}^|\İåç´ìÏ^cv*í.IÙ>YqÂ]ü<÷uÕù®a1iüéöèÙÛC*#Î–±n’édSì¨ùº%'GZâ¬vİç§</Öù–H?'Òçp+İëºõÛ×j-y£j]%›ò´›Qvû|İ
+iÜì*æÛFcÅQ3+ØI@R™û\ĞQdœñV¶Ó×~?i®$QuymÎµ·J–“6îò@\nÅ¥{Ğ”L /êáYCµm=Ä3QÕ  ;ï4ÈS^h¢“BM¾l¸îí|eÇk;ŞØq¶Tí(hˆ)ûÌóŠd}^´wq¤*ã«9oiçÛ­ü¿<›¸[Ù/ƒtLqòAGZRìĞ{Aß¬üxçã
+şNñLÓ
+endstream
+endobj
+19 0 obj
+<</Length 35/Type/XObject/Subtype/Form/Filter/FlateDecode/Resources 3 0 R/BBox[195 70 655 150]/Group<</Type/Group/S/Transparency/I true/CS/DeviceRGB>>>>
+stream
+xœ+T013P ACKSs…ä\ı
+—|®@ _º
+endstream
+endobj
+20 0 obj
+<</Length 5470/Type/XObject/Subtype/Image/Filter/FlateDecode/Width 460/Height 80/ColorSpace/DeviceGray/Interpolate true/BitsPerComponent 8>>
+stream
+xœíİw\Tgºp÷îŞÄŠ¢ ‚H@Š4)J¯¤#U:X@`¤*ÒP¤ÒQ©4uMß´Í½7¹¹woÍ~ç}ÏÌ™q@“5‰óû“yßçÎwsŞ3c.\¸páÂ…—W2øÕó[ÇS:/t„ÿéı²ÜÄŞ?N˜?½„L\ı§YÏø}äÔ&7úg1yM|^Ÿ4LWró1]2™x4qJ|ƒ™¬ÌÎl1™#&âÆ‰”b¯"†_¬³xß)û\¼gØØbÂR¢(s™Ç„Hæ?'¢ã…Š±}	k³•Ÿ~.íŒW6b…ñØr7›‹MDÿI’…L±"ÅŠô$acÏç¥‹Ğ%Ùülm–²@XÀ+l+"û*ªNÈâãã1tœ@!c´øL—Å%$K124o²ŒfùsÂŒcMeª‘Út!\TàÏg¤d0ÃËà
+Ó²]Å°şÖ†lAa?Å£t°Q4*F¸(Š_VVVV²²²
+³šDÉ…ICñ'Ñ"¤"ÇepAX™á§ä›2c*L|)/µ¥´TVØ•­ú«›Šò	…Ñ¶ê1vŒã†jÄÁP‹J"£¨¨¸víÚµJJJJëÖ­[§y¢Q¥YQÃ¨Oò8ËÌÄ2XKÃ°¬©¨¨Hø	:ÕFidfŒ˜ø2º["Kš–¸²XEPR!D¶!#È ¢öÑ£x„ä(aC4 0äB*TBtÑĞĞĞÔÔÜ°aƒ––––¶¶¶¶®®®®f#É&Œ>Æ`ÂÇÉX:‘TzPêÃ:6lĞÔÔÔĞĞ@„GqÄFh`dJÀ|^Ğ\>-ÈbÏ2®”•¨>cú‰Š(²Ï PàGù¨µ:a{óMB¦®®\`…NH4›7›˜˜lÙ²e‹©©©™™™™9d+fÆb‰±ò"ãÉ\,õLMM¡º‰‰‰±±±‘‘‘¡¡áæÍø@xmÖÔDe@FaÌğ".µ¥²¬ÀXñ,LP…LÙ¢/›‘(""cÈ"DA))Ò~22ÈGôV¯<EE°£rjjÔM[[Ñ6mÒG0Ğ+€#°Akk[[;;;{{{GGGG'''gggçí˜·0....®“ÀH2‡Ì‡JNNNP×ÁÁÁŞŞŞÎÎÎÖÖÆÆÆÚ_`æÀÖ Ì€Ä L|ÕÔ¨.Ø**íêÕT`edHÃJIU6*cJH©èK å32Š¤±¡¥¥±	àŠ+±ù¨ŠŠêzl:B§·q#Â›‰	¨™……¥••µ-`988 Ínnîîî^^ŞŞŞ>>>¾¾¾;wîÜéçççç	ÀÓì	óucÉ,, • ¢¯¯¯···——§§§‡‡»»»›ø=;99‚µ­µ• oİjÂ&&è¼7ê\lİõª**TV[ÎÆ„ºUZz•t*š")íR¾èÏ÷v¤½8kt" ¢!t!%”•[§O?àèmÒ§v[@nÛ6Kâfoj`bîî^ŞŞ> H ³kWHHhhhXXxxxDDdddTTTtttLLLÌîİ»wïìÅìÛ·o_llllÜ¤0’ÌÁéPêEGGGEEEFFFD„‡‡‡……†††„À‹ ((ÔÜ××ÇÛÛËÓÓÃİ”Á…íí‰¯%´°¹™éj«¿‰%°àŠ¬p"U:LtÎF@¶§À‘2ÎœI%$æ#"ò	‚|@]ÊÇè!­Ğ9o8tC6@1àŠˆˆ©0œØØ¸ıûãããy<ŞIIIÉÉÉ)))©©©©iiiiéƒCŒŒŒŒÃüdò#øŒÀ¡8	§C¨—’’’œœœ””tà ÇKLLHˆß¿?ğ}÷îĞê°°PP
+ bŒ¾®. ëè ¶HËÈX]>+K•
+¦@
+g^9“ÊxştHâHùŠzutõ ıèññÀèü .$4,<<"2*:&f÷ 1à:p 	¤RÁt22gffeeegçääæææåååç9räHaaaQQQQ1ä(æØ±cÇJJJJO#Éœu
+¡jAAA~~^^^nnnNNvvVVVfæaÀö´´TĞêÄÄTŞ·oïİ11ÑQ‘ááàº€¶-‘EXtV=]P…^T4¥¤Q
+J<
+'’:FF‘ *(¢¡šºnÜd°ÙĞØÄÔÌ|›…•µõsİá†zìäbãÀÇ;”œ’šš–d \yyù UXX@@süxiiYYyyEEEeeUUUuuuMMMmmmm]]İ	ÈIÌ)ÈéÓ§OŸÔO|Fáp2‹ÔÕÕAÍšššêêêªªªÊÊŠŠŠòò²²ÒRàúââ"ğ.(ÈÏËhT>tè`zZjjJrÒ|ãbQqÃBC(-Êºíp¥®6ÖVÛÌÍLMŒ7@¯jmĞPWCSEBÊˆRPê)à|I>$8.\(%½x©Ì²å ¸Fqí:e•õjÄPßÀĞÈÄÔlë6Ktt@wâGø@àÒ\ÆapËÍÍËµ"01ğª¬¬ªZP©¯?{¶¡¡¡±±©©©¹¹¹¥¥¥µµµ­­­½½½ı¤sÒ	¹€¹(&ä„ÃÉL,ÕÚÚÚZ[[[ZZš›››ššÎ… Øz]]-`ƒtyy(ƒqççåæ‚ïáÔEÜÄ„xB²–¸z¸«“#¨ZnÛjfjbdh OLÕÖ«(¯[«¸D—/“YºXZj¡äğdq>GS ‰óÁq	0®\-¯°vİ›*ëÕ5µtô6êoFC+[ tÙáæáåí»Ó?0hWHX8ú>Ğ£xÙ9HrÇJ¨[ª8qÈ ¬±±	¬ZÁ	ˆÀU.]êêêêîîîéééíííëëëëïï¿€¼Mr2¹:Ip ¥Ó°ëïï‡Ú½½½===İİİ]]]—.á+ ì¼[Á Ï­d á*ê[ru7'›Ò‚,E×ğ°]Aş;}½½<Üv¸ ª­•šnÖß¨§£¥©¾^åÍukäW¯Ğ%à9_‚pò5'mJ"9köÜyó%£ìŠUÈ¨ŠŠ›MÍ·YZÛÚ;:Czzûúù‡„†GFÇìÙ»?>‘‡~‡2geç ƒWQYrĞlgêÏ64655·´¶¶!hõ"ºŒŒ\»vmtttlllìúõë×oÜ¸qãÌMš[˜w™Ü	ÿ2™Ej@5¨
+ÕGGG¯]»6222<<<4„ş äÀİÒ„¹³ó<·µ¶¶47556 ï©S'A·º²‚¡EÙœì¬Ã‡Ğ•—¿?vï˜èÈğĞà@?_oOèTgG{[kËmæ¦Æ†›PTAW­ÏE’óçÍ=‹jNØš¤)©¤Ä‚…ÒKd–Ë­”WPRVUÓÔÒİH­lìœßruóğöõÚE÷ÅÅ'ğ’RRÓfdfåäæ)*>Zr¼:èF»æFîº[ÿåB`#€R¨„8ÄäÎ;wïŞ½{ïŞ½{ãããã÷! ï‘<¤yóÁ¤!c˜´ Ã²PÖõîÜ¹C^Hâ Ô#ÈŒÈ Àà{ÑmiF[hÜºÚèÚÒã%G‹‹äåædefLOMIâ%ÄÇí#¨»‚ü|½=Ü\ßrv°³±"¢uµ4ÕT••äWÊ-—Y"½p£9akRÊ×gÎ+!¹hñÒer«Ö¬UVUß £§ohbºÕÒÚÎÑÙe‡‡—_@PHXDTÌŞØı	¼¤äÔôC‡³²só
+°¬¼²ªº¶îä©Óg€õ^W7Ğ¡ÜàÕ«è6:
+jÄÄÀ¬ˆ˜G=~üøñÈŸ!O1’|$ÈÇ4ŸLfk-Dªâ¸¬ùèÑ#ÂìÄ¬Á”‰1¢ïÕ«ƒD·¯l	-Èì™Ó§NÖÕVWU–—kaA~nvÖáCé©ÉI¼„ı±{c¢"ÂB‚ü|¼<v¸8;ÚY[n551Ô×ÓÙ ®ª¼vÍ*¹eK/’”˜;{æës‚¶ÊYsæ-X¸XfùJyEåõÚzúF[Ì-¬í·»º{ùú‡†#bâäÔôŒÌìÜ¼‚ÂâcÇKË+«jêN`ÿ55·´µŸC>ªxÄnúàĞ°!C.BEŒ—O!ŸA>‡ü…ä&_
+òÕ†5…_†–Å%p1\–ñ'æ¡©2S`ô½uë&ôïµZ"‹°çÚÛZš›°_OÔÕTU–—?V\X—›™‘š| IÃCƒı|½Ü]·;ÚY[˜o1Ò×ÓÖX¯¬(¿r¹Ìâ…æÍ™…˜b“O)!)µtÙŠ5J*êZz&f6ÎÀèµ{o\/9õ`Ff1,«@Â3õMÍ­mç::/@û¡ğ=h»wÑn|ä>|Ÿq5DC2ÂE©"8î_C¾Áü•æ[~şE$ÿúB%¨Ç¬@ÖÃ¥{Æ›P#3#1 ß÷>İñq´}—Ê]DWhØçÚZ››êÏ jE1ÍÉÌ8˜šÌKˆÛ»;*<$È@l,ÌLô´ÔU”Ö¬X¶TJR‚)öK)¥edW+ªhhë™YÚ:¹¸{û†„Gï‰ç%§<œ[PX\RZ^YSwòtıÙÆæÖösç/\ìêîíƒ@â|Dâ=~Lè ;²3"Æh±È¡ÿ7Ìw4ßóóï"ùá'Dt® *³Y•Ï×¦Î‰»y÷ñc†–È,º+´k_ow×ÅçÏµ·67­?}²®¦²¼´¤¸° 7ûğÁ´d^|ìèğ@?ow'[K3#}mÅÕ²2ÒSÜYÛòµ™H)'¿n½Ö&ã­Ö.¾!1ûöó’Ó3²r
+/«¬Djx©»§ïòÀ•A*È ‚ò¶ctNÀÆñ¹XLä°ÿ?ÿ)œ¿M˜ÿš Ï)-X“M/°f˜)1¦¼—Øbã¢,Â‚+e¥ªƒW.÷õt_¢¦@Z]YvühaAnVFz2oÿ¾˜ˆ _Gë­Æ›´Ö¯“—CÌ™¯‰kLÚ–³ç-’‘[£¬®»ÙÌÚÑÕË?$rO/å`fNAÑ±ÒŠêº“gšZÚ;:/võôõ\¹:4rmìú;7o¡ >@ğ>Ô#xØtHGà¨ƒÆ{–Iã¿Åäş¡ˆ«8Ñ@XšL…©/ê¢-¶.Ò¢,À‚ë8+ªŞºùÎõ±k#CW¯ô÷õt]ììhoij8s²®º¢ôXQANæÁ^ÜÈ/WGk³ÍºêÊkäd¤Ì›-¶1I[Îš3ÑRYyeu]£­voyú‡FÇòR3²ŠKÊ«ëNÕ7¶´ut^êîÄa4|÷6Ÿ	 ãGô°ï±#r,6Q1ñDÿ+6ÿ÷#~ñè¢Ê,`¢Ë·EZì[lZÆ•°¢*ƒzû]4ÒŞîKm-õ§êªËKŠ²3Ry±Ñ¡şoÙm5ÒUW–—]ºhşœYâ,¡-%/[¥¤¦k¸ÍŞÕ'8*–—•_\ZUwêls[Ç…®şÁ¡‘Q@¼soüş{ßçA 6Õà	è„ÙÄzMpÄÿÿWÊ‹€‹³yù¶-Ê’–°Uõı‡ïİ¿wHGG†ú{º.t´5Ÿ=UWUZœŸ•Î‹
+öqµßf¨«¦´jÙbIhL±–øÓrÑR9-s;Wß]1ñ)™ùGËkO5´œëìê½|ehdì(Ş ˆ|Ã¿|§Ğo¾ÁÓ'?Â'Œ'$7!Ú‹íü\iQ^.Ÿ–WÂúí· úÕW€Ê˜éƒû zcldèÊåŞ®Îs-§jËæg¦ÄÇìòuµ37ĞRQ[ºb>k‰§Ø¹¤ŞX©¤®gbµİ;8&>-»°´ætcÛù®ŞÁáÑ·nßğğƒÇO~ÈGüš4!K 
+ó	Ù½Û¯l^XÈV–aå«’VıšOúáÓ'?xø`üîí[7F‡z»Î·5®)-ÌN‹	öŞne¢§®´ò©sÉIVœå<ÉÅËå•7˜Û»ùGÄ¥d•ÕÖ·t\ê{{èÚõ›·ïİGÇ>şô3ªˆˆß}'LHıX|Ï±ûqZä9¶"°D•…úİw„”ˆ~öéÇ¡çı{·o^¿6ôvß¥–úÚ²¢¬”¸7{sƒÊòËKÎcÉÿq¹DvŠ¶¡…“gpLâ¡üã5gZÎwõŒİ¼}ïÁÃ !’8B/RF@$†|Á	õ~üdBY¾*c
+¢z=‘óÃ§O>xøàŞí›c#ƒı]ç[ÎÔÏ?”ìéda¨­²Fv‰Ø˜ÔRbáYU#ËíŞ!{’2ËO4´_ì}{xì |ôäéGŸ|öù_~E$áœúÃèø7!G1Š?ş®#FTÈ[8¿ÿÚóÛ¿~óÕ—_|şÙ'=}ò0ß~»÷b{Ã‰òÂÌ¤=!ŞÛ-tTd—,”à,–Ü9vœc¹ß}¦Ïï>Üß$ÿ Ú+õ7	÷^Áó ¦Î{Ü{xÏÓšJïáqï­OŸ÷Ö¹ÿyM“ÿyqÿ‹>ÿ‹æ>#2>#Â}vkú|v‹ûLå4úL%÷YçéóYgî„itwmĞô¹6ˆ»fo]³Ç]K;®¥å®qŸF×¸3šÜŞÓaï	QNnO˜©¼'‹“Û«iêïÕ$Ö“ÛCmªî¡&ìÉím8Õ÷6Êí9:u÷}”Ûxjï,F”Û£{*ïÑ-”Û;êî?¡)wO‹©zO‹gÂzFÜ½f¦æ½fÄDèir÷€š‚÷€ágÏİ›mÆtÉ3°Ü=gLk\qÂÏÜcQ$z	™¸ºØ'3áSÿ­é«”	Òs­_j^èiüÖÇjJç¿z~ëï˜.\¸páÂ…Ëñù;RKz
+endstream
+endobj
+21 0 obj
+<</Length 15862/Type/XObject/Subtype/Image/Filter/FlateDecode/Width 460/Height 80/ColorSpace/DeviceRGB/Interpolate true/BitsPerComponent 8/SMask 20 0 R>>
+stream
+xœí[oãÈÑ†óÓçäb\ÌEâÏ’(ÊÆHŠ”(R'0@°{•³Ş:u5Iù0ãÍîfH‚YÇ&›Íî§ßª®îşË_Æk¼Æk¼Æk¼Æk¼Æk¼Æk¼Æk¼Æk¼Æk¼Æk¼Æk¼Æk¼Æk¼Æk¼~ˆëW¶_;ö#\ñ+S=Œ×x×sÅè{ÏëÃû]¿vì×ÿºÅxÏW{ç+À|¼Æk¼Ş•ïÏÀ! …kù}×¯±µí‡×Ùï{½ªWûŞŠŠ?Zû¿ÃGJ×ÿàõVZ¾Œ¯å¡°îÃÛ˜öñãÇ¯Ş¾^³«_†_±_†­(~úìÚŸ)dÿ|ñ«µäjòãÇocşaû[¸ı*\d¯?9¿…™•/p²'‡¯+ìokJ«½¹	ÖÛrù×N™¯Ûzıñ•ö5Øš­šL¾Ùì&vÛ×—ä™×é]½VK¾&«z ş=¼_%9}ıqı"¨#>;“ÇhÆx½?¿›–×EãBz6ö©8ˆÁAè¡LñUuíçjÒ.ÿF¶„µvYı=¶ìÒµ¢˜ÅìéE{*Øv»eß¾~“ŞÊôb‘¸äı7’7_°Š¤ö¨&îU2,ÏŞ®A€_%¶õ ¥Ÿ“ÖBæß È#‡ÿ÷¯×#ÔÃóYl~`fÌ!T^å$ëÃA6ö©¨0¼F¿ ºĞúìj?s>³ı›ìœ%ÁÎÉùœÏYY.Ërù8du}[×÷ûWlíz>`í¼m×fE±<½«ÅÒß*F§¨ıw©ëÛÁç:áúAE¹zãš´ŠE%¾éì¼;÷ £[‰=Èê®ŞâsÎ},÷˜¤ò øy×ŸZ‹!t@|ÊÎ9ƒÈìa3¦êÉÇe•Ú5:ìà±Æ€Dåa !1°C?ºĞ:ÒòÜ?Õ«¹X{‚­Ú|Ù±²œ‚}2Û®Òí*½¬ÒËvØöë[²%Ûã^¬-f¿©ÙƒìÑ\’kå¼Ğ‹lW©;{å²œöëä©^=Q¥Á´¹V+ê¹Sùì{¼wHîîĞ İÁuÔD{>{8?>ıì±<d'•_#Œƒ$~„GüGaiü±„h¡±øü:Ï9;"Øb¦ Ó+I‡Jæ¤ƒdDÈ.cuWU“†õÜws=°.`M€æ°óéX¥f»õd·\vK¶}°=äÉÃşS»I½U_&Çjé­Î6¼NœëOçúÓ¾XÚC±hWÓ¶d[šm×Évmû
+úC¾§Š<w5}¸R¼}±àòãEô½ê,é¼rõeÒ©–‡ı§­·}XerİúÚn‹OşÆ|ş^ìøšşû½İ“®bYİ¥t„è›>œEE{,ÇL€¬:yˆÆŠ‡»’x Â&ƒ_ÂïÈŞ÷ÂéU–š"©£è0B»â³#;Mp’WîÉD¦ùİän+3ÏI9HK' #N:HrŸ‚|rl40zzúnî¡G¸û°¦@m“:_Ôùâœ/šÕ´ÙL›Í²Ù,ìl—MÙ‚­.flü
+Í—ySŠ]Êy›MÚl!V-vùŒíŞwì´™7ë©Ú¢)aÛ<ÙæIûİÆ÷á{âæú “+ l5ïÒ
+ßVúF°ÉEßöeÎõ`ÕbµË&\{\“\«¨ŞÕôL^çüğÁöéşûzz{nÇ¸«·ÂêˆÒŒè>ŸÎ2–“)Ğ!ñ“Ê¤“Æ!‚1™t„q_B¸Càaü>ÏŞ÷ ÏÿêÕW§±.}¥*GHYˆşG)z¡ŸÆO“ª9Ù#óä¬ïoûØdfz`²+ÍJ2Få'ÏII‡Àcpc02=/Ãjîô„xÄ:âÆÒÌa
+íŠÛ]‘‹t¿ÂÊE“%lÛ|Òæ)[ıeVofØb¿NØNeÒä“&OÙz¾ù¢^Ïëõü°6ÁöÙ”,İgé1C=4ÅÌÙİ©¸k7ów´Sq×ÀÂSPÿT 2”Ç—ğ@Å®×ó¶Xt^Ê^¶É'§Rêa¿N›Åaƒ*ª¿Ì¬Ò¶ùÄ*s_.¸†EºƒİrıüûÇ|yŒØ>á¯i$çoÍô¾ÄÜvÄ*«¨Mr¢Ï¬¨#8™-bX6&G@¾¿õ4æşâµ±	cåğßƒğÍÍ¼öø}{¯ƒ÷/?æÕ×¨×ÔéK,r”AÚñâY…²e„zñÉŞSé&n8nÁSÉÉn¸’3’—ÆLÑ“Ì:STÂ5^šzdN2$Y+!I
+•ŠÂC…aK$¬¿ €Üß{\6PNà€†çYz(¥ßó»¦˜7ÅüTÌÛõ”ßâ%°2Ùó}1?’5›Y³I›MÚf	¬„Õùü`VÍ÷ÅŒï~$C7‘µùVŠí‹Ù¶0ëüş›Ìßç@…±ñs»’%\NàOUx©E¥—¥·æh63®®ŸCIÕ•©g±¨J›b~Ìï¸ezÈRÖsÃş>KùKŞ=Ò'JrcøÄ£ûX¤Ø†kbu¶¸8Ju>›¢œWg!³ÃrÌd”m¿^º˜F qŒb<È¦Áaêk^„M/—ˆ„ÇoP¿×Ù{Mñş Ğ½
+UGT¯N#œª.í³”éUª
+5çİôgu/âó‰ÊüìÀ³GNñÁ=6E^*3˜ìJ+-!#›õôL¨ÜyNV‰Bra„dÈªÁÈT¬³)#‘»-“ĞhôcîëÀ7cš L~rÜ$M™6eÚæ³6‡î=óC1o2 ä¸I›<•‹¶˜³í×³Ã&ecl7‹&Ÿ›QáSo{õ†mqĞß?æócı>p±Ib[|“E7ÁmƒÍ%ÍeàòHÙ²dŸ%ÂëÂÛáe	ÈV	ûõÌ*”£CÕ¡~R®OèÒ|Ñæ3®í£şÊ|‚¼°yn$7†3½¹0´ëljÄ&\C™³7J6FtS>ïˆÏg‚3i&3CËÆdÌd‰i|YöiìQl~2I|?1=l¡	SÂÏá×Ôo—½Ğ½CàŠ×kİÿ%ävÜƒj_£2Q½:…›Ï8%Ÿu)»öì×;Ş J ­ïoÙ‘çÁ”)Šq¶E·ä¹›Ï¾[OhZs:&;)t)ğì’“İğjÁ"³YO!!¶KÈKb¦“\éÔ”ä>#T²zôœÜ¤5 yÇ„<mRÆ£±‘Áx(f†Dæ!‘p*T÷<î€8Â¸Aä„7óC@z,Ó¶@o3•¸9$nƒÒÏé‡ÇÍœ$I\S­å¢!<²ÑÍÁg6«ªWOåâP¤füRÇÍâ¸YÈ¯ÑSœ-Ìû~¥ÑİÂPrº3?…ùæËp*^ßÒojáa@4[S¤‡ra/ÿOLä)›9)á¤)H¬¢–èç~ê-Ó#ˆ7ƒ^ÅŸÓÀƒK)ÀWÈ+Ø•çáøèÙèVnëK\«	Ô'¥ô¡¼«	ÑÏ\È¦˜±fİäé©tX&&ããn—Ìdi  Ñ¡±¡øÁ	cÌ	æŸöy¢FŒb¿¾İÂSP4_2Es8‚bç3Ç„ƒúñ
+>°î}$ò¶­œâ¨ë´î rÿò§Ó«êş{¥CÕÕB¦âæÇ85ïızsê«jB ½!-jµh'Ç9Ğm"â3âgOœCä\xlÖ™0^ö&=”	z’iÙdÉisG¨dDœ$Ñ•’'èæJH–…ÆF#):A"ñĞHÈ$’à5¹û3ôÀ¦-@c¨ÓC‘Š¤É$ @ñÍI4m.šM‚eb²í€ÿK›L€ÏN4•74¥z,Ä)£§Jÿ&Q=¬|µuşPğıåYîé2.ˆÑÓK)¹[¨v¦¢j×ä‡J@…PÍˆ¶Ï~
+}S¾!PÌ7AUSœiÌÒûLHb{"H0Ç'€½éæmQï„kcµo¥ô‰eö&Ui=#‡rÃßæ,e2“~&,£QqÄcŸ'5E9Èm± ±Êã€bÆÆa–ÄÇ- Ìqc‹;Lø½©WsBh‚Ø«‘‡x™ìõÔí 7R¹}Şşå+Y;z•ÅêÇªìõ³Ë/ş>•=}só§¥%M'±"­ş”µh[Nƒ%ŠŠå¥œïB½ød~«´^xšàŒÈYŞ*(“F±©òP‚ÆP`-$,•û<âä÷7¡˜:<‚,´ å€mIT$Bò¤¦´ãSO'f
++ĞİĞeDÚCE?§>Î¿O5yÜ(ù¨ù¹LÜ£o:BÒØÄC+\¾mP’x"zcë©sĞ®şİ“ hT7‹’`@(3ñ4±Ú÷¿l”æÚàAGå®Iø_º-ÿÍŒ>
+ßY­tø+ö™óòûO©N¸T†q~º ›$q‘´„qrÄM ï«Ú›)M2›x>ïYQúÜ‡İ”j	ĞÌ,˜ÈÍæîX,Õ¼-ï<½<f×ëù¹G’X!¼ËgŠU#Qg‰ÇoõOÆïív•Ò¬œcoŞ¯!Ú Ô¥8Ã£‹0r5™áÃu}ûGQ­^²²^írÕAõgªjÔ@Tñôªû§zîqz¬ÒËnù'¥P¤ìÑ3HÛlrÌg§Íü\. DËÇ<)Ú		ºÏ¦†Pâçô€ùùi“Ö,;7‰hNœ¢6‰œğÄ{Ø„Ê•™R,2Óu4’‘†J€‹™	8\dp‰2¤NAıHè©H}ŠaÈxF¡õt%jÆ`ÁÍ: ƒ× )}œC—ç %*•ıœşÖ~Gõ[tŸ YeF&DG‰Şìn³´ópöÌì«Ù·YDà`Ğ	ëX4º 0¼^ÜÚØ„Tk*×ÈCU”)d…6½W$ÚñszYƒ?¿>¡|˜jFD,\ÎğÑ‰ŸŒn4’@lşò}U{óà«ˆ¦8-zDÃ|vpFˆÌˆËO(’#©ñ>¡R8!4†<VC×9:Z"ˆ$;OYï×T¤
+Şé¹\œDO¿…0õËì} °ê^ïM½)uïº¢uW«¶¥3‡Ü>o½&nÿËtíªÖ€Ö¯%²qU•j€ê9©ïo=QOåô²M÷Ë£ªSÆéC¡íœ/Ká×›"e9Ê ­ñ;i»&âUw¬B›Í¡N”@(|ö2m+€´¡Fèø¹0x¢5fpÉ™œP¡¬ÓHdrèoOî6\?jä 93Ğ’ûİº@Ã˜$RË´NDšGîÀpĞÄT¤B
+…TÎu V+š“£¯Š2BA[ÈCÅãŸhĞÕ,:”ü‚cÃãTYqT½L-Dbå¶î¯8ºH$‘„I(Qàïb‚q»yx\Tcü±,rë¤/. _Ê½>‡d;…±›®a•¸¬óI®3{YjZ„SÅğ}YF¨ü9?Ñ[³@U‡Q|ééÒºHÓJÌáL÷2óHâgM†¦ÎAr•ÊIS¤¤„‰ÆyŠx>»ZD`îJÃ9Ê*Hbë†$†Ñ=Y	«;˜ºp½üB‰úåøƒ±‘‡5Áà•€Ã?Š6ÄÔ½¿=Ÿ=rEåF¼å(nÛ²ıoÒÕ­&YQøv)\m?ß°R5¨òl>kT&êñËä\jËeß6›¥á>¹¥Z&+Ò}œh”dî‹Ù‰œ¢DÑ¾”¤|÷šQ‘¢ŸéB—ø	Î2İSó–i"S°	‡wÈT£FÀ$ sçTN¸®¤xTQÊ¥b*RZ V»6ê;!*Ä0Í#
+$È0Õ$ÒÅ	IĞÑ›êözN
+uu&%„/úĞÃk†‰ûÆ˜T˜{É7[ ¿šÄ09q‹}ÃökÂî éX˜´rK«Bƒ±ş­ÃÿezXŸ>½’_ï©xgªã¹êæ„­áYã6!k‘buçC0¢íÓ>+œiÔ2sëâĞ>q&S—áÛJ–î@Ù{xLÇ{êP$b¹a‡ênôhtÀ¶À\
+M@	k‡=‹i`Áo†Nñ@tyÔ[±·)o³@Úry®?•º¬u9ÃÁ+*÷óğ–²cqK°õa„ß”´0ºŠpıú1¨VFk»,H¯f«õjî Š©Fvùkøû¨œ/ˆÆŸ {d:QMr­àšÀRD„xU<z¢
+ƒŸ^…(ĞMıèP.¡øSãf;üÄ°ëáI#¾ö2ÎJuØ$43D‹‹r,—%±¢– 'ëví¥I·<ª×Ô»È*>uöl¤¨óîàÆu¢õbÓÊ¬Ê‚ç®	SWb‹úı—C%ƒ˜•G8
+U4$ûN
+¶KKÑç")989ğ'ì,{=¬”¡Wúdâp’ÕÌ.?ßÇ8Ï®„… Zc¯µ½yÄse8tª+námòıéqEjÕÛZçà Öøejº
+gj'Ôt­-YäJƒcÈĞ¥’»ÅëPÆa–ÄÜõšÍ‚!ŒI”	Ì2˜'øåÁŸ Àèøˆƒ½y PÈ4è†ÀH¤u1AÃA†v“>Š\@Iy›eÉnp±¸°¥0‚“µ´¿Í¬Ö‡N»]ÿSËå×õªõ²Úí0:Ô÷·Eñz…˜ê~}[U\cXqP½”óã	!{Œ/éÓÖX›ß¬ÏáÏ&I¹ß ¹…&Og-&ß9¼C™ØüÕhtŞK#”AV»0GæÉç"ñi*…ºdmcÊŠ>4'=:Y’DØMØBòŒË<i{Âdn®ê—©wÆt!A¡?×°…Ì7ÆF\UÓÒ#¬n8ñ)@3Zà´ã¡«D!z¨¦Ğ„rz.ÉPeL¦Ry³Ù®.Ğ$
+1LHŸú&-}”0èDä©½ÈÂJ1úÃNlÁ‡Ùy§G;-ª
+Ù×ªÓ±Ö„üªÛ£Of<ç¯Ï¥â_,ÕQ¿¾âšCUji{ÖÌ¬áQ#”ßä_`äâ[ëĞLÍ™¬ª ²Ë+“Z¢È —„›%u(ótX#ßF•¿²¸ŠTcÁ$ïYS§¦´
+ts8¡{
+ëĞ¯	ÈŞ(Ö3€9Åi@
+ÀBAÅ&¾=rYåMëÛ’xdİß	¶—Ëª%¬=âŒ´L?'hß°&_ÛöG
+£k‹øFÛ~~,—ŒVÈòbv!½Š×Ù&¬fùì\.ª¤ÁğE81 c“æccö|“bªQì’.b,›"ƒ”ÃşHkÁ¯ét§(:|}àWÀğ¢²“0;&ÜÔÚÜ\)»`õ5ïû[_ã¶|ÿxöŠwƒd $Fd*—Ùúe„ÿ49úñL7:DxP
+¢4‚ÿ›YáUhÇ—_ÓÙÎı7Ò^´şnñŸ¿—ˆµàª”0ôyîéêÂ³ªí£Ë…üMô×œ µ?Ñ8’{Ç(ò x÷ÄV’»áC„+ësÿŸøå¿åFbj9B´òYgÊÔ[m7f×Èu”E¹mKì—²Vˆ¢•$¾å‰ˆ“¿E÷dS8‹¦6T®~iÖƒâx,o˜½”H¦¡+šÇ$Å‹`/êrœªåÜ—X„ÉqR°Ç-M oRÀª˜±¸-ŠÀo?Ö„´EQhôàC,hß°¯EñSÛŞ¬•®Y–Ôõmu?is¬}¾¬—ÇjÒ–X4ŠÔ8$dÒøş‹¦ÀÒÂšÒğö´Úñ„HNÊ•=}ªçôH35œCNœ‹Pùğ|ÂqI²)HF‡¦B¬¢X‚ëçÙ")RÁs^›µ«€M\i·âşkSwÔ	¡Äs`&9û±R5b„ì»§bV}ğ µ”±6‚è„š•Dôªõ•8_3µÈ;èûòWæ§h|ñÚ5Î×Š¥¬OXõÃÄ{˜JÍN4C«¨“ÇiÚ¡ íà+k`A²Ú"»ñBe[ˆÇ*½5VcgÁÙ
+# ¾‰†•¬©X€B_AfÇ¬Nx˜vÎ”l¶‹kOºƒ@•9¬Ê9šdëbYJòNieõt@íæ2#Æú‡õ<¹Ì`Dİœ³8˜Æ
+$¥™8
+"¶Àrº9 HÙ¤'äc`qwÃñIÜí*w-Ñ?$Æ#§{²«É…vBks¬­ëÛ,K˜´„»›¢øÉí{aÖæ¸<`)>Œ\ˆÏ7%
+ÃÂµı|C©Å‹S}–EZo°°vç %”OévÜmb4ÖP’ MÙ3W‘Ğ“6oÎ]‘Ê§€ Òüt”´”v™¢¬f!Ae×Èuæ'‡Ä}³DgÄ×.ãBUNT„äî4Øù
+ÁRƒ¤FJ¥I‡˜€'¿Èì˜™:ùå}LÇº{îÁ®0u4í‘:
+3L]ÉìUŸ´Wlğşşf‡o²ş}zTYƒ6€Ö‹èİ3–¬şşÊO÷ûQEùI(	\Dl÷íÓe„ò„š+†…Ö5ğ¢¾†è8äë¿—N[$V\§à¬‰›/
+Ş‡Å,tÆ]†KîÃV:’2„‘¶!
+VÙNAK’ä?!5;£ÎnRJç
+µš¹h(5!¹¢¼<Ğ"ñ’2*AŞ£ãK2±.¥ğìì\Ó6#ŸoXÖV÷hÚÏ7—Õ
+qZÚ³ß2ğ1Ø`‹b†Y¹5Öì÷X×_®hñiÆ{˜ B+¡’¶DÆ>Í1É2O8ò:%MÙ œ¶§¡u‹9¸JÀâNâDã,èSI©î¹¹Ï}Pˆ÷À%Ù)PuAİÏrm,D¢¸ÉY/ãFÑÒbz[å¤%MÙO|QÃ[h³wSW˜òĞóX‹PSÑ÷šŞD¿­²~
+é5“VÑï÷*Ÿà=Íİù™<S`—Ÿ6Ñå¯§1Da¨ˆØ¼øéWˆ€n—7^Ğ%*x‡è®(
+kÏú^BHç•æD‡,„æÅ´ŸÊmå)Æ@çëY7l^/h$›+tì5ïû©èj‰õYG`Ózmæ	­hæËTŞ/ˆ³®#VSbX¹šb3Ÿ=Öš!O,KŠbÖÇ¬Åf¿™±|Ä`{€Åâb¨k(ğs½¨²Éò£W”œ6S’ìSìPÁ1siÎEmPì”Ré´œ†˜¿N’êt’Lvkã”@kˆ¨K(5¤è˜³oÓÍaŒ6Ç×Æ7Á ÓXÖ>…™}`²’4màa¨s[z+ş¡âQøfòÃgL9.ú,~ÓµŸ8uèárrBE]eÑæA×ë&»ÍhHaĞßaÏÜÖı¶wBµıˆÁ@]i¤¢?yş?ÿ½ç…áŞÇñÍIç«¨Ee.,B·}îŠV<jŞr+cl ±¶[Ÿ.¨EÒÈe	ÆA0é**8x&PtDà©=Ç†ÜEm~^a/†R=!’½öÖÈUCT¡msğ›TçHX¢µÃÈ+Ûi•MÎ5o¹@›ñË!Ì~0H~³ˆıUEì/”¦öÖ^ØÙ’r®°KOr5eºÇ»H9æ™&ñ;x­Óg¼ğº]©d¨›ÖT–º ‘öqËÂÒ¦JYZ!¥“§J‰Yœw{¢Î=9ròÓ-X:ÄLw[½[ zŸJ:˜~2í‘èà<(ûĞë òg¢¬ûÎ”“Ì°¿.@ú§{Ø—ì­¹×s^~Ö÷½KÇ,ÎO,ö¬;
+ô€!=f¸¡2Zæa@İE´{›Ëq†ËCL‰ÚŒUöØ„…Ó'QP&‡×äö/ÂU–ş…`²äT[B¤‘¥îímî¤°š’\^Æunã{4ûF.6­.Dü‘Êò+Î2luÙw³m{CH¤ˆÁ·JÙˆ-Öë´8â3öc)§—¶®šÒ¢Íš°¡vW£èÒ-B”‰Â#–¨S<LçŸrAjÛë@^ı·“4$™ymKnLHŸİ‡îC„ßkl×z%å¯Ò8¬€ÙGå '=!ãø­§b¼x*´ÒöÈĞƒX'@ÙğäTGÈ^²W@éà}{my^~µëš6GA{`üpÃéÍÄëã:€Ú7Â>GpöX¹1~El8„*m¸‰–«„ÉbòÓj’icz†Ë&\&Åùm£>KqCŞ¸%=†´äP<’@åò’Iñ7‘¬+aÛ&›b['ìê dq„;Ú%lŞ¶Ÿ/«¿¯×@âwJY‰å%f?W“İöiÉo°Ye±0Àb/bZ]ÑÎÉ¢6hÚBıd¼ŠæÜJ›]Õø€}Çˆ¥:We¾ñÇÏ“úPa'T¥©§1?%«DAÉ·Õ6mY¢'RLË®z‚dÜËºTìÃ°À—@÷kK\ü>¾×^R›ıé°÷¶®"}Y ¿Ë÷V‘	ÎgÉæÀ{oOÆ]µ"º¯¨;mQ#0Ù¯Ëˆ±,4´«ş§OièÉ:£¦8º<œ^¨ µ¹3ÇŞ 4n`5Ú2£¤;M›q¡]&)¥Ÿ!Ê&Ki#Y _SfÒnó›º¾İí CŞ4ÀGeßX€±^Ä³¤ª&{dg!»çeäXhLAW—*¯ùT²ø_ÖÇ‹\J‰,´˜¼ËJÒµØa˜óSHš¤ÉÑh½'·÷Ÿ>,ÀªÏôğì’Óå v±éˆíßëYTF¼ÂÆ€ÄWòp˜roäØwRå‡µ7óˆğ¯úÊ!PÙÅu—ÒR°ôE8Çˆ˜Ü²„[»İ$ÌsYat£ş‰ÏmĞëØõsW5@gÂLU·Óÿ¦ Ä:{ÈÓ_s¹Í4&+àd–ÍwĞ	à–§ÍšöK©ÖUU“s–x)ëŞ&bùâ„[Ä>3lä’/wkœ3E)T¥ˆÓşç½Ê¢¬09È(Ç[@‡|{EëÚ ×	~†<ğ0{eKfÂÚ™˜lòŸkÚC¨çç<}·'2ã„R÷ÄZ:õø&<şæ$Œ”íáuöûrì÷µ×VQWµ~÷sŸÇõ›@=çˆÌòD·oƒKuèèd¯»(v±ˆ>„ãkÑÍÃ4™-ãW®"€5%LƒbĞÎcV«!oS6CÆV¢ôÚFÌæ²Åv`)nã 4*ËË²¾aƒ~  Gº`£ìùeË'ñ›.°= ›ı§ÀR‚eLIx³uIºË´¶Õğİe¦)¢C	3üC©ö(jQ«Lªä.E}x“~Aş,<Èù‚¼Œhùn|†¿#yF{÷x	İo¼Ûp¾ŠåX0ĞøëM<„u-pD`“ÁÈÜ³º:Êö¥é¾û·åsv+Sp$ËÀ5˜wB³ysÚ6Nù¡t}:ø	'ú!*ûù†Ö~s¸ bì/8¡`¥¬.şÇüQ~,ï…Â«˜%-™Æ{E¾6o¤mF2¨]Bˆ±åƒòòÕh	á?Ã¿%»À­ PsÙPÑ2RuÕ#”!ëEl~'GL5ğ›RúM|ş Ëıíéİ o´(Ãw7]Å ¾Âì‹!„tÇUÿj|ÕÍ#s*»­‘ä…Íyi®‚ßSN—´Ûº§$Àm¯S±Üÿ‡Ó(\°Zııñ›~'c?~DZ¬cÏ	VoU)NÃ®ƒ3ZŸE{óD•D­mÍãHv ğuB ŒôjgióóCU´µÔ@T!à´ÃÒ
+m®!ôÍäì2sÄÅXÆbòK2Àá.„;KŞÃìÂØG )qÍÉõèèR‚Rô#ÍÆ¡¼úIö¥Ñø‡y±jˆÃòÿ¶®ÅÑ V„Ï’ıé#íßòÍŒıúQ&¼ŠÙì±Äù’8xE¾Xğ‹·À~8Ø§—v†çà*oŠB[7+cu¯3Í¦Š4â\[ÓÇÃC2À¦“­ê‡¹h¿®wß…ª„n^AÔ¡¿?Fû}kÀ©ˆôUÔílMÖë‰n‘Z€­ÍŒG°µE= ¸5¼•µûÄ	.;Tò9Sº%ş³ø¼<>Íç2z@_•>ÕØ±˜ÍdÚkdìÈØMcŒŒı£2vŒŒ±‚P?NŒ±‚ÿ~¬`œóò-pœóúİ!0Ú·sœóúÃÎy¹[cîÖˆµß]R¹[ÿ“¹[ã„qÂ¸á•è× ŒkŞ¾a\KgGkiG?ı5âóÕ6®¥ıÁ×Ò{ÂŒ{Â¼ªã0/WÑ¸'Ì¸'ÌuÆ{º¥gÒ_Æ½Ç½Ç½Ç½ßeoÃqîqî×ˆ´qîqîàÚ{t¿=\0535qu<kæzV8535ó);™8™8™8´:~<3q<3ñ{ÏLÏşÏşö…©[Ûr<û»Şñìïñìï·2Ö"Ñ	àm{³^¯ÛvùTÌ²,©ëÛê~ÒæÈm¸à”„I[N›Nû:ætM–ì×t zq‡…iYÒĞéŠbâß›™îC~ViZÚ×kÓÍôöN4Kšb¶§íËp„z8oGßò¡œrØow&{ÉQ€tş‘‚¶œÕÂåàÙœVÏ‹2IlŸa;ÉÎ<’;óï÷ …ÍIÿt¹ÑÎìÀG·¯¸Ü¹³¯¸;-‚÷póÇÈºl0™ı<8³İÇ:Ñ™Gz{'±+‡vÙ1dñq±ÃÇ„Å'ã¼êˆÆW›zëC§KÄoõÎ´½¶Áu?õİÎ™¥ºêl?åD‹Œd'U¿‘”œÀ¥ç{º=©¢¬¤î~×áXy¯èØAŞRÉ}tª
+Ş¡Úö»¶ÔDÙ?¶íbgÛ“vÂÓİ¡¥UÓÏÑÁâÖœ(n/P»¹sJøó.Ì¥R>uğ„:ûlŸÑ¶ÿ|fnî‹çzÓŸiÿéæD  e“Êô@'Å4œ Mw»k‹¶´ÂÙµØ… .fÍfÚâ”íÉeˆµù²ºŸÔõm–%OÅ¬m—„»ê7qñ[R¶^Ù¼BQËåW%mÛ~Æ>	Å?êNTl‹Ùe½äcj[,‘8Ëc>;—‹}9Å>c9}”êÎÿšaåÚ&i°@xvÜ¤mÅ§€ñÙ¾8ıœvDTŠâ×Ò&“]öº,ıú&ŸRä	1è;ò	¹²¥ÛM7Ü–%ƒ`—£ÑàÃ1sÜ_¸‡hglÏğpÊ¼6Ä0ì®ş­çáJ™m­ŸT‚ÿOcP´tEafèÍ1âã±¦»G™Ô<*9İ¾F/®·2òGş^Œu§
+Í\bäK|Çî…òÙ­ñ­ì¨n•
+K‰öäŒw~ntØíÆhm·Ü#ÂÊ&ÌnpçVçÎoO^PVŒÚâ)>e¯Û˜]#×$Õ:‚æ©ò÷r’”¶g>+ŒàÚÑğÄ}=Xôo¡ÒÑš|Fà•ñko›´d´3!m@İŸÅÒBÎ§&¨¶ÕĞÈgÌ‚Éü‘e\|2Wº/§çrqÌg§§e·	DXAïMëÕ¼(şñX.Ûö3ÓõëzM‡}¼!ó€õ˜µØ¬	Ú_–Ëÿi—ËËeµÛáxÜúş–a[–Óıú¶ªğ¦Ç/ğv4›é1[\Êùq·ló„‘»/QiØœv3?æw ÀzVÓéç{:ô+œåî«ÛfífqÄé·óÀ^Şş1'nºøå¾Ï‰ÃüÕ4q‘Vh;$—3™İN˜z }>=ĞA6Uãc"eJşsnzÀ±mË$~Ï[&³kØzO8(-Ú)×8¦”æêPZ¯"Ü&rA¢GOYM¬°ÓÖø|öˆäİÓÏeA¢lt¼µS³](jy˜“o?ïûlÃ™nîÑ¢`;E1ÛÕ´6¶Š`ëlÜNĞ}JíTkı¿¢ÚÖM5;ŸŒO1BºÃ¯ãş³v ³)úI8–›YX@jÇ"ë±#¼¡=k¦5?‘zºïÆ/ÇH…B'¡pFÌc–ÂVÒûÓ6C‘"µ£LH¤ô¼Ô4°t3§n=TáÀ²@¥~MX˜5YP¬ATBíq],€‚*Äên	àdÀg®Gy4­oKEk}{Î’İ(k	k„¸_èXC–¯¶lö+˜uS`,hu¤-Š¢mo±¢m—E1Ûí–Y–`8 Ëâv¿¾m‹ÎÄaİîÛ|™·ÕâD­k_â¤0Š-Ì¨ÁÜáŞb~@„aÖ–wG,f);ãáû°Iá5ğ™•8]M`'üJ:3­kA‚?dm{[n„ùLOÒÃqT¥ü²0SÏÉ•æêúÚAÚj™wz·K¡Ÿf/bkxÑ¡ìhÎà‹ÉÇ|ò¦÷â)ÔíKæ:Qİ(Gè
+´¥Oi€":×˜)T‘Î"	î¨Ç ‡k[”Ë#|,BÈïôù;ë=¦™-øàC‚Vİÿˆvh$J·Êd®1·İ³è9JrØ«£8JaU;õ^‹Ä§6KJªœ”t,PÆ^ò}ÄñlC03“ôªD<6ùxÓ cYOªå[-,Fİ›óëİ¸³ [É©Óá\Z0÷Vüoƒè)"ôttR¨M~)¥ğıáEH"lX,Úò>/¢…sÂÂU¶³&¢â†ÀH¤x¨Ö(p
+øà—oY²²š},«İàj[@ìñ‡®¿]|}_¾:Òêe¤MKÑƒ_~‰a»\^V‡Şş|sv¼}¨îÛ|é‹åøer®?µå²Îo›Íò˜-ğú8maŞ”‹c‘â Ş¦¢} cáhœ{¡xOˆäàò6Çÿ6åÂğ{ ¡>" Ëqº	‡€Âôœ¥²ÃÖGŠI“"’&­C¿2ŸVìôIÿ»’Ä•gœ¯]C43ÿ‚g‡Ëw@‚u„k'e™™NÇz0zhGÑ™¿tB½©”F¤%w17Yæıã¿M+~ƒu«šäãX_t«|Ù2G¸ÆÜóç();ÈYÇ:6|z>Å>sdÄª¸…¢rœ¨`EÓÚ`æPÉ¸ß?”VOn2fjKsØDÇ‘)Lég6Fwø¹/ĞY8G:6a„6Eº×°S÷A¿˜QgT–¡ÃŠÅ	îÌ,=Q<nBŠÊ“ã„èM	D´„"* Ò–Ësı‰•ên=1¨¶9àc\=gIûùæ©˜]Vo—1ZéCŠˆvèú[ñu˜´üÜ k¶¦l—Ëõú#‹[æín‡@­¹¿5ä>ÕP¹—mú¸_ÿ™2u«/“:KHësZ/¬à=æ³fM.€goÖøœçx(q"9”‚ßCEº·¤o™b˜Ë¤×ĞÁåÌ|w“ÁäÚ¤ÇˆÃâË7‹#£€¥ ’Å.ıN£š
+dê=PHrœÁ°ÌÓRLfjğ7ó|¦>%Î»G´v%5OáS,YDáÏ©Ù«Ö
+’•G­×0eÎ¬5èRw–4v9v{CBå¶]êF$kşĞ¹çß£`…czÎ…=®U=ÙÓÅ`õE%^˜cr¯
+1e«%N13MÅ-óPı¡"U>5–‘2sD7DûéYkP¨'Ù¿–*­ËÎ1´á˜peñ|º‡ÍdYüäÔ†”ÏšMıˆÍT:£š?q
+¡Ø„¨u%T>ÂzÔB2êt@±tÃC5–(ä±‚»Jİ¹É#–¢Hë)&Ğ§íz~Î‡Ò¨•õøO`ä²MOåô©T8'mûy·[
+WI²®×—AµZU¸Êıwè‘¶#kcØ~üø‘wKâ–y;™ü,È]ä’Ê­ë{Oİ²œnWˆ–à,›*½ì–
+^„©Ëåq‹8ƒcï¡ìÍü\.v¼†¦
+øE|&›²úåÈC»™âPİb~Ú¤5B¸ä”8=‡FUŠBĞ sØ\'´¨£LeÕÅmL%u",@Öà ÉcşäTˆP	x4©,½&Ì”á'ÔƒÂ·ä€	St
+õÛQ•<Á‡Ï¹ Œk·{FÀ£Íé3ºùşa:^²<WEıØ¢ª‡!NÔòjé‘ÏVVœZtÂ9©$(ÌwXGÖ*]-Í€Ê€J£×RlœšS¯ÔEk15hÿf$Z¥ÙÏ…¥.›+¦"¿ôú%ı>CŠªƒ/\ü->7U£ù&vl“¢Ò¹™–ê0ò.èÑ”ÜÂÕ°YâqÇM—C% 'MvàMezÚ|Ÿ$âg‰){ñèIˆ2B÷æSNT`l¸™²wÏŠtŸM1‹m ­!Üé¹DÀX:1–Âßß&m¹d—¿ú2yÈ“ËÛe³Fİ®Ò²CÔú^”j€êªm—?W“js•%ë×c´2[ı]Øz}FÌ1ßÂx{sã‘k*·(fOÅìkD]ÑºU5©Wó6¿ñà­Tñ¶›Ô±á—:GS„ßK9ßå3„Tı‚À$€›Å©LÎ†Î}–„CJXIç”˜w‡
+¡fsÇ(>²$ÎAË£Ò˜C} C	ç3DïEÓ"Røc™óODlH×38·Ô¿HgÊ‚cä“0+gEb`ºO 6²88Í†]Eü~®$”É ÓoòsÍæraUÔƒC%ñê(æT_9?Êoº<®X%Ò—”Ò€=¸úWA”ZÚj”¯u,Q0+äïHcYôË(¼«ª£´)X¹­fs)åÛÛgŠeglÒßç0‚mœ2÷4€^38‰TªÈDC
+Ñ 99@.3³D˜‹Th›ì¼39©%ÌáÂ—´ªÀ³!$Aïæ'©PIà	E‡:Wé©L iIî)èÇŠ´Ş K^JJ7ÊH"ÚLkÒ¥m95–rbÀn=©şá´ÍoêÕ¼ª&JÔ[#êW"já”ª‡j{3ÀUN°€@„Öß—­Ï*Û¸5}ËñÜÿ¨Ê}|”À‚Q÷rQ­ûù¦Ş¶ØÛ¶ËSùé²M‘ÛFº×ã÷X-ÏuP¿gG`¤Æ•ˆç„!ƒ×S†pı±£S)b³ŸŠâ:Ÿ:4Î 1xÆó¤@FŒ‚äq[Éì‡Ëpˆ”Ì”¸ „Zx¨ç3AjG”³Æo¨Yÿˆm"{f¬¨AÑLûxÊÍÉ" êûRøá]WùM—’{(x‡1Ò5Ë1ÚLÆ(­¿9 `ËWÛ5Ë÷÷¢]Õf¬òtxA…¨Ú…ªc½
+1 º¨}S¾! (¢=S$AH‹1š`Ô‹´N!¾Jª’ ié%ÂI’—F%F±Í‚Rn„–g“R‘$S`2ˆg£Ø<mî8{‡òmOÎ”Ğà)‰”¹ğ³ş‚E	ğÓC(ûõM9G’¼RŞ½*Òs«¥©êRöô?µí2bi;ïà´ı|#õ²
+De÷ÿqÉPıOQx¨rÀôê°dıÃ‘õeqÛ×·&q#äÆÔ]*u¿®×4ƒö·xIñŞü›¢»`ïıí¿4ÚÀÂï’ğ;İnEı¶Å'#ğCş‰AKÖÀa“ÁëyÌáI[E(n·K/‰cÏêõÜÙËcVÈu–#D¾t²™¤2!p@CóŒ5s“M!›ó„•³Q—i™±İq­:S"´ùì¨h…œÎtî;O)–ÂÄc™Í²PB²âïçóC¹`¤¯Tî²…'ÉEBwÈüç—¢°6RDôì$o?o2’«R–Ÿb@3YÊjQCáwl€^¹°·`¬<…„¢`°L	3š'1eFâ“Õ#Q‘ÁH2RØØ²‡Fd—EÄGÏ¦¬-ÁI’—ôR3~Ôj±Z–É‰ÒÎ	˜w<«ÎmÏ§Çf½F³ '‹Ïí2‚gµh³‰ç'{ô*D—(´è±BÑCşÉQô“(R
+™H‘wÄn>ëÒÕ÷õ=±ôœü»ıÜ¶7_wËNÛåßªjòu½f¢.c¢JdÕAÕÄê½ú'ëëô­Gn¬r#ê~ıúUµîOa x)ÈâøCbïjÅÑÅ/t/ã×‚½m»†ú½Ÿ0Ÿj@øTN½6|Ù-Y	_Àá3‡#VSCñ¹Oã/sÆ;@lÉ@>SJ	Ëcf2ÇŠË10™U*OÁÇ[Ìëlñy=ë€hLé2¥Y?3¨U`µá]OÂĞ6n³´&zc¢G îŞâ\ÎY˜"³ğvé© »7@ `[0ğÁ|Á~ø}E´·Å7Yt§TQ·PªaŠå‘²e‰".ú}ÿvxYåÛ~=³x,ƒ¨uí!…‡†D{ÆÀÆŠ \&¬'™Hğ.éÄ“MÚ®§“u6*×@å±J÷Ù”E&Ó²É'ûµfEË-Ë…	Îs¹Pl.w*;›/]ró…Á³]Á‘G|–¿€Ÿ¬B/»¥	Q¯Ey6ÿ©3E«{V¤k™2HÍÍßOßXü}vù—Îë/ŠŸT£~í5RªÃPıScõ›S×kİ.xUñ²—uïsøÕÈÃ9KJ!ğ­BXdpU‡	ÂÆáí*í xˆÆÆÈÇ-ÉãÕÔ˜¼Ë&ŒåS±lÊù%RùDpåØU÷|†l(¢‘h”VP‹Šf!Í¸6bC¬f«ûœRˆó;î¶'¥· \Î7’Ì‰çm‰ôï l‰ídxwRwT`eK`¾ê[…?øoÖùı7™¿-¢$”9½ÚıÌ{¢œ\f.?³­fè÷}B? 1P0H$d/§HçX<ÎH<ÇmTT0J<•¤âQIœ1$Û|Â_Ÿ9)³Š46ëéi3g‘É´¼”ë‘šNÀÜÁf6+œÛÄcÓdç‘œ÷9;ğÜ®?¡Bi²‰=zçÔß³__’koŞıs U]:ÄR¯N;8íhTE™ú£@õ­…0êô¨ÛQ¼WØû“~9ì`ê×‚`?=&ƒM	‡ïÁá9=P¼šKĞxª4¾İ¯—û¥Å(<“Ë1f2sÜ˜'ïÚr¹]'A0Ÿ/›¥ÉfF´QZP ÂjÒ‚ëõÂˆ½+nw¤Ám‡î&K¶Do¶úË¬Ş ã,¶Ù("<7¤;[Ôkàâ WÔOÉ€”£Ã¾Úİ©À
+w´Sq×ÀÂSPÿT 2”'ŠS±	t”GíÌ^¶É'§Rê%" Û*	†ÌÃìÖQÑƒq)l„.n¸’!iÂò²Y2'M^n•4UÄqN¡¥F;˜=fÂgÜcyş~}«äœ–œ"><×âÈ«/_:„èS!5¿^]ûH‘RÈÔ@Ên>ëÒgX± Ö¨Dıa‘úMZ7ï+ØËÉüšú5ü„V%lb˜CÁ¬‡½$şwLcMôlLî`Yu2È¼İöá,‚ÙøÜA´ègêSj°ú÷¸Åµ›µçvƒnKè&z›Æög’æa»ÕÙˆílÇØğ¾›`Šı©Á¿)Û<ÙÊ²Üï2¾ß“QÆÆ@¶‚êóf…WÖ	ñXŠ}OÇªÅ*J´"‘#jÕóĞÔ£R`äĞ%±ñ“øàú)ı÷5HzNš¼ŒP©´4éé™ÙÅ¦:ïFNŠ…ñÉúSƒ¢Ÿ”õBEÚi˜â¥¦}œ@}/ğ>Ç^Õ½×ğø*„ê@8pXÃ>"!’8¢±ÆNó$]`2°œ–»d&8Úº|m”&NbÆjk¯¨Û†n£7M&{Ì	z3Éí‘ÎF`Ûï}{à	CFà/üïÛö6ô‡|Oÿyî*`­o\~¼ˆ¾—‡^Gš=ì?=h½	†‡¦c0
+ş©CHƒä 'EeŸ–
+ÌŒÛ›0“¦¼æô²Ó“3ˆOçÅ³#ñ3BèOƒ%ˆF½
+Ò¨C±ôW `¼şìíâWÕo‡ÀƒvQˆÀáA÷iÜÆd•Ç&,“N6©Ü³ñ9Ft—ÒêˆÕgörÚ Mv¡›è]×˜|ªW¾›û`ˆGºlW¼÷€/Ìgì³õ¢ïlö {4—äZ9/ô"wzŞ•ööT¯0­Ã¶êÀ<ôH’â–6z<B’ªtœì RD¦êÌ Ì3«IŒM•WÈÙ…gÄÏ®G?ŒP¥hW‘^éÈÒ?Íu¿×!Ü•Á=G(%1h„ñ…É–ÿj:ÙKå gÇçŸ{ˆv” *ÚáÚ[ÂmFw ·c8c¼Cr‡t„©;ö¯Øê½öÍ¼bul¨7oıwá‰›¾qpı„†à!»ÛŠ0%éğR!¼râd•&2˜õÀŒ™aÓÉÎˆœ‡à9ÈO/D_‡Péxı°¸á>Ši|MGLîa9’ÊœŸã³ÏÔV®ˆİC7Ñ;øÉ•çŠtoáâéE{*Ø8ûúM6x+{Ğ‹Eâ’÷ßHŞ4~ıÁ*’Ú£šŒ`Ø£â×øëx6šŒ$åuNöQéhsˆ™ÏÉÎ®øìÁó5!:^ßÏáï²aùšTîF0">P:€ZY}Ø]t¼£·ıõxİ: yÆş2°É@ğMf7±Û¾¾$Ï¼NïrúpƒC0¢¢c£áq˜“×Ú†™Ï5µïÅæÈÏñúİiü* 299Àùe>wAıÁ@ı®¤õ0À»$÷W¿¿<c,ğ»öÄg
+Ù¿_üj-¹š¼"‡Áûğ2‡9I¨¼Ú^ËL’£ò¯¿üèd~¥¯ã:ên¯ëÍ/ İ,û3öû^¯*dçÕ¾·¢âöJ0¾#-Çk¼~kJ¨Ÿ¹>¼ß%´ÆşÅâ¼ç«½ó¥Ÿrì.ã5^?É#˜¿?Òÿ¨WüÊTã5^ã5^ã5^ã5^ã5^ã5^ã5^ã5^ã5^ã5^ã5^ã5^ã5^ã5^ù1®ÿQÓ“l
+endstream
+endobj
+22 0 obj
+<</Title(Untitled-2)/Creator(VectorCraft)/Producer(VectorCraft)/ModDate(D:20261204070023Z)/CreationDate(D:20261204070004Z)>>
+endobj
+23 0 obj
+<</Length 1128/Type/Metadata/Subtype/XML>>
+stream
+<?xpacket begin="ï»¿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><dc:title><rdf:Alt><rdf:li xml:lang="x-default">Untitled-2</rdf:li></rdf:Alt></dc:title><xmp:CreatorTool>VectorCraft</xmp:CreatorTool><pdf:Producer>VectorCraft</pdf:Producer><dc:language><rdf:Bag><rdf:li>en-US</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-12-04T07:00:23+00:00</xmp:ModifyDate><xmp:CreateDate>2026-12-04T07:00:04+00:00</xmp:CreateDate><xmpTPg:NPages>1</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>mmfLzvOwUFwZuGxJBD1aew==</xmpMM:InstanceID><xmpMM:DocumentID>mmfLzvOwUFwZuGxJBD1aew==</xmpMM:DocumentID><xmpMM:RenditionClass>default</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
+endstream
+endobj
+24 0 obj
+<</Type/Catalog/Pages 1 0 R/Metadata 23 0 R/Lang(en-US)>>
+endobj
+xref
+0 25
+0000000000 65535 f
+0000000016 00000 n
+0000000068 00000 n
+0000000117 00000 n
+0000000192 00000 n
+0000000317 00000 n
+0000000450 00000 n
+0000001146 00000 n
+0000001392 00000 n
+0000001520 00000 n
+0000001945 00000 n
+0000002181 00000 n
+0000002322 00000 n
+0000002404 00000 n
+0000003027 00000 n
+0000020697 00000 n
+0000020776 00000 n
+0000021289 00000 n
+0000035123 00000 n
+0000035829 00000 n
+0000036051 00000 n
+0000041696 00000 n
+0000057746 00000 n
+0000057887 00000 n
+0000059092 00000 n
+trailer
+<</Size 25/Root 24 0 R/Info 22 0 R/ID[(mmfLzvOwUFwZuGxJBD1aew==)(mmfLzvOwUFwZuGxJBD1aew==)]>>
+startxref
+59166
+%%EOF

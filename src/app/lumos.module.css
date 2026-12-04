@@ -1,0 +1,168 @@
+/* Mobile first: one column, large targets, nothing that depends on colour. */
+
+.page {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: var(--ss-space-4) var(--ss-space-4) var(--ss-space-7);
+}
+
+.title {
+  margin: 0 0 var(--ss-space-1);
+  font-size: var(--ss-font-size-2xl);
+  line-height: 1.2;
+}
+
+.intro {
+  margin: 0 0 var(--ss-space-5);
+  font-size: var(--ss-font-size-lg);
+}
+
+.app {
+  display: grid;
+  gap: var(--ss-space-6);
+}
+
+.app > * {
+  min-width: 0;
+}
+
+.block {
+  display: grid;
+  gap: var(--ss-space-3);
+}
+
+.heading {
+  margin: 0;
+  font-size: var(--ss-font-size-xl);
+  line-height: 1.25;
+}
+
+.heading:focus-visible {
+  outline: 3px solid var(--ss-focus);
+  outline-offset: 4px;
+  border-radius: var(--ss-radius-sm);
+}
+
+.heading:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.subheading {
+  margin: var(--ss-space-2) 0 0;
+  font-size: var(--ss-font-size-lg);
+}
+
+.question {
+  margin: 0 0 var(--ss-space-2);
+  font-size: var(--ss-font-size-lg);
+}
+
+.note {
+  margin: 0;
+  color: var(--ss-text-muted);
+}
+
+.stack {
+  display: grid;
+  gap: var(--ss-space-3);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ss-space-3);
+}
+
+/* Big, thumb-sized buttons that share the row on a phone. */
+.actions > * {
+  flex: 1 1 9rem;
+  min-height: 3.5rem;
+}
+
+.stack > button {
+  min-height: 3.5rem;
+}
+
+.scenes,
+.suggestions,
+.turns {
+  display: grid;
+  gap: var(--ss-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sceneButton,
+.suggestions button {
+  width: 100%;
+  min-height: 3rem;
+  justify-content: flex-start;
+  text-align: start;
+}
+
+.preview {
+  overflow: hidden;
+  border: 1px solid var(--ss-border-strong);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-surface-sunken);
+}
+
+.preview img {
+  display: block;
+  width: 100%;
+  max-height: 22rem;
+  object-fit: contain;
+}
+
+.turn {
+  padding: var(--ss-space-4);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-surface);
+}
+
+.answer {
+  margin: 0 0 var(--ss-space-3);
+  font-size: var(--ss-font-size-lg);
+  line-height: 1.6;
+}
+
+.askForm {
+  display: grid;
+  gap: var(--ss-space-3);
+}
+
+.settings {
+  padding: var(--ss-space-4);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-lg);
+}
+
+.settings summary {
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: var(--ss-font-size-lg);
+  font-weight: 600;
+}
+
+.settings[open] summary {
+  margin-bottom: var(--ss-space-3);
+}
+
+.privacy {
+  margin-top: var(--ss-space-7);
+  padding-top: var(--ss-space-4);
+  border-top: 1px solid var(--ss-border);
+}
+
+.privacy h2 {
+  margin: 0 0 var(--ss-space-2);
+  font-size: var(--ss-font-size-lg);
+}
+
+.privacy p {
+  margin: 0 0 var(--ss-space-2);
+}
