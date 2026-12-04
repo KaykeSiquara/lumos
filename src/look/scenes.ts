@@ -1,6 +1,6 @@
 // The demo's example photos and the answers recorded for them. Every answer
-// ends with the same confidence line a live answer has, so the page cannot
-// tell a demo run from a live one.
+// ends with a confidence line, turned into the same confidence event an
+// answer made on the phone has, so the page treats both alike.
 
 export interface SceneQuestion {
   readonly id: string;
@@ -108,6 +108,6 @@ Certeza: baixa — o número do meio está borrado.`,
 ];
 
 export const DEMO_FREE_QUESTION =
-  "Esta demonstração usa respostas gravadas, então só as perguntas sugeridas têm resposta. No modo ao vivo, você pode perguntar o que quiser sobre a foto.";
+  "Esta demonstração usa respostas gravadas, então só as perguntas sugeridas têm resposta. Com a sua câmera, em Ajustes, você pode perguntar o que quiser sobre a sua foto.";
 
 export const findScene = (id: string | undefined) => SCENES.find((s) => s.id === id);

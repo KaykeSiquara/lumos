@@ -46,10 +46,3 @@ describe("demo answers", () => {
     expect(events).toHaveLength(3);
   });
 });
-
-describe("live answers", () => {
-  it("need a key and a photo before calling anyone", async () => {
-    expect(await run({ mode: "live", task: "describe" })).toEqual([{ type: "error", message: "O modo ao vivo precisa de uma chave da API da Anthropic." }]);
-    expect(await run({ mode: "live", task: "describe" }, { apiKey: "test" })).toEqual([{ type: "error", message: "Tire ou escolha uma foto primeiro." }]);
-  });
-});

@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Tesseract's files, copied from node_modules.
+    "public/tesseract/**",
   ]),
 ]);
 

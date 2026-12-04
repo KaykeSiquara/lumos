@@ -1,6 +1,6 @@
-// Browser side: reading the event stream, and shrinking a photo before it
-// leaves the phone. A 12-megapixel photo is 3 to 6 MB; the model reads text
-// just as well at 1568 px on the long side, which is a few hundred KB.
+// Browser side: reading the demo's event stream, and shrinking a photo
+// before it is read. A 12-megapixel photo is 3 to 6 MB; text reads just as
+// well at 1568 px on the long side, and the phone does far less work.
 
 import type { LookEvent } from "./types";
 
@@ -29,9 +29,8 @@ export async function* readEvents(body: ReadableStream<Uint8Array>): AsyncGenera
 export const LONG_SIDE = 1568;
 
 export interface PreparedPhoto {
-  readonly mediaType: "image/jpeg";
-  /** Base64, without the data: prefix. */
-  readonly data: string;
+  /** JPEG. Stays in this tab. */
+  readonly blob: Blob;
   /** An object URL for the preview. Revoke it when the photo is cleared. */
   readonly url: string;
 }
@@ -48,11 +47,5 @@ export async function preparePhoto(file: Blob): Promise<PreparedPhoto> {
   const blob = await new Promise<Blob>((resolve, reject) =>
     canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("Não foi possível preparar a foto."))), "image/jpeg", 0.85),
   );
-  const data = await new Promise<string>((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onload = () => resolve(String(reader.result).split(",")[1] ?? "");
-    reader.onerror = () => reject(reader.error);
-    reader.readAsDataURL(blob);
-  });
-  return { mediaType: "image/jpeg", data, url: URL.createObjectURL(blob) };
+  return { blob, url: URL.createObjectURL(blob) };
 }

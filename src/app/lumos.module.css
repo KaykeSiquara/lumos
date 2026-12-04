@@ -166,3 +166,17 @@
 .privacy p {
   margin: 0 0 var(--ss-space-2);
 }
+
+.model {
+  display: grid;
+  gap: var(--ss-space-3);
+  padding: var(--ss-space-4);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-md);
+}
+
+.progress {
+  width: 100%;
+  height: 1rem;
+  accent-color: var(--ss-accent);
+}

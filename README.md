@@ -6,8 +6,30 @@ A visual assistant for people who are blind or have low vision. Take a photo
 and Lumos describes the scene, reads the text in it and answers follow-up
 questions, by text or by voice. Every answer says how sure it is.
 
-The demo uses example photos and recorded answers, so it works without an API
-key and costs nothing: **[lumos-lime.vercel.app](https://lumos-lime.vercel.app)**
+Everything runs on the phone, inside the browser: the photo never reaches a
+server, and there is no account, API key or cost per question.
+**[lumos-lime.vercel.app](https://lumos-lime.vercel.app)** opens on the demo,
+with example photos and recorded answers; "Minha câmera" in Ajustes uses your
+own photos.
+
+## How it works on the device
+
+- **Reading text** uses [Tesseract](https://github.com/naptha/tesseract.js) in
+  WebAssembly, with the Portuguese model served by the site itself (about 5 MB
+  the first time). Confidence comes from Tesseract's per-word confidence: a word
+  it could not read well becomes "(ilegível)" instead of a guess, and that
+  lowers the answer's confidence.
+- **Describing and questions** use
+  [Qwen3.5-0.8B](https://huggingface.co/onnx-community/Qwen3.5-0.8B-ONNX), a
+  small vision model, with [Transformers.js](https://huggingface.co/docs/transformers.js)
+  in a web worker: WebGPU where the browser has it, WebAssembly where it
+  doesn't. The model is about 700 MB and is only downloaded when the person asks
+  for it, after being told the size; it stays in the browser cache. Text that
+  Tesseract read with confidence goes along with the question, because a model
+  this size sees a scene better than it reads small print.
+- **The description's confidence is set in code, not by the model.** A
+  0.8-billion-parameter model is not "sure" of anything, so its answers come
+  out as medium confidence, or low when it says itself that it could not see.
 
 ## Built for a screen reader first
 
@@ -34,25 +56,25 @@ The page was designed for TalkBack and VoiceOver, then for the eyes.
 
 ## Honest about what it can't see
 
-The model ends every answer with a line such as "Certeza: baixa — foto escura".
-The server takes that line off the text as it streams, so it is never read as
-prose, and the page shows it as a confidence indicator: a word, a number of
-filled marks and a colour, so it survives greyscale and screen readers.
+Every answer ends with a confidence indicator: a word, a number of filled marks
+and a colour, so it survives greyscale and screen readers.
 
-The instructions to the model say to never make up text it cannot read, to say
-which part is unreadable and how to take a better photo, to not suggest doses
-that aren't on a medicine box, to say that one photo is not enough to decide
-whether to cross a street, and to never identify people. The demo answers
-follow the same rules: the dark price tag gets "I can't read the price for
-sure, and I won't guess", with low confidence.
+The instructions to the model say to never make up text, numbers or names and
+to never say who a person is. Two rules are not left to the model, because a
+small model can forget them: when the question or the answer is about a
+medicine, Lumos adds that the dose is on the leaflet or with the pharmacist;
+when it is about a street or a traffic light, it adds that one photo is not
+enough to decide whether to cross. The demo answers follow the same rules: the
+dark price tag gets "I can't read the price for sure, and I won't guess", with
+low confidence.
 
 ## Privacy
 
-In live mode the photo is shrunk on the phone (1568 px on the long side, JPEG)
-and sent with each question. The server does not write it anywhere: it lives
-in that request and is gone when the answer ends. "Apagar foto" removes it
-from the page. Settings stay on the device; the API key is not saved, not even
-there.
+The photo is shrunk on the phone (1568 px on the long side, JPEG) and read
+there. It never leaves the browser: the server only delivers the page,
+Tesseract's files and the demo's recorded answers, and the model comes from
+Hugging Face with nothing of the person's attached. "Apagar foto" removes the
+photo from the page. Settings stay on the device.
 
 ## Run it
 
@@ -61,10 +83,9 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. Live mode calls Claude Sonnet 5.5 with the key
-typed in Ajustes, sent in a request header. To let a deploy use its own key,
-set `ANTHROPIC_API_KEY` and `LUMOS_SERVER_KEY=on` (see `.env.example`). Don't
-do that on a public deploy: anyone could spend the key.
+Open http://localhost:3000. `npm run dev` and `npm run build` copy Tesseract's
+files from `node_modules` to `public/tesseract`. No key or environment variable
+is required.
 
 ## Checks
 
@@ -76,29 +97,34 @@ npm run build
 npm run test:e2e   # after the build; first time: npx playwright install chromium
 ```
 
-The unit tests cover the confidence line (hidden even when it arrives split
-across chunks), the recorded answers, stopping, the event stream reader and
-the rate limit. The Playwright tests run on a production build, at 1440 px and
-on a phone: reading a photo and asking follow-ups, sentence announcements,
-stopping, settings that survive a reload, a photo taken in live mode, no
-sideways scroll with larger text, and no axe violations in light and dark
-themes.
+The unit tests cover the confidence that comes from Tesseract (unreadable
+words, a photo with no text), the medicine and crossing notes, the path of an
+answer made on the device (with a fake model), the confidence line of the
+recorded answers, stopping and the event stream reader. The Playwright tests
+run on a production build, at 1440 px and on a phone: reading an example photo
+and asking follow-ups, sentence announcements, stopping, settings that survive
+a reload, a camera photo actually read by Tesseract in the browser, the size
+warning before the model download, no sideways scroll with larger text, and no
+axe violations in light and dark themes.
 
-The API allows 20 questions a minute per address (`LUMOS_REQUESTS_PER_MINUTE`),
-counted in memory per server instance.
+The demo route allows 20 questions a minute per address
+(`LUMOS_REQUESTS_PER_MINUTE`), counted in memory per server instance.
 
 ## Stack
 
-Next.js 16 (App Router, a route handler streaming NDJSON), React 19,
-TypeScript strict, Zod, the Anthropic TypeScript SDK, the Web Speech API and
-[S-System](https://github.com/KaykeSiquara/s-system). The example photos are
+Next.js 16 (App Router, a route handler streaming NDJSON for the demo), React
+19, TypeScript strict, Zod, Tesseract.js, Transformers.js with Qwen3.5-0.8B,
+the Web Speech API and [S-System](https://github.com/KaykeSiquara/s-system). The example photos are
 illustrations drawn for the demo; their sources are in `design/`.
 
 ## Not done yet
 
 - Testing with TalkBack and VoiceOver on real phones, and with people who are
   blind or have low vision.
-- A first run of live mode with a real key.
+- Measuring response time and memory use of the model on ordinary phones. So
+  far it has run in headless Chromium without WebGPU, on two desktop CPU
+  threads: the first words of a description came after about a minute, the
+  whole answer after nine.
 
 ## Licence
 

@@ -1,6 +1,5 @@
-// Answers a question about a photo and streams the answer as NDJSON. The
-// photo lives only in this request: it is not written anywhere, and it is
-// gone when the response ends.
+// Streams a recorded answer about one of the demo's example photos as NDJSON.
+// The person's own photos are read on the phone and never come here.
 
 import { answer } from "@/look/answer";
 import { LookRequest } from "@/look/types";
@@ -22,13 +21,9 @@ export async function POST(request: Request) {
   if (!parsed.success) return Response.json({ error: "Pedido inválido." }, { status: 400 });
   const body = parsed.data;
 
-  const apiKey =
-    request.headers.get("x-anthropic-key") || (process.env.LUMOS_SERVER_KEY === "on" ? process.env.ANTHROPIC_API_KEY : undefined);
-  if (body.mode === "live" && !apiKey) return Response.json({ error: "O modo ao vivo precisa de uma chave da API da Anthropic." }, { status: 401 });
-
   const stop = new AbortController();
   const signal = AbortSignal.any([request.signal, stop.signal]);
-  const events = answer(body, signal, { apiKey: apiKey ?? undefined });
+  const events = answer(body, signal);
   const encoder = new TextEncoder();
 
   const stream = new ReadableStream<Uint8Array>({

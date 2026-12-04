@@ -1,7 +1,6 @@
 // A sliding-window limit per client, kept in memory. On a serverless host each
 // instance keeps its own count, so this caps bursts from one address rather
-// than enforcing an exact global quota. Enough for a demo that spends nothing;
-// a deploy that pays for live calls should put a shared store behind it.
+// than enforcing an exact global quota. Enough for a demo that spends nothing.
 
 export interface RateLimitResult {
   readonly ok: boolean;

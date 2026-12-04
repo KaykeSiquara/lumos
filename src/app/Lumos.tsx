@@ -15,9 +15,13 @@ import {
 } from "@kaykesiquara/s-system";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { preparePhoto, readEvents, type PreparedPhoto } from "@/look/client";
+import { PROMPT, answerOnDevice } from "@/look/device";
+import { readText, type OcrAnswer } from "@/look/ocr";
 import { SCENES, type Scene } from "@/look/scenes";
 import { useSettings } from "@/look/settings";
-import type { Level, Mode, Task } from "@/look/types";
+import type { Level, LookEvent, Mode, Task } from "@/look/types";
+import { askModel, loadModel, markDownloaded, wasDownloaded, type Device } from "@/look/vlm";
+import { MODEL_SIZE_MB } from "@/look/vlm-protocol";
 import { useSpeechInput } from "./useSpeechInput";
 import styles from "./lumos.module.css";
 
@@ -37,7 +41,6 @@ interface Turn {
 }
 
 const LABEL: Record<Exclude<Task, "ask">, string> = { describe: "Descrever a foto", read: "Ler o texto" };
-const PROMPT: Record<Exclude<Task, "ask">, string> = { describe: "Descreva esta foto.", read: "Leia o texto desta foto." };
 
 const STREAM_LABELS = {
   start: "Lumos está respondendo.",
@@ -49,9 +52,38 @@ const STREAM_LABELS = {
 };
 const CONFIDENCE_LABELS = { high: "Certeza alta", medium: "Certeza média", low: "Certeza baixa: confira" };
 
+type ModelState =
+  | { readonly status: "idle" }
+  | { readonly status: "loading"; readonly percent: number }
+  | { readonly status: "ready"; readonly device: Device }
+  | { readonly status: "failed"; readonly message: string };
+
+// Tesseract runs once per photo; "Descrever" and questions reuse its text.
+const ocrCache = new WeakMap<Blob, Promise<OcrAnswer>>();
+function readOnce(photo: Blob): Promise<OcrAnswer> {
+  let result = ocrCache.get(photo);
+  if (!result) {
+    result = readText(photo);
+    result.catch(() => ocrCache.delete(photo));
+    ocrCache.set(photo, result);
+  }
+  return result;
+}
+const ENGINES = { readText: readOnce, ask: askModel };
+
 export function Lumos() {
   const [settings, update] = useSettings();
-  const [apiKey, setApiKey] = useState("");
+  const [model, setModelState] = useState<ModelState>({ status: "idle" });
+  // The same state, readable from code that outlives a render: ask() runs from
+  // startModel() after a load that began several renders ago.
+  const modelNow = useRef<ModelState>({ status: "idle" });
+  const setModel = (next: ModelState) => {
+    modelNow.current = next;
+    setModelState(next);
+  };
+  const [needsModel, setNeedsModel] = useState(false);
+  const pending = useRef<{ task: Task; asked?: { label: string; prompt: string } } | null>(null);
+  const modelHeadingRef = useRef<HTMLHeadingElement>(null);
   const [photo, setPhoto] = useState<Photo | null>(null);
   const [preparing, setPreparing] = useState(false);
   const [photoError, setPhotoError] = useState("");
@@ -67,7 +99,7 @@ export function Lumos() {
 
   const last = turns.at(-1);
   const busy = last?.state === "streaming";
-  const live = settings.mode === "live";
+  const device = settings.mode === "device";
 
   useSpokenAnswer(settings.speak, last);
 
@@ -114,8 +146,42 @@ export function Lumos() {
     setTurns([]);
   }
 
+  async function startModel() {
+    setNeedsModel(false);
+    setModel({ status: "loading", percent: 0 });
+    let shown = 0;
+    try {
+      const where = await loadModel(({ loaded, total }) => {
+        // Steps of 10%, so a screen reader is not told every byte. Progress
+        // arrives thousands of times; only a new step reaches React.
+        const percent = total ? Math.floor((loaded / total) * 10) * 10 : 0;
+        if (percent === shown) return;
+        shown = percent;
+        setModel({ status: "loading", percent });
+      });
+      markDownloaded();
+      setModel({ status: "ready", device: where });
+      const next = pending.current;
+      pending.current = null;
+      if (next) void ask(next.task, next.asked);
+    } catch (error) {
+      setModel({ status: "failed", message: error instanceof Error ? error.message : String(error) });
+    }
+  }
+
   async function ask(task: Task, asked?: { label: string; prompt: string }) {
     if (!photo) return;
+    // On the phone, describing and questions need the model; reading text does not.
+    if (photo.kind === "own" && task !== "read" && modelNow.current.status !== "ready") {
+      pending.current = { task, asked };
+      if (modelNow.current.status === "loading") return;
+      if (wasDownloaded()) void startModel();
+      else {
+        setNeedsModel(true);
+        requestAnimationFrame(() => modelHeadingRef.current?.focus());
+      }
+      return;
+    }
     controllerRef.current?.abort();
     const controller = new AbortController();
     controllerRef.current = controller;
@@ -127,27 +193,25 @@ export function Lumos() {
     const history = turns.filter((t) => t.state === "done" && t.text).map((t) => ({ question: t.prompt, answer: t.text }));
     setTurns((all) => [...all.map((t) => (t.state === "streaming" ? { ...t, state: "cancelled" as const } : t)), { id, task, label, prompt, text: "", state: "streaming" }]);
 
-    const body = {
-      mode: photo.kind === "scene" ? "demo" : settings.mode,
-      task,
-      scene: photo.kind === "scene" ? photo.scene.id : undefined,
-      image: photo.kind === "own" ? { mediaType: photo.photo.mediaType, data: photo.photo.data } : undefined,
-      question: task === "ask" ? prompt : undefined,
-      history,
-    };
     try {
-      const response = await fetch("/api/look", {
-        method: "POST",
-        headers: { "content-type": "application/json", ...(body.mode === "live" && apiKey ? { "x-anthropic-key": apiKey } : {}) },
-        body: JSON.stringify(body),
-        signal: controller.signal,
-      });
-      if (!response.ok || !response.body) {
-        const error = (await response.json().catch(() => null)) as { error?: string } | null;
-        fail(id, error?.error ?? `O servidor respondeu com erro ${response.status}.`);
-        return;
+      let events: AsyncIterable<LookEvent>;
+      if (photo.kind === "own") {
+        events = answerOnDevice({ task, photo: photo.photo.blob, question: prompt, history }, controller.signal, ENGINES);
+      } else {
+        const response = await fetch("/api/look", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ task, scene: photo.scene.id, question: task === "ask" ? prompt : undefined, history }),
+          signal: controller.signal,
+        });
+        if (!response.ok || !response.body) {
+          const error = (await response.json().catch(() => null)) as { error?: string } | null;
+          fail(id, error?.error ?? `O servidor respondeu com erro ${response.status}.`);
+          return;
+        }
+        events = readEvents(response.body);
       }
-      for await (const event of readEvents(response.body)) {
+      for await (const event of events) {
         if (event.type === "text") patch(id, (t) => ({ text: t.text + event.delta }));
         else if (event.type === "confidence") patch(id, { confidence: { level: event.level, reason: event.reason } });
         else if (event.type === "error") return fail(id, event.message);
@@ -161,7 +225,7 @@ export function Lumos() {
       }
     } catch {
       if (controller.signal.aborted) return;
-      fail(id, "A conexão caiu. Tente de novo.");
+      fail(id, photo.kind === "own" ? "Algo deu errado ao ler a foto. Tente de novo." : "A conexão caiu. Tente de novo.");
     }
   }
 
@@ -196,7 +260,7 @@ export function Lumos() {
         <h2 id="choose-heading" className={styles.heading}>
           Foto
         </h2>
-        {live ? (
+        {device ? (
           <div className={styles.stack}>
             <Button size="lg" variant="primary" onClick={() => cameraRef.current?.click()} loading={preparing}>
               Tirar foto
@@ -209,8 +273,8 @@ export function Lumos() {
           </div>
         ) : (
           <p className={styles.note}>
-            Esta é a demonstração: escolha uma foto de exemplo. As respostas foram gravadas e não custam nada. Para usar a sua câmera, troque
-            para o modo ao vivo em Ajustes.
+            Esta é a demonstração: escolha uma foto de exemplo. As respostas foram gravadas. Para usar a sua câmera, escolha Minha câmera em
+            Ajustes.
           </p>
         )}
         {photoError && (
@@ -260,12 +324,18 @@ export function Lumos() {
           </div>
           <p className={styles.note}>
             {photo.kind === "own"
-              ? "A foto fica só neste aparelho e vai junto de cada pergunta. O servidor não guarda nada."
+              ? "A foto fica só neste aparelho: o texto e a descrição são feitos aqui, sem enviar a foto a nenhum servidor."
               : "Foto de exemplo da demonstração."}{" "}
             <Button size="sm" variant="ghost" onClick={clearPhoto}>
               Apagar foto
             </Button>
           </p>
+          {photo.kind === "own" && model.status === "ready" && model.device === "wasm" && (
+            <p className={styles.note}>Este navegador não tem WebGPU, então o modelo roda mais devagar: cada resposta pode levar alguns minutos.</p>
+          )}
+          {photo.kind === "own" && (needsModel || model.status === "loading" || model.status === "failed") && (
+            <ModelPanel model={model} headingRef={modelHeadingRef} onStart={() => void startModel()} />
+          )}
         </section>
       )}
 
@@ -334,17 +404,15 @@ export function Lumos() {
       <details className={styles.settings}>
         <summary>Ajustes</summary>
         <div className={styles.stack}>
-          <Field label="Modo" description="A demonstração usa fotos de exemplo e respostas gravadas. O modo ao vivo usa sua câmera e o Claude, com a sua chave.">
+          <Field
+            label="Modo"
+            description="A demonstração usa fotos de exemplo e respostas gravadas. Com a sua câmera, tudo é feito neste aparelho e a foto não sai dele."
+          >
             <Select value={settings.mode} onChange={(e) => update({ mode: e.target.value as Mode })} disabled={busy}>
               <option value="demo">Demonstração</option>
-              <option value="live">Ao vivo</option>
+              <option value="device">Minha câmera</option>
             </Select>
           </Field>
-          {live && (
-            <Field label="Chave da API da Anthropic" description="Vai só no cabeçalho de cada pedido. Não é guardada, nem neste aparelho.">
-              <TextInput type="password" autoComplete="off" value={apiKey} onChange={(e) => setApiKey(e.target.value)} />
-            </Field>
-          )}
           <Checkbox
             label="Ler as respostas em voz alta"
             description="Deixe desligado se você usa leitor de tela: ele já lê as respostas."
@@ -356,6 +424,39 @@ export function Lumos() {
           <Checkbox label="Contraste mais forte" checked={settings.highContrast} onChange={(e) => update({ highContrast: e.target.checked })} />
         </div>
       </details>
+    </div>
+  );
+}
+
+function ModelPanel({ model, headingRef, onStart }: { model: ModelState; headingRef: React.RefObject<HTMLHeadingElement | null>; onStart: () => void }) {
+  return (
+    <div className={styles.model}>
+      <h3 ref={headingRef} tabIndex={-1} className={styles.subheading}>
+        Modelo para descrever a foto
+      </h3>
+      {model.status === "loading" ? (
+        <>
+          <progress className={styles.progress} max={100} value={model.percent} aria-label="Download do modelo" />
+          <p role="status" className={styles.note}>
+            {model.percent < 100 ? `Baixando o modelo: ${model.percent}%.` : "Abrindo o modelo…"}
+          </p>
+        </>
+      ) : (
+        <>
+          <p className={styles.note}>
+            Para descrever a foto e responder perguntas, o Lumos usa um modelo de IA que roda neste aparelho. Ele tem cerca de {MODEL_SIZE_MB} MB e
+            é baixado uma vez só. Use Wi-Fi se puder. Ler texto funciona sem ele.
+          </p>
+          {model.status === "failed" && (
+            <Alert tone="danger" title="O modelo não abriu" live>
+              {model.message}. Pode faltar memória neste aparelho. Tente de novo ou use Ler texto.
+            </Alert>
+          )}
+          <Button size="lg" variant="primary" onClick={onStart}>
+            {model.status === "failed" ? "Tentar de novo" : `Baixar o modelo (${MODEL_SIZE_MB} MB)`}
+          </Button>
+        </>
+      )}
     </div>
   );
 }

@@ -15,7 +15,7 @@ export interface Settings {
 export const DEFAULT_SETTINGS: Settings = { mode: "demo", speak: false, vibrate: true, largeText: false, highContrast: false };
 const KEY = "lumos-settings";
 
-/** Kept on this device only. The API key is never saved. */
+/** Kept on this device only. */
 export function useSettings() {
   const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS);
   const [loaded, setLoaded] = useState(false);
@@ -23,8 +23,9 @@ export function useSettings() {
   useEffect(() => {
     try {
       const saved = JSON.parse(localStorage.getItem(KEY) ?? "null") as Partial<Settings> | null;
+      // "live" was the old name of the camera mode.
       // eslint-disable-next-line react-hooks/set-state-in-effect -- reading localStorage has to wait for the browser
-      if (saved) setSettings({ ...DEFAULT_SETTINGS, ...saved });
+      if (saved) setSettings({ ...DEFAULT_SETTINGS, ...saved, mode: saved.mode === "device" || (saved.mode as string) === "live" ? "device" : "demo" });
     } catch {
       // A broken entry is replaced on the next change.
     }

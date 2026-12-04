@@ -61,17 +61,25 @@ test("keeps the settings on this device", async ({ page }) => {
   await expect(page.getByRole("checkbox", { name: "Texto maior" })).toBeChecked();
 });
 
-test("in live mode, takes a photo and asks for a key before sending it", async ({ page }) => {
+test("with the camera, reads text on the phone and asks before downloading the model", async ({ page }) => {
+  // The vision model is 700 MB: these tests never fetch it.
+  await page.route("https://huggingface.co/**", (route) => route.abort());
   await page.locator("summary", { hasText: "Ajustes" }).click();
-  await page.getByRole("combobox", { name: "Modo" }).selectOption("live");
+  await page.getByRole("combobox", { name: "Modo" }).selectOption("device");
   await expect(page.getByRole("button", { name: "Tirar foto" })).toBeVisible();
 
-  await page.locator('input[type="file"][capture]').setInputFiles("public/scenes/remedio.png");
+  await page.locator('input[type="file"][capture]').setInputFiles("public/scenes/conta.png");
   await expect(page.getByRole("heading", { name: "Foto escolhida: Sua foto" })).toBeFocused();
-  await expect(page.getByText("O servidor não guarda nada.", { exact: false })).toBeVisible();
+  await expect(page.getByText("sem enviar a foto a nenhum servidor", { exact: false })).toBeVisible();
+
+  // Tesseract, with the files this site serves.
+  await page.getByRole("button", { name: "Ler texto" }).click();
+  await expect(answers(page)).toContainText("187,43", { timeout: 60_000 });
+  await expect(answers(page)).toContainText(/Certeza (alta|média|baixa)/);
 
   await page.getByRole("button", { name: "Descrever" }).click();
-  await expect(answers(page)).toContainText("O modo ao vivo precisa de uma chave da API da Anthropic.");
+  await expect(page.getByRole("heading", { name: "Modelo para descrever a foto" })).toBeFocused();
+  await expect(page.getByRole("button", { name: "Baixar o modelo (700 MB)" })).toBeVisible();
 
   await page.getByRole("button", { name: "Apagar foto" }).click();
   await expect(page.getByRole("heading", { name: /Foto escolhida/ })).toHaveCount(0);
