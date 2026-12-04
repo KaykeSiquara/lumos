@@ -7,7 +7,7 @@ and Lumos describes the scene, reads the text in it and answers follow-up
 questions, by text or by voice. Every answer says how sure it is.
 
 The demo uses example photos and recorded answers, so it works without an API
-key and costs nothing: **[lumos-kaykesiquara.vercel.app](https://lumos-kaykesiquara.vercel.app)**
+key and costs nothing: **[lumos-lime.vercel.app](https://lumos-lime.vercel.app)**
 
 ## Built for a screen reader first
 

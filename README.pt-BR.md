@@ -7,7 +7,7 @@ e o Lumos descreve a cena, lê o texto e responde perguntas sobre ela, por texto
 ou por voz. Toda resposta diz o quanto ele tem certeza.
 
 A demonstração usa fotos de exemplo e respostas gravadas: funciona sem chave de
-API e não gasta nada: **[lumos-kaykesiquara.vercel.app](https://lumos-kaykesiquara.vercel.app)**
+API e não gasta nada: **[lumos-lime.vercel.app](https://lumos-lime.vercel.app)**
 
 ## Feito primeiro para leitor de tela
 
