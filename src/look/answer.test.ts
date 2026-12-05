@@ -1,5 +1,6 @@
 import { answer } from "./answer";
-import { SCENES, DEMO_FREE_QUESTION } from "./scenes";
+import { SCENES, DEMO_FREE_QUESTION, localScene } from "./scenes";
+import { SCENES_EN } from "./scenes-en";
 import { LookRequest, type LookEvent } from "./types";
 
 async function run(body: unknown, options = {}) {
@@ -34,6 +35,18 @@ describe("demo answers", () => {
     for (const s of SCENES) {
       for (const text of [s.describe, s.read, ...s.questions.map((q) => q.answer)]) expect(text).toMatch(/\nCerteza: (alta|média|baixa) — .+$/);
     }
+  });
+
+  it("are recorded in English too, with the same confidence", async () => {
+    for (const s of SCENES) {
+      const en = localScene(s, "en");
+      expect(SCENES_EN[s.id]).toBeDefined();
+      expect(en.questions.map((q) => q.id)).toEqual(s.questions.map((q) => q.id));
+      for (const text of [en.describe, en.read, ...en.questions.map((q) => q.answer)]) expect(text).toMatch(/\nConfidence: (high|medium|low) — .+$/);
+    }
+    const events = await run({ task: "ask", scene: "preco", question: "What's the price?", lang: "en" });
+    expect(textOf(events)).toMatch(/^I can't read the price for certain/);
+    expect(events).toContainEqual(expect.objectContaining({ type: "confidence", level: "low" }));
   });
 
   it("stop when the person stops", async () => {

@@ -2,7 +2,8 @@
 // confidence handling and the same events as an answer made on the phone.
 
 import { withConfidence } from "./confidence";
-import { DEMO_FREE_QUESTION, findScene } from "./scenes";
+import { DEMO_FREE_QUESTION, findScene, localScene } from "./scenes";
+import { DEMO_FREE_QUESTION_EN } from "./scenes-en";
 import type { LookEvent, LookRequest } from "./types";
 
 export interface AnswerOptions {
@@ -15,18 +16,20 @@ export function answer(request: LookRequest, signal: AbortSignal, options: Answe
 }
 
 async function* demo(request: LookRequest, signal: AbortSignal, delay: number): AsyncGenerator<LookEvent> {
-  const scene = findScene(request.scene);
-  if (!scene) {
-    yield { type: "error", message: "Escolha uma das fotos de exemplo." };
+  const en = request.lang === "en";
+  const found = findScene(request.scene);
+  if (!found) {
+    yield { type: "error", message: en ? "Choose one of the example photos." : "Escolha uma das fotos de exemplo." };
     return;
   }
+  const scene = localScene(found, request.lang);
   let text: string;
   if (request.task === "ask") {
     const q = request.question ?? "";
     const known = scene.questions.find((x) => x.id === q || x.text.toLowerCase() === q.toLowerCase());
     if (!known) {
       // Not an answer about the photo, so it carries no confidence.
-      yield* words(DEMO_FREE_QUESTION, signal, delay);
+      yield* words(en ? DEMO_FREE_QUESTION_EN : DEMO_FREE_QUESTION, signal, delay);
       yield { type: "done" };
       return;
     }

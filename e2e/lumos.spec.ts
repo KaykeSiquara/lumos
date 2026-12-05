@@ -9,7 +9,7 @@ async function pick(page: Page, title: string) {
 }
 
 test.beforeEach(async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/pt");
 });
 
 test("reads an example photo, says how sure it is and answers follow-ups", async ({ page }) => {
@@ -110,4 +110,41 @@ test("does not scroll sideways, even with larger text", async ({ page }) => {
   await expect(answers(page)).toContainText("Certeza");
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   expect(overflow).toBeLessThanOrEqual(0);
+});
+
+test.describe("in English", () => {
+  test.use({ locale: "en-US" });
+
+  test("lands on /en and answers in English", async ({ page }) => {
+    await page.goto("/");
+    await expect(page).toHaveURL(/\/en$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    await page.getByRole("button", { name: "Medicine box" }).click();
+    await page.getByRole("button", { name: "When does it expire?" }).click();
+    await expect(page.getByRole("region", { name: "Answers" })).toContainText("It expires in August 2027", { timeout: 15_000 });
+    await expect(page.getByText("Sure", { exact: true })).toBeVisible();
+    const { violations } = await new AxeBuilder({ page }).analyze();
+    expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)).toEqual([]);
+  });
+});
+
+test("switches language and keeps the theme the person chose", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.goto("/pt");
+  await page.getByRole("button", { name: "Tema escuro" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-ss-theme", "dark");
+  await page.getByRole("link", { name: "English" }).click();
+  await expect(page).toHaveURL(/\/en$/);
+  await expect(page.locator("html")).toHaveAttribute("data-ss-theme", "dark");
+  await expect(page.getByRole("button", { name: "Dark theme" })).toHaveAttribute("aria-pressed", "true");
+});
+
+test("puts the photo beside the answers on a desktop, above them on a phone", async ({ page, isMobile }) => {
+  await page.goto("/pt");
+  await page.getByRole("button", { name: "Caixa de remédio" }).click();
+  await page.getByRole("button", { name: "Descrever" }).click();
+  const photo = (await page.getByRole("img", { name: "Caixa de remédio" }).boundingBox())!;
+  const answers = (await page.getByRole("heading", { name: "Respostas" }).boundingBox())!;
+  if (isMobile) expect(answers.y).toBeGreaterThan(photo.y + photo.height);
+  else expect(answers.x).toBeGreaterThan(photo.x + photo.width);
 });

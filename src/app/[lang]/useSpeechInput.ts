@@ -28,7 +28,7 @@ const ERRORS: Record<string, string> = {
   network: "O reconhecimento de voz precisa de internet.",
 };
 
-export function useSpeechInput(onText: (text: string) => void) {
+export function useSpeechInput(onText: (text: string) => void, lang = "pt-BR") {
   const [supported, setSupported] = useState(false);
   const [listening, setListening] = useState(false);
   const [error, setError] = useState("");
@@ -54,7 +54,7 @@ export function useSpeechInput(onText: (text: string) => void) {
     const Ctor = recognitionConstructor();
     if (!Ctor) return;
     const r = new Ctor();
-    r.lang = "pt-BR";
+    r.lang = lang;
     r.interimResults = true;
     r.continuous = false;
     r.onresult = (event) => {

@@ -1,19 +1,22 @@
-// The model ends every answer with one line: "Certeza: alta|média|baixa — why".
+// The model ends every answer with one line: "Certeza: alta|média|baixa — why"
+// ("Confidence: high|medium|low — why" in the English recordings).
 // That line is taken off the text, so it is never shown or read aloud as
 // prose, and turned into the confidence indicator instead.
 
 import type { Level } from "./types";
 
-const MARKER = "\nCerteza:";
-const LINE = /(?:^|\n)\s*Certeza\s*:\s*(alta|m[ée]dia|baixa)\b\s*[-–—:,.]?\s*(.*)\s*$/i;
+const MARKERS = ["\nCerteza:", "\nConfidence:"];
+const LINE = /(?:^|\n)\s*(?:Certeza|Confidence)\s*:\s*(alta|m[ée]dia|baixa|high|medium|low)\b\s*[-–—:,.]?\s*(.*)\s*$/i;
 
 /** The part of a streamed answer that is safe to show: never the start of the confidence line. */
 export function visibleText(full: string): string {
-  const at = full.search(/(?:^|\n)\s*Certeza\s*:/i);
+  const at = full.search(/(?:^|\n)\s*(?:Certeza|Confidence)\s*:/i);
   if (at >= 0) return full.slice(0, at).trimEnd();
-  // Hold back a tail that could still turn into "\nCerteza:".
-  for (let k = Math.min(MARKER.length, full.length); k > 0; k--) {
-    if (MARKER.toLowerCase().startsWith(full.slice(-k).toLowerCase())) return full.slice(0, -k);
+  // Hold back a tail that could still turn into "\nCerteza:" or "\nConfidence:".
+  for (const marker of MARKERS) {
+    for (let k = Math.min(marker.length, full.length); k > 0; k--) {
+      if (marker.toLowerCase().startsWith(full.slice(-k).toLowerCase())) return full.slice(0, -k);
+    }
   }
   return full;
 }
@@ -22,7 +25,7 @@ export function readConfidence(full: string): { level: Level; reason: string } |
   const m = LINE.exec(full.trimEnd());
   if (!m) return null;
   const word = m[1]!.toLowerCase();
-  const level: Level = word === "alta" ? "high" : word === "baixa" ? "low" : "medium";
+  const level: Level = word === "alta" || word === "high" ? "high" : word === "baixa" || word === "low" ? "low" : "medium";
   const reason = (m[2] ?? "").trim();
   return { level, reason: reason.charAt(0).toUpperCase() + reason.slice(1) };
 }

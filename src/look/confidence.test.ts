@@ -39,3 +39,10 @@ describe("confidence line", () => {
     ]);
   });
 });
+
+describe("English confidence line", () => {
+  it("reads the level and the reason", () => {
+    expect(readConfidence("It expires in August 2027.\nConfidence: high — the date is sharp.")).toEqual({ level: "high", reason: "The date is sharp." });
+    expect(visibleText("It expires in August 2027.\nConfid")).toBe("It expires in August 2027.");
+  });
+});

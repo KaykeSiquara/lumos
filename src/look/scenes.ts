@@ -1,3 +1,5 @@
+import { SCENES_EN } from "./scenes-en";
+
 // The demo's example photos and the answers recorded for them. Every answer
 // ends with a confidence line, turned into the same confidence event an
 // answer made on the phone has, so the page treats both alike.
@@ -111,3 +113,16 @@ export const DEMO_FREE_QUESTION =
   "Esta demonstração usa respostas gravadas, então só as perguntas sugeridas têm resposta. Com a sua câmera, em Ajustes, você pode perguntar o que quiser sobre a sua foto.";
 
 export const findScene = (id: string | undefined) => SCENES.find((s) => s.id === id);
+
+/** The scene in the page's language: the English answers are in scenes-en.ts. */
+export function localScene(scene: Scene, locale: "pt" | "en"): Scene {
+  const en = locale === "en" ? SCENES_EN[scene.id] : undefined;
+  if (!en) return scene;
+  return {
+    ...scene,
+    title: en.title,
+    describe: en.describe,
+    read: en.read,
+    questions: scene.questions.map((q) => ({ id: q.id, ...(en.questions[q.id] ?? q) })),
+  };
+}

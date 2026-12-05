@@ -18,50 +18,98 @@ body {
   line-height: 1.6;
 }
 
+/* Lumos's world on top of S-System: a reading lamp. Warm paper and deep ink
+   by day; amber light on near-black by night, for eyes that tire in glare.
+   Atkinson Hyperlegible throughout. axe checks the contrast in the E2E tests,
+   in both themes. */
+.ss-root {
+  --ss-font-family-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --ss-bg: #fbf8f1;
+  --ss-surface: #ffffff;
+  --ss-surface-sunken: #f1ebdf;
+  --ss-text: #1c1a16;
+  --ss-text-muted: #4d473d;
+  --ss-border: #d9d1c1;
+  --ss-border-strong: #8a8070;
+  --ss-accent: #8a4b00;
+  --ss-accent-hover: #6d3b00;
+  --ss-accent-subtle: #fbe8c8;
+  --ss-on-accent: #ffffff;
+  --ss-focus: #8a4b00;
+  --ss-radius-md: 0.75rem;
+  --ss-radius-lg: 1.125rem;
+  accent-color: var(--ss-accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-ss-theme="light"]) .ss-root {
+    --ss-bg: #12100c;
+    --ss-surface: #1c1914;
+    --ss-surface-sunken: #0c0a07;
+    --ss-text: #f6efe2;
+    --ss-text-muted: #cfc4b0;
+    --ss-border: #3a342a;
+    --ss-border-strong: #8a7f6c;
+    --ss-accent: #ffb547;
+    --ss-accent-hover: #ffc976;
+    --ss-accent-subtle: #3a2a10;
+    --ss-on-accent: #1a1206;
+    --ss-focus: #ffb547;
+  }
+}
+
+[data-ss-theme="dark"] .ss-root {
+  --ss-bg: #12100c;
+  --ss-surface: #1c1914;
+  --ss-surface-sunken: #0c0a07;
+  --ss-text: #f6efe2;
+  --ss-text-muted: #cfc4b0;
+  --ss-border: #3a342a;
+  --ss-border-strong: #8a7f6c;
+  --ss-accent: #ffb547;
+  --ss-accent-hover: #ffc976;
+  --ss-accent-subtle: #3a2a10;
+  --ss-on-accent: #1a1206;
+  --ss-focus: #ffb547;
+}
+
+/* The parts the browser draws, in the same light. */
+::selection {
+  background: var(--ss-accent);
+  color: var(--ss-on-accent);
+}
+
+html {
+  color-scheme: light;
+  scrollbar-color: var(--ss-border-strong) var(--ss-bg);
+}
+
+:root[data-ss-theme="dark"] {
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-ss-theme="light"]) {
+    color-scheme: dark;
+  }
+}
+
 /* Stronger contrast, from the system setting or from Ajustes: muted text and
    borders take the full text colour. */
 @media (prefers-contrast: more) {
-  .ss-root {
+  :root .ss-root,
+  :root:not([data-ss-theme="light"]) .ss-root,
+  [data-ss-theme="dark"] .ss-root {
     --ss-text-muted: var(--ss-text);
     --ss-border: var(--ss-text);
     --ss-border-strong: var(--ss-text);
   }
 }
 
-html[data-contrast="more"] .ss-root {
+html[data-contrast="more"] .ss-root,
+html[data-contrast="more"]:not([data-ss-theme="light"]) .ss-root,
+html[data-contrast="more"][data-ss-theme="dark"] .ss-root {
   --ss-text-muted: var(--ss-text);
   --ss-border: var(--ss-text);
   --ss-border-strong: var(--ss-text);
-}
-
-/* Lumos's look on top of S-System: Atkinson Hyperlegible, and a calm teal in
-   place of the system's accent, in both themes. axe checks the contrast in
-   the E2E tests, light and dark. */
-.ss-root {
-  --ss-font-family-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
-  --ss-accent: #0e7490;
-  --ss-accent-hover: #155e75;
-  --ss-accent-subtle: #cffafe;
-  --ss-on-accent: #ffffff;
-  --ss-focus: #0e7490;
-  --ss-radius-md: 0.75rem;
-  --ss-radius-lg: 1rem;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-ss-theme="light"]) .ss-root {
-    --ss-accent: #67e8f9;
-    --ss-accent-hover: #a5f3fc;
-    --ss-accent-subtle: #0b3640;
-    --ss-on-accent: #042f36;
-    --ss-focus: #67e8f9;
-  }
-}
-
-[data-ss-theme="dark"] .ss-root {
-  --ss-accent: #67e8f9;
-  --ss-accent-hover: #a5f3fc;
-  --ss-accent-subtle: #0b3640;
-  --ss-on-accent: #042f36;
-  --ss-focus: #67e8f9;
 }

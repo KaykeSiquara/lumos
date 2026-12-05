@@ -9,6 +9,8 @@ export type Level = "high" | "medium" | "low";
 /** A question about one of the demo's example photos. The person's own photos never reach the server. */
 export const LookRequest = z.object({
   task: z.enum(TASKS),
+  /** The page's language: the recorded answers exist in both. */
+  lang: z.enum(["pt", "en"]).default("pt"),
   /** Which example photo. */
   scene: z.string().max(40).optional(),
   /** For "ask". In the demo, the id of a suggested question, or free text. */
