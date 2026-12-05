@@ -112,6 +112,7 @@ export function Lumos({ locale }: { locale: Locale }) {
   const [preparing, setPreparing] = useState(false);
   const [photoError, setPhotoError] = useState("");
   const [cleared, setCleared] = useState(false);
+  const [dragging, setDragging] = useState(false);
   const chooseHeadingRef = useRef<HTMLHeadingElement>(null);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [question, setQuestion] = useState("");
@@ -353,6 +354,32 @@ export function Lumos({ locale }: { locale: Locale }) {
           </ul>
         </section>
 
+      </div>
+
+      <div className={styles.talkSide}>
+        {!photo && (
+          <div
+            className={dragging ? `${styles.empty} ${styles.emptyDragging}` : styles.empty}
+            onDragOver={(e) => {
+              e.preventDefault();
+              setDragging(true);
+            }}
+            onDragLeave={() => setDragging(false)}
+            onDrop={(e) => {
+              e.preventDefault();
+              setDragging(false);
+              void onFile(e.dataTransfer.files[0]);
+            }}
+          >
+            <p>
+              {t(
+                "Escolha uma foto de exemplo, ou arraste uma foto sua para cá, para ouvir o que há nela e fazer perguntas.",
+                "Choose an example photo, or drag a photo of your own here, to hear what's in it and ask questions.",
+              )}
+            </p>
+          </div>
+        )}
+
         {photo && (
           <section aria-labelledby="photo-heading" className={styles.block}>
             <h2 id="photo-heading" ref={photoHeadingRef} tabIndex={-1} className={styles.heading}>
@@ -399,14 +426,6 @@ export function Lumos({ locale }: { locale: Locale }) {
               <ModelPanel model={model} example={photo.kind === "scene"} headingRef={modelHeadingRef} onStart={() => void startModel()} t={t} />
             )}
           </section>
-        )}
-      </div>
-
-      <div className={styles.talkSide}>
-        {!photo && (
-          <div className={styles.empty}>
-            <p>{t("Escolha uma foto para ouvir o que há nela e fazer perguntas.", "Choose a photo to hear what's in it and ask questions.")}</p>
-          </div>
         )}
 
         {turns.length > 0 && (

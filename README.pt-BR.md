@@ -8,7 +8,7 @@ ou por voz. Toda resposta diz o quanto ele tem certeza.
 
 Tudo roda no celular, dentro do navegador: a foto não vai para nenhum servidor,
 não há conta, chave de API nem custo por pergunta.
-**[lumos-lime.vercel.app](https://lumos-lime.vercel.app)** abre na demonstração,
+**[siquara-lumos.vercel.app](https://siquara-lumos.vercel.app)** abre na demonstração,
 com fotos de exemplo e respostas gravadas; em Ajustes, "Minha câmera" usa as
 suas fotos.
 

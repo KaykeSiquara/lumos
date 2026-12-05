@@ -154,12 +154,31 @@ test("switches language and keeps the theme the person chose", async ({ page }) 
   await expect(page.getByRole("button", { name: "Dark theme" })).toHaveAttribute("aria-pressed", "true");
 });
 
-test("puts the photo beside the answers on a desktop, above them on a phone", async ({ page, isMobile }) => {
+test("shows the photo where the empty box was, on screen, even the last example", async ({ page, isMobile }) => {
   await page.goto("/pt");
-  await page.getByRole("button", { name: "Caixa de remédio" }).click();
+  await page.getByRole("button", { name: "Etiqueta de preço com pouca luz" }).click();
+  const photo = page.getByRole("img", { name: "Etiqueta de preço com pouca luz" });
+  await expect(photo).toBeInViewport();
   await page.getByRole("button", { name: "Descrever" }).click();
-  const photo = (await page.getByRole("img", { name: "Caixa de remédio" }).boundingBox())!;
+  const box = (await photo.boundingBox())!;
+  const list = (await page.getByRole("button", { name: "Caixa de remédio" }).boundingBox())!;
   const answers = (await page.getByRole("heading", { name: "Respostas" }).boundingBox())!;
-  if (isMobile) expect(answers.y).toBeGreaterThan(photo.y + photo.height);
-  else expect(answers.x).toBeGreaterThan(photo.x + photo.width);
+  // The answers always come after the photo.
+  expect(answers.y).toBeGreaterThan(box.y + box.height);
+  // Desktop: the examples on the left, the photo on the right. Phone: the photo after the examples.
+  if (isMobile) expect(box.y).toBeGreaterThan(list.y);
+  else expect(box.x).toBeGreaterThan(list.x + list.width);
+});
+
+test("takes a photo dropped on the empty box", async ({ page, isMobile }) => {
+  test.skip(isMobile, "There is no box to drop on a phone.");
+  await page.goto("/pt");
+  const file = await page.evaluateHandle(async () => {
+    const blob = await fetch("/scenes/conta.png").then((r) => r.blob());
+    const data = new DataTransfer();
+    data.items.add(new File([blob], "conta.png", { type: "image/png" }));
+    return data;
+  });
+  await page.getByText("arraste uma foto sua para cá", { exact: false }).dispatchEvent("drop", { dataTransfer: file });
+  await expect(page.getByRole("heading", { name: "Foto escolhida: Sua foto" })).toBeVisible();
 });

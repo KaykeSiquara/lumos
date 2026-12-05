@@ -106,8 +106,15 @@
   }
 
   /* Keep Describe and Read text on the first screen of a laptop. */
-  .photoSide .preview img {
-    max-height: clamp(10rem, 100svh - 41rem, 22rem);
+  /* The photo takes the place of the empty box, with Describe and Read text under it on the first screen. */
+  .talkSide .preview img {
+    max-height: min(24rem, 100svh - 22rem);
+  }
+
+  .emptyDragging {
+    border-color: var(--ss-accent);
+    color: var(--ss-text);
+    background: var(--ss-surface-sunken);
   }
 }
 

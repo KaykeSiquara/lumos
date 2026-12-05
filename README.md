@@ -8,7 +8,7 @@ questions, by text or by voice. Every answer says how sure it is.
 
 Everything runs on the phone, inside the browser: the photo never reaches a
 server, and there is no account, API key or cost per question.
-**[lumos-lime.vercel.app](https://lumos-lime.vercel.app)** opens on the demo,
+**[siquara-lumos.vercel.app](https://siquara-lumos.vercel.app)** opens on the demo,
 with example photos and recorded answers; "Minha câmera" in Ajustes uses your
 own photos.
 
