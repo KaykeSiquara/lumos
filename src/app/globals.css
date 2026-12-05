@@ -113,3 +113,16 @@ html[data-contrast="more"][data-ss-theme="dark"] .ss-root {
   --ss-border: var(--ss-text);
   --ss-border-strong: var(--ss-text);
 }
+
+/* The landing's first screen waits for GSAP (LandingMotion) to bring it in.
+   If the script never runs, the fallback shows it anyway after 2.5 s. */
+html[data-motion="on"] [data-enter]:not([data-entered]) {
+  opacity: 0;
+  animation: enter-fallback 1ms 2.5s forwards;
+}
+
+@keyframes enter-fallback {
+  to {
+    opacity: 1;
+  }
+}

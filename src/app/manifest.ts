@@ -6,7 +6,8 @@ export default function manifest(): MetadataRoute.Manifest {
     short_name: "Lumos",
     description: "Descreve a cena, lê textos e responde perguntas sobre a foto.",
     lang: "pt-BR",
-    start_url: "/",
+    // Opened from the home screen, it goes straight to the app.
+    start_url: "/demo",
     display: "standalone",
     background_color: "#ffffff",
     theme_color: "#ffffff",

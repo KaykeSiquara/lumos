@@ -9,7 +9,7 @@ async function pick(page: Page, title: string) {
 }
 
 test.beforeEach(async ({ page }) => {
-  await page.goto("/pt");
+  await page.goto("/pt/demo");
 });
 
 test("reads an example photo, says how sure it is and answers follow-ups", async ({ page }) => {
@@ -134,6 +134,8 @@ test.describe("in English", () => {
     await page.goto("/");
     await expect(page).toHaveURL(/\/en$/);
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    await page.getByRole("link", { name: "Try the demo" }).first().click();
+    await expect(page).toHaveURL(/\/en\/demo$/);
     await page.getByRole("button", { name: "Medicine box" }).click();
     await page.getByRole("button", { name: "When does it expire?" }).click();
     await expect(page.getByRole("region", { name: "Answers" })).toContainText("It expires in August 2027", { timeout: 15_000 });
@@ -145,17 +147,17 @@ test.describe("in English", () => {
 
 test("switches language and keeps the theme the person chose", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "light" });
-  await page.goto("/pt");
+  await page.goto("/pt/demo");
   await page.getByRole("button", { name: "Tema escuro" }).click();
   await expect(page.locator("html")).toHaveAttribute("data-ss-theme", "dark");
   await page.getByRole("link", { name: "English" }).click();
-  await expect(page).toHaveURL(/\/en$/);
+  await expect(page).toHaveURL(/\/en\/demo$/);
   await expect(page.locator("html")).toHaveAttribute("data-ss-theme", "dark");
   await expect(page.getByRole("button", { name: "Dark theme" })).toHaveAttribute("aria-pressed", "true");
 });
 
 test("shows the photo where the empty box was, on screen, even the last example", async ({ page, isMobile }) => {
-  await page.goto("/pt");
+  await page.goto("/pt/demo");
   await page.getByRole("button", { name: "Etiqueta de preço com pouca luz" }).click();
   const photo = page.getByRole("img", { name: "Etiqueta de preço com pouca luz" });
   await expect(photo).toBeInViewport();
@@ -172,7 +174,7 @@ test("shows the photo where the empty box was, on screen, even the last example"
 
 test("takes a photo dropped on the empty box", async ({ page, isMobile }) => {
   test.skip(isMobile, "There is no box to drop on a phone.");
-  await page.goto("/pt");
+  await page.goto("/pt/demo");
   const file = await page.evaluateHandle(async () => {
     const blob = await fetch("/scenes/conta.png").then((r) => r.blob());
     const data = new DataTransfer();

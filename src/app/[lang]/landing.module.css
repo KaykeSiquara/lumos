@@ -1,0 +1,599 @@
+/* The landing. Big, plain type for eyes that tire: nothing under 1.0625rem
+   that carries meaning. Phone: one column, the picture under the words.
+   Desktop: one idea per screen; the three steps play as one pinned screen
+   when motion is on (LandingMotion), and stack when it is reduced. */
+
+.wrap {
+  width: min(76rem, 100% - 2 * clamp(1.25rem, 4vw, 3rem));
+  margin-inline: auto;
+}
+
+/* Bar */
+
+.top {
+  border-bottom: 1px solid var(--ss-border);
+}
+
+.topWrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ss-space-2) var(--ss-space-5);
+  padding-block: var(--ss-space-3);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ss-space-3);
+  margin-right: auto;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.mark {
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  color: var(--ss-accent);
+}
+
+.nav {
+  display: flex;
+  gap: var(--ss-space-4);
+  order: 3;
+  width: 100%;
+}
+
+.nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--ss-text);
+  font-weight: 700;
+  text-underline-offset: 0.25em;
+}
+
+/* Hero */
+
+.hero {
+  padding-block: clamp(2.5rem, 7vw, 5rem) clamp(3rem, 8vw, 5.5rem);
+}
+
+.heroWrap {
+  display: grid;
+  gap: clamp(2.5rem, 6vw, 4.5rem);
+  align-items: center;
+}
+
+.heroCopy {
+  display: grid;
+  gap: var(--ss-space-5);
+  justify-items: start;
+}
+
+.headline {
+  margin: 0;
+  font-size: clamp(2.375rem, 5.6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.lead {
+  margin: 0;
+  max-width: 36rem;
+  font-size: clamp(1.1875rem, 1.6vw, 1.375rem);
+  line-height: 1.55;
+  color: var(--ss-text-muted);
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ss-space-3) var(--ss-space-5);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.5rem;
+  padding-inline: 2rem;
+  border-radius: var(--ss-radius-full);
+  background: var(--ss-accent);
+  color: var(--ss-on-accent);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    transform var(--ss-motion-duration-fast) var(--ss-motion-easing-standard),
+    background-color var(--ss-motion-duration-fast) var(--ss-motion-easing-standard);
+}
+
+.cta:hover {
+  background: var(--ss-accent-hover);
+}
+
+@media (hover: hover) {
+  .cta:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.cta:active {
+  transform: translateY(1px);
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: inherit;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+  transition: text-underline-offset var(--ss-motion-duration-fast) var(--ss-motion-easing-standard);
+}
+
+.textLink:hover {
+  text-underline-offset: 0.45em;
+}
+
+.fact {
+  margin: 0;
+  max-width: 36rem;
+  padding-top: var(--ss-space-4);
+  border-top: 2px solid var(--ss-border);
+  color: var(--ss-text-muted);
+}
+
+/* The app, drawn: a real example photo and what Lumos says about it. */
+
+.frame {
+  margin: 0;
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-surface);
+  box-shadow: 0 28px 56px -30px rgb(40 24 0 / 0.45);
+  overflow: hidden;
+}
+
+.framePhoto {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.frameAnswer {
+  display: grid;
+  gap: var(--ss-space-3);
+  padding: var(--ss-space-4) var(--ss-space-5) var(--ss-space-5);
+}
+
+.frameTask {
+  justify-self: start;
+  padding: 0.125rem 0.75rem;
+  border-radius: var(--ss-radius-full);
+  background: var(--ss-accent-subtle);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.said {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+/* How sure: marks and a word, never colour alone. */
+.sure {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ss-space-2);
+  justify-self: start;
+  font-weight: 700;
+}
+
+.sure[data-level="high"] {
+  color: var(--ss-success);
+}
+
+.sure[data-level="medium"] {
+  color: var(--ss-warning);
+}
+
+.sure[data-level="low"] {
+  color: var(--ss-danger);
+}
+
+.sureMarks {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.sureMarks > span {
+  width: 0.625rem;
+  height: 0.625rem;
+  border: 2px solid currentColor;
+  border-radius: var(--ss-radius-full);
+}
+
+.sureMarks > [data-filled] {
+  background: currentColor;
+}
+
+/* Sections */
+
+.sectionTitle {
+  margin: 0;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.how {
+  padding-block: clamp(3.5rem, 9vw, 6rem);
+  border-top: 2px solid var(--ss-border);
+  scroll-margin-top: var(--ss-space-4);
+}
+
+.how .sectionTitle {
+  margin-bottom: clamp(2rem, 5vw, 3rem);
+}
+
+.steps {
+  position: relative;
+  display: grid;
+  gap: clamp(2.5rem, 7vw, 4rem);
+}
+
+.progress {
+  display: none;
+}
+
+.step {
+  display: grid;
+  gap: var(--ss-space-5);
+}
+
+.stepText {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: var(--ss-space-2) var(--ss-space-4);
+  align-items: baseline;
+}
+
+.stepText p {
+  grid-column: 2;
+  margin: 0;
+  max-width: 30rem;
+  color: var(--ss-text-muted);
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+.stepNumber {
+  display: inline-grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border: 2px solid var(--ss-accent);
+  border-radius: var(--ss-radius-full);
+  background: var(--ss-accent);
+  color: var(--ss-on-accent);
+  font-size: 1.25rem;
+  font-weight: 700;
+  transition:
+    background-color var(--ss-motion-duration-base) var(--ss-motion-easing-standard),
+    color var(--ss-motion-duration-base) var(--ss-motion-easing-standard);
+}
+
+.stepTitle {
+  margin: 0;
+  font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.panel {
+  min-width: 0;
+}
+
+.card {
+  display: grid;
+  gap: var(--ss-space-3);
+  padding: var(--ss-space-4);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-surface);
+  box-shadow: 0 20px 40px -26px rgb(40 24 0 / 0.4);
+}
+
+.cardPhoto {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 15rem;
+  border-radius: var(--ss-radius-md);
+  object-fit: cover;
+}
+
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ss-space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.thumbs li {
+  display: grid;
+  gap: var(--ss-space-2);
+  padding: var(--ss-space-2);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-surface);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.thumbs img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--ss-radius-md);
+  object-fit: cover;
+  transition: transform var(--ss-motion-duration-slow) var(--ss-motion-easing-standard);
+}
+
+@media (hover: hover) {
+  .thumbs li {
+    overflow: hidden;
+  }
+
+  .thumbs li:hover img {
+    transform: scale(1.03);
+  }
+}
+
+.chat {
+  gap: var(--ss-space-4);
+}
+
+.question {
+  justify-self: end;
+  max-width: 85%;
+  margin: 0;
+  padding: var(--ss-space-3) var(--ss-space-4);
+  border-radius: var(--ss-radius-lg) var(--ss-radius-lg) var(--ss-space-1) var(--ss-radius-lg);
+  background: var(--ss-accent);
+  color: var(--ss-on-accent);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+/* Privacy */
+
+.privacy {
+  padding-block: clamp(3.5rem, 9vw, 6rem);
+  border-top: 2px solid var(--ss-border);
+  background: var(--ss-surface-sunken);
+}
+
+.privacyWrap {
+  display: grid;
+  gap: clamp(2rem, 5vw, 3rem);
+}
+
+.facts {
+  display: grid;
+  gap: var(--ss-space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.facts li {
+  display: grid;
+  gap: var(--ss-space-2);
+  padding-top: var(--ss-space-4);
+  border-top: 2px solid var(--ss-border-strong);
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--ss-text-muted);
+}
+
+.facts strong {
+  color: var(--ss-text);
+  font-size: 1.375rem;
+  line-height: 1.25;
+}
+
+/* The close: the lamp switched on. */
+
+.close {
+  padding-block: clamp(4rem, 10vw, 7rem);
+  background: var(--ss-text);
+  color: var(--ss-bg);
+}
+
+.closeWrap {
+  display: grid;
+  gap: var(--ss-space-5);
+  justify-items: center;
+  text-align: center;
+}
+
+.closeTitle {
+  margin: 0;
+  max-width: 20ch;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.closeText {
+  margin: 0;
+  max-width: 34rem;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+}
+
+.closeWrap .ctaRow {
+  justify-content: center;
+}
+
+.cta.closeCta {
+  background: var(--ss-bg);
+  color: var(--ss-text);
+}
+
+.cta.closeCta:hover {
+  background: var(--ss-accent-subtle);
+}
+
+.close :focus-visible {
+  outline-color: var(--ss-bg);
+}
+
+/* Phone: the main action spans the screen. */
+@media (max-width: 40rem) {
+  .heroCopy .cta {
+    width: 100%;
+  }
+}
+
+@media (min-width: 48rem) {
+  .nav {
+    order: 0;
+    width: auto;
+  }
+
+  .facts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .hero,
+  .privacy,
+  .close {
+    display: grid;
+    align-content: center;
+    box-sizing: border-box;
+  }
+
+  .hero {
+    min-height: calc(100svh - 4.25rem);
+  }
+
+  .privacy,
+  .close {
+    min-height: 100svh;
+  }
+
+  .heroWrap {
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+    column-gap: clamp(2rem, 5vw, 5rem);
+  }
+
+  /* Without motion: one row per step, words left, picture right. */
+  .step {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    column-gap: clamp(2rem, 6vw, 6rem);
+    align-items: center;
+  }
+
+  /* With motion: the section is pinned and the three pictures share one
+     place; LandingMotion swaps them and marks the step being shown. */
+  html[data-motion="on"] .how {
+    display: grid;
+    align-content: center;
+    min-height: 100svh;
+    padding-block: var(--ss-space-7);
+  }
+
+  html[data-motion="on"] .steps {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-rows: repeat(3, auto);
+    column-gap: clamp(2rem, 6vw, 6rem);
+    row-gap: var(--ss-space-6);
+    align-items: center;
+  }
+
+  html[data-motion="on"] .step {
+    display: contents;
+  }
+
+  html[data-motion="on"] .stepText {
+    grid-column: 1;
+    padding-left: var(--ss-space-5);
+  }
+
+  html[data-motion="on"] .step:nth-of-type(1) .stepText {
+    grid-row: 1;
+  }
+
+  html[data-motion="on"] .step:nth-of-type(2) .stepText {
+    grid-row: 2;
+  }
+
+  html[data-motion="on"] .step:nth-of-type(3) .stepText {
+    grid-row: 3;
+  }
+
+  html[data-motion="on"] .panel {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+  }
+
+  html[data-motion="on"] .step:not(:nth-of-type(1)) .panel {
+    visibility: hidden;
+  }
+
+  html[data-motion="on"] .step:not([data-active]) .stepNumber {
+    background: transparent;
+    color: var(--ss-accent);
+  }
+
+  html[data-motion="on"] .progress {
+    position: absolute;
+    inset: 0 auto 0 0;
+    display: block;
+    width: 3px;
+    border-radius: 2px;
+    background: var(--ss-border);
+  }
+
+  html[data-motion="on"] .progress > span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--ss-accent);
+    transform-origin: top;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta,
+  .textLink,
+  .stepNumber,
+  .thumbs img {
+    transition: none;
+  }
+}
