@@ -75,6 +75,24 @@ function readOnce(photo: Blob): Promise<OcrAnswer> {
 }
 const ENGINES = { readText: readOnce, ask: askModel };
 
+// The example photos as files, for questions the recordings don't cover:
+// those go to the same model as a person's own photo.
+const sceneFiles = new Map<string, Promise<Blob>>();
+function sceneFile(scene: Scene): Promise<Blob> {
+  let file = sceneFiles.get(scene.id);
+  if (!file) {
+    file = fetch(scene.image).then((r) => (r.ok ? r.blob() : Promise.reject(new Error(String(r.status)))));
+    file.catch(() => sceneFiles.delete(scene.id));
+    sceneFiles.set(scene.id, file);
+  }
+  return file;
+}
+const withoutConfidence = (text: string) => text.replace(/\n\s*(?:Certeza|Confidence)\s*:[\s\S]*$/i, "").trim();
+const sameQuestion = (a: string, b: string) => {
+  const norm = (x: string) => x.toLowerCase().replace(/[?!.¿¡\s]+$/u, "").replace(/\s+/g, " ").trim();
+  return norm(a) === norm(b);
+};
+
 export function Lumos({ locale }: { locale: Locale }) {
   const t = pick(locale);
   const msg = messageText(locale);
@@ -93,6 +111,8 @@ export function Lumos({ locale }: { locale: Locale }) {
   const [photo, setPhoto] = useState<Photo | null>(null);
   const [preparing, setPreparing] = useState(false);
   const [photoError, setPhotoError] = useState("");
+  const [cleared, setCleared] = useState(false);
+  const chooseHeadingRef = useRef<HTMLHeadingElement>(null);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [question, setQuestion] = useState("");
   const controllerRef = useRef<AbortController | null>(null);
@@ -119,6 +139,9 @@ export function Lumos({ locale }: { locale: Locale }) {
     setPhoto(next);
     setTurns([]);
     setPhotoError("");
+    setCleared(false);
+    setNeedsModel(false);
+    pending.current = null;
     focusPhoto.current = true;
   }
 
@@ -150,6 +173,11 @@ export function Lumos({ locale }: { locale: Locale }) {
     if (photo?.kind === "own") URL.revokeObjectURL(photo.photo.url);
     setPhoto(null);
     setTurns([]);
+    setNeedsModel(false);
+    pending.current = null;
+    setCleared(true);
+    // The photo's section is gone: land on the place to choose another.
+    requestAnimationFrame(() => chooseHeadingRef.current?.focus());
   }
 
   async function startModel() {
@@ -178,7 +206,12 @@ export function Lumos({ locale }: { locale: Locale }) {
   async function ask(task: Task, asked?: { label: string; prompt: string }) {
     if (!photo) return;
     // On the phone, describing and questions need the model; reading text does not.
-    if (photo.kind === "own" && task !== "read" && modelNow.current.status !== "ready") {
+    // On an example photo, only a question the recordings don't answer needs it.
+    const scene = photo.kind === "scene" ? localScene(photo.scene, locale) : null;
+    const match = scene && task === "ask" ? scene.questions.find((q) => sameQuestion(q.text, asked!.prompt)) : undefined;
+    const recorded = !scene || task !== "ask" || match !== undefined;
+    const onDevice = photo.kind === "own" ? task !== "read" : !recorded;
+    if (onDevice && modelNow.current.status !== "ready") {
       pending.current = { task, asked };
       if (modelNow.current.status === "loading") return;
       if (wasDownloaded()) void startModel();
@@ -203,11 +236,15 @@ export function Lumos({ locale }: { locale: Locale }) {
       let events: AsyncIterable<LookEvent>;
       if (photo.kind === "own") {
         events = answerOnDevice({ task, photo: photo.photo.blob, question: prompt, history }, controller.signal, ENGINES, locale);
+      } else if (onDevice && scene) {
+        // The recorded reading is the text hint: no need to run Tesseract on an example.
+        const engines = { readText: async () => ({ text: withoutConfidence(scene.read), level: "high" as const, reason: "" }), ask: askModel };
+        events = answerOnDevice({ task, photo: await sceneFile(photo.scene), question: prompt, history }, controller.signal, engines, locale);
       } else {
         const response = await fetch("/api/look", {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body: JSON.stringify({ task, lang: locale, scene: photo.scene.id, question: task === "ask" ? prompt : undefined, history }),
+          body: JSON.stringify({ task, lang: locale, scene: photo.scene.id, question: task === "ask" ? (match?.text ?? prompt) : undefined, history }),
           signal: controller.signal,
         });
         if (!response.ok || !response.body) {
@@ -231,7 +268,7 @@ export function Lumos({ locale }: { locale: Locale }) {
       }
     } catch {
       if (controller.signal.aborted) return;
-      fail(id, photo.kind === "own" ? t("Algo deu errado ao ler a foto. Tente de novo.", "Something went wrong reading the photo. Try again.") : t("A conexão caiu. Tente de novo.", "The connection dropped. Try again."));
+      fail(id, onDevice ? t("Algo deu errado ao ler a foto. Tente de novo.", "Something went wrong reading the photo. Try again.") : t("A conexão caiu. Tente de novo.", "The connection dropped. Try again."));
     }
   }
 
@@ -267,7 +304,7 @@ export function Lumos({ locale }: { locale: Locale }) {
           on the left, staying in view; answers and questions on the right. */}
       <div className={styles.photoSide}>
         <section aria-labelledby="choose-heading" className={styles.block}>
-          <h2 id="choose-heading" className={styles.heading}>
+          <h2 id="choose-heading" ref={chooseHeadingRef} tabIndex={-1} className={styles.heading}>
             {t("Foto", "Photo")}
           </h2>
           {device ? (
@@ -284,9 +321,14 @@ export function Lumos({ locale }: { locale: Locale }) {
           ) : (
             <p className={styles.note}>
               {t(
-                "Esta é a demonstração: escolha uma foto de exemplo. As respostas foram gravadas. Para usar a sua câmera, escolha Minha câmera em Ajustes.",
-                "This is the demo: choose an example photo. The answers were recorded. To use your own camera, choose My camera in Settings.",
+                "Esta é a demonstração: escolha uma foto de exemplo e pergunte o que quiser. As perguntas sugeridas têm respostas gravadas; as outras são respondidas por um modelo de IA que roda neste aparelho. Para usar a sua câmera, escolha Minha câmera em Ajustes.",
+                "This is the demo: choose an example photo and ask anything. The suggested questions have recorded answers; any other question is answered by an AI model that runs on this device. To use your own camera, choose My camera in Settings.",
               )}
+            </p>
+          )}
+          {cleared && !photo && (
+            <p role="status" className={styles.note}>
+              {t("Foto apagada.", "Photo deleted.")}
             </p>
           )}
           {photoError && (
@@ -333,6 +375,9 @@ export function Lumos({ locale }: { locale: Locale }) {
                   {t("Parar", "Stop")}
                 </Button>
               )}
+              <Button size="lg" variant="secondary" onClick={clearPhoto}>
+                {t("Apagar foto", "Delete photo")}
+              </Button>
             </div>
             <p className={styles.note}>
               {photo.kind === "own"
@@ -340,12 +385,9 @@ export function Lumos({ locale }: { locale: Locale }) {
                     "A foto fica só neste aparelho: o texto e a descrição são feitos aqui, sem enviar a foto a nenhum servidor.",
                     "The photo stays on this device: the text and the description are made here, without sending the photo to any server.",
                   )
-                : t("Foto de exemplo da demonstração.", "An example photo from the demo.")}{" "}
-              <Button size="sm" variant="ghost" onClick={clearPhoto}>
-                {t("Apagar foto", "Delete photo")}
-              </Button>
+                : t("Foto de exemplo da demonstração.", "An example photo from the demo.")}
             </p>
-            {photo.kind === "own" && model.status === "ready" && model.device === "wasm" && (
+            {model.status === "ready" && model.device === "wasm" && (
               <p className={styles.note}>
                 {t(
                   "Este navegador não tem WebGPU, então o modelo roda mais devagar: cada resposta pode levar alguns minutos.",
@@ -353,8 +395,8 @@ export function Lumos({ locale }: { locale: Locale }) {
                 )}
               </p>
             )}
-            {photo.kind === "own" && (needsModel || model.status === "loading" || model.status === "failed") && (
-              <ModelPanel model={model} headingRef={modelHeadingRef} onStart={() => void startModel()} t={t} />
+            {(needsModel || model.status === "loading" || model.status === "failed") && (
+              <ModelPanel model={model} example={photo.kind === "scene"} headingRef={modelHeadingRef} onStart={() => void startModel()} t={t} />
             )}
           </section>
         )}
@@ -429,8 +471,10 @@ export function Lumos({ locale }: { locale: Locale }) {
           </section>
         )}
 
-        <details className={styles.settings}>
-          <summary>{t("Ajustes", "Settings")}</summary>
+        <section aria-labelledby="settings-heading" className={styles.settings}>
+          <h2 id="settings-heading" className={styles.heading}>
+            {t("Ajustes", "Settings")}
+          </h2>
           <div className={styles.stack}>
             <Field
               label={t("Modo", "Mode")}
@@ -454,7 +498,7 @@ export function Lumos({ locale }: { locale: Locale }) {
             <Checkbox label={t("Texto maior", "Larger text")} checked={settings.largeText} onChange={(e) => update({ largeText: e.target.checked })} />
             <Checkbox label={t("Contraste mais forte", "Stronger contrast")} checked={settings.highContrast} onChange={(e) => update({ highContrast: e.target.checked })} />
           </div>
-        </details>
+        </section>
       </div>
     </div>
   );
@@ -462,11 +506,14 @@ export function Lumos({ locale }: { locale: Locale }) {
 
 function ModelPanel({
   model,
+  example,
   headingRef,
   onStart,
   t,
 }: {
   model: ModelState;
+  /** An example photo: only the questions without a recorded answer need the model. */
+  example: boolean;
   headingRef: React.RefObject<HTMLHeadingElement | null>;
   onStart: () => void;
   t: T;
@@ -474,7 +521,7 @@ function ModelPanel({
   return (
     <div className={styles.model}>
       <h3 ref={headingRef} tabIndex={-1} className={styles.subheading}>
-        {t("Modelo para descrever a foto", "Model to describe the photo")}
+        {t("Modelo de IA neste aparelho", "AI model on this device")}
       </h3>
       {model.status === "loading" ? (
         <>
@@ -486,10 +533,15 @@ function ModelPanel({
       ) : (
         <>
           <p className={styles.note}>
-            {t(
-              `Para descrever a foto e responder perguntas, o Lumos usa um modelo de IA que roda neste aparelho. Ele tem cerca de ${MODEL_SIZE_MB} MB e é baixado uma vez só. Use Wi-Fi se puder. Ler texto funciona sem ele.`,
-              `To describe the photo and answer questions, Lumos uses an AI model that runs on this device. It is about ${MODEL_SIZE_MB} MB and is downloaded once. Use Wi-Fi if you can. Reading text works without it.`,
-            )}
+            {example
+              ? t(
+                  `Essa pergunta não tem resposta gravada. Para responder, o Lumos usa um modelo de IA que roda neste aparelho e olha a foto de verdade. Ele tem cerca de ${MODEL_SIZE_MB} MB e é baixado uma vez só. Use Wi-Fi se puder.`,
+                  `That question has no recorded answer. To answer it, Lumos uses an AI model that runs on this device and really looks at the photo. It is about ${MODEL_SIZE_MB} MB and is downloaded once. Use Wi-Fi if you can.`,
+                )
+              : t(
+                  `Para descrever a foto e responder perguntas, o Lumos usa um modelo de IA que roda neste aparelho. Ele tem cerca de ${MODEL_SIZE_MB} MB e é baixado uma vez só. Use Wi-Fi se puder. Ler texto funciona sem ele.`,
+                  `To describe the photo and answer questions, Lumos uses an AI model that runs on this device. It is about ${MODEL_SIZE_MB} MB and is downloaded once. Use Wi-Fi if you can. Reading text works without it.`,
+                )}
           </p>
           {model.status === "failed" && (
             <Alert tone="danger" title={t("O modelo não abriu", "The model didn't open")} live>

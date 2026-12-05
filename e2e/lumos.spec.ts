@@ -26,10 +26,30 @@ test("reads an example photo, says how sure it is and answers follow-ups", async
   await expect(answers(page)).toContainText("Não use o código de barras desta foto.");
   await expect(answers(page)).toContainText("Certeza baixa: confira");
 
+  // A recorded question typed by hand still gets the recorded answer.
+  await page.getByRole("textbox", { name: "Sua pergunta" }).fill("quando vence");
+  await page.getByRole("button", { name: "Perguntar", exact: true }).click();
+  await expect(answers(page)).toContainText("Vence em 15 de dezembro de 2026");
+  await expect(answers(page).getByRole("listitem")).toHaveCount(3);
+});
+
+test("answers any other question about an example with the model on the device", async ({ page }) => {
+  // The vision model is 700 MB: these tests never fetch it.
+  await page.route("https://huggingface.co/**", (route) => route.abort());
+  await pick(page, "Conta de luz");
   await page.getByRole("textbox", { name: "Sua pergunta" }).fill("De que cor é a mesa?");
   await page.getByRole("button", { name: "Perguntar", exact: true }).click();
-  await expect(answers(page)).toContainText("só as perguntas sugeridas têm resposta");
-  await expect(answers(page).getByRole("listitem")).toHaveCount(3);
+  await expect(page.getByRole("heading", { name: "Modelo de IA neste aparelho" })).toBeFocused();
+  await expect(page.getByText("Essa pergunta não tem resposta gravada.", { exact: false })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Baixar o modelo (700 MB)" })).toBeVisible();
+});
+
+test("deletes the photo and says so", async ({ page }) => {
+  await pick(page, "Caixa de remédio");
+  await page.getByRole("button", { name: "Apagar foto" }).click();
+  await expect(page.getByRole("heading", { name: /Foto escolhida/ })).toHaveCount(0);
+  await expect(page.getByRole("status").filter({ hasText: "Foto apagada." })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Caixa de remédio" })).toHaveAttribute("aria-pressed", "false");
 });
 
 test("announces by sentence, not by word", async ({ page }) => {
@@ -52,19 +72,16 @@ test("stops an answer without marking how sure it was", async ({ page }) => {
 });
 
 test("keeps the settings on this device", async ({ page }) => {
-  await page.locator("summary", { hasText: "Ajustes" }).click();
   await page.getByRole("checkbox", { name: "Texto maior" }).check();
   await expect(page.locator("html")).toHaveCSS("font-size", "20px");
   await page.reload();
   await expect(page.locator("html")).toHaveCSS("font-size", "20px");
-  await page.locator("summary", { hasText: "Ajustes" }).click();
   await expect(page.getByRole("checkbox", { name: "Texto maior" })).toBeChecked();
 });
 
 test("with the camera, reads text on the phone and asks before downloading the model", async ({ page }) => {
   // The vision model is 700 MB: these tests never fetch it.
   await page.route("https://huggingface.co/**", (route) => route.abort());
-  await page.locator("summary", { hasText: "Ajustes" }).click();
   await page.getByRole("combobox", { name: "Modo" }).selectOption("device");
   await expect(page.getByRole("button", { name: "Tirar foto" })).toBeVisible();
 
@@ -78,7 +95,7 @@ test("with the camera, reads text on the phone and asks before downloading the m
   await expect(answers(page)).toContainText(/Certeza (alta|média|baixa)/);
 
   await page.getByRole("button", { name: "Descrever" }).click();
-  await expect(page.getByRole("heading", { name: "Modelo para descrever a foto" })).toBeFocused();
+  await expect(page.getByRole("heading", { name: "Modelo de IA neste aparelho" })).toBeFocused();
   await expect(page.getByRole("button", { name: "Baixar o modelo (700 MB)" })).toBeVisible();
 
   await page.getByRole("button", { name: "Apagar foto" }).click();
@@ -96,14 +113,12 @@ for (const colorScheme of ["light", "dark"] as const) {
     await pick(page, "Etiqueta de preço com pouca luz");
     await page.getByRole("button", { name: "Ler texto" }).click();
     await expect(answers(page)).toContainText("Certeza baixa");
-    await page.locator("summary", { hasText: "Ajustes" }).click();
     const { violations } = await new AxeBuilder({ page }).analyze();
     expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)).toEqual([]);
   });
 }
 
 test("does not scroll sideways, even with larger text", async ({ page }) => {
-  await page.locator("summary", { hasText: "Ajustes" }).click();
   await page.getByRole("checkbox", { name: "Texto maior" }).check();
   await pick(page, "Conta de luz");
   await page.getByRole("button", { name: "Ler texto" }).click();

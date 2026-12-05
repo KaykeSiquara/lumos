@@ -229,17 +229,9 @@
   border-radius: var(--ss-radius-lg);
 }
 
-.settings summary {
-  min-height: 2.75rem;
-  display: flex;
-  align-items: center;
-  cursor: pointer;
-  font-size: var(--ss-font-size-lg);
-  font-weight: 600;
-}
-
-.settings[open] summary {
-  margin-bottom: var(--ss-space-3);
+.settings {
+  display: grid;
+  gap: var(--ss-space-3);
 }
 
 .privacy {
