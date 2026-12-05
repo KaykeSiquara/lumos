@@ -33,3 +33,35 @@ html[data-contrast="more"] .ss-root {
   --ss-border: var(--ss-text);
   --ss-border-strong: var(--ss-text);
 }
+
+/* Lumos's look on top of S-System: Atkinson Hyperlegible, and a calm teal in
+   place of the system's accent, in both themes. axe checks the contrast in
+   the E2E tests, light and dark. */
+.ss-root {
+  --ss-font-family-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --ss-accent: #0e7490;
+  --ss-accent-hover: #155e75;
+  --ss-accent-subtle: #cffafe;
+  --ss-on-accent: #ffffff;
+  --ss-focus: #0e7490;
+  --ss-radius-md: 0.75rem;
+  --ss-radius-lg: 1rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-ss-theme="light"]) .ss-root {
+    --ss-accent: #67e8f9;
+    --ss-accent-hover: #a5f3fc;
+    --ss-accent-subtle: #0b3640;
+    --ss-on-accent: #042f36;
+    --ss-focus: #67e8f9;
+  }
+}
+
+[data-ss-theme="dark"] .ss-root {
+  --ss-accent: #67e8f9;
+  --ss-accent-hover: #a5f3fc;
+  --ss-accent-subtle: #0b3640;
+  --ss-on-accent: #042f36;
+  --ss-focus: #67e8f9;
+}

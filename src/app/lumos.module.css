@@ -6,10 +6,25 @@
   padding: var(--ss-space-4) var(--ss-space-4) var(--ss-space-7);
 }
 
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--ss-space-3);
+  margin: var(--ss-space-2) 0 var(--ss-space-2);
+}
+
+.mark {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--ss-accent);
+}
+
 .title {
-  margin: 0 0 var(--ss-space-1);
-  font-size: var(--ss-font-size-2xl);
-  line-height: 1.2;
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
 }
 
 .intro {
@@ -83,6 +98,11 @@
   min-height: 3.5rem;
 }
 
+/* Example photos: one per row on a phone, two side by side when there is room. */
+.scenes {
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
 .scenes,
 .suggestions,
 .turns {
@@ -96,7 +116,7 @@
 .sceneButton,
 .suggestions button {
   width: 100%;
-  min-height: 3rem;
+  min-height: 3.5rem;
   justify-content: flex-start;
   text-align: start;
 }
