@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T03:39:33+00:00",
+  "title": "Design System: Lumos",
+  "extensions": {
+    "colorMeta": {
+      "lamp-amber-ink": {
+        "role": "primary",
+        "displayName": "Lamp Amber Ink",
+        "canonical": "#8a4b00",
+        "tonalRamp": [
+          "oklch(0.15 0.053 60)",
+          "oklch(0.25 0.070 60)",
+          "oklch(0.35 0.086 60)",
+          "oklch(0.45 0.103 60)",
+          "oklch(0.60 0.112 60)",
+          "oklch(0.75 0.086 60)",
+          "oklch(0.88 0.065 60)",
+          "oklch(0.95 0.053 60)"
+        ]
+      },
+      "lamp-glow": {
+        "role": "primary",
+        "displayName": "Lamp Glow",
+        "canonical": "#fbe8c8",
+        "tonalRamp": [
+          "oklch(0.15 0.022 80)",
+          "oklch(0.25 0.029 80)",
+          "oklch(0.35 0.036 80)",
+          "oklch(0.45 0.043 80)",
+          "oklch(0.60 0.047 80)",
+          "oklch(0.75 0.036 80)",
+          "oklch(0.88 0.027 80)",
+          "oklch(0.95 0.022 80)"
+        ]
+      },
+      "warm-paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "#fbf8f1",
+        "tonalRamp": [
+          "oklch(0.15 0.005 85)",
+          "oklch(0.25 0.007 85)",
+          "oklch(0.35 0.009 85)",
+          "oklch(0.45 0.010 85)",
+          "oklch(0.60 0.011 85)",
+          "oklch(0.75 0.009 85)",
+          "oklch(0.88 0.006 85)",
+          "oklch(0.95 0.005 85)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1c1a16",
+        "tonalRamp": [
+          "oklch(0.15 0.004 80)",
+          "oklch(0.25 0.006 80)",
+          "oklch(0.35 0.007 80)",
+          "oklch(0.45 0.009 80)",
+          "oklch(0.60 0.009 80)",
+          "oklch(0.75 0.007 80)",
+          "oklch(0.88 0.005 80)",
+          "oklch(0.95 0.004 80)"
+        ]
+      },
+      "night-amber": {
+        "role": "primary",
+        "displayName": "Night Amber",
+        "canonical": "#ffb547",
+        "tonalRamp": [
+          "oklch(0.15 0.066 70)",
+          "oklch(0.25 0.087 70)",
+          "oklch(0.35 0.108 70)",
+          "oklch(0.45 0.129 70)",
+          "oklch(0.60 0.140 70)",
+          "oklch(0.75 0.108 70)",
+          "oklch(0.88 0.081 70)",
+          "oklch(0.95 0.066 70)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The Lumos title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Answers, sized to hold at 200% zoom."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "phone-label",
+        "value": "30rem"
+      },
+      {
+        "name": "desktop",
+        "value": "64rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Describe and Read text.",
+      "html": "<button class=\"ds-btn\">Descrever</button>",
+      "css": ".ds-btn{min-height:3.5rem;padding:0 1.5rem;border:0;border-radius:.75rem;background:#8a4b00;color:#fff;font:600 1.125rem 'Atkinson Hyperlegible Next',system-ui,sans-serif;cursor:pointer}.ds-btn:hover{background:#6d3b00}.ds-btn:focus-visible{outline:2px solid #8a4b00;outline-offset:3px}"
+    },
+    {
+      "name": "Example Photo Button",
+      "kind": "button",
+      "refersTo": "button-scene",
+      "description": "Pick one of the demo photos; pressed state uses the primary fill.",
+      "html": "<button class=\"ds-scene\" aria-pressed=\"false\">Conta de luz</button>",
+      "css": ".ds-scene{min-height:3.5rem;padding:0 1rem;border:1px solid #8a8070;border-radius:.75rem;background:#fff;color:#1c1a16;font:600 1.0625rem 'Atkinson Hyperlegible Next',system-ui,sans-serif;text-align:left;cursor:pointer}.ds-scene:hover{background:#f1ebdf}.ds-scene[aria-pressed=true]{background:#8a4b00;border-color:#8a4b00;color:#fff}.ds-scene:focus-visible{outline:2px solid #8a4b00;outline-offset:3px}"
+    },
+    {
+      "name": "Answer Card",
+      "kind": "card",
+      "refersTo": "answer-card",
+      "description": "A question, its answer and how sure Lumos is.",
+      "html": "<div class=\"ds-answer\"><h3>Ler o texto</h3><p>Total a pagar: 187 reais e 43 centavos.</p><span class=\"ds-conf\">Certeza média</span></div>",
+      "css": ".ds-answer{padding:1rem;border:1px solid #d9d1c1;border-radius:1.125rem;background:#fff;color:#1c1a16;font:400 1.0625rem/1.6 'Atkinson Hyperlegible Next',system-ui,sans-serif}.ds-answer h3{margin:0 0 .5rem;font-size:1.125rem}.ds-answer p{margin:0 0 .75rem}.ds-conf{display:inline-block;padding:.125rem .75rem;border-radius:999px;background:#fbe8c8;color:#4d473d;font-weight:600}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Reading Lamp",
+    "overview": "Lumos is a lamp held over the thing you need to read: warm light on what\nmatters, no glare, nothing else in the room lit up. By day it is deep ink on\nwarm paper; by night, amber light on near-black, for eyes that tire in glare.\nThe interface is built for TalkBack and VoiceOver first and for the eyes\nsecond, so the visual system follows the spoken one: few controls, large\ntargets, one step after another.",
+    "keyCharacteristics": [
+      "Warm paper and dark ink by day; amber on near-black by night.",
+      "Atkinson Hyperlegible Next everywhere, letters that are hard to confuse.",
+      "Main buttons 3.5rem (56px) tall, reachable with a thumb.",
+      "A stronger-contrast mode that turns muted text and borders into full ink."
+    ],
+    "rules": [
+      {
+        "name": "The No-Glare Rule",
+        "body": "No pure white backgrounds in the page and no saturated colour fields; light stays warm and quiet.",
+        "section": "colors"
+      },
+      {
+        "name": "The Full-Ink Rule",
+        "body": "In stronger-contrast mode (system setting or Settings), muted text and every border take the full text colour.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "**Do** keep main actions at 3.5rem tall and in reading order.",
+      "**Do** state confidence in words and a symbol on every answer.",
+      "**Do** keep both themes and the stronger-contrast mode passing axe."
+    ],
+    "donts": [
+      "**Don't** add a second typeface.",
+      "**Don't** convey any state through colour alone.",
+      "**Don't** add shadows or decorative imagery; the photo is the only picture."
+    ]
+  }
+}
