@@ -18,24 +18,25 @@ body {
   line-height: 1.6;
 }
 
-/* Lumos's world on top of S-System: a reading lamp. Warm paper and deep ink
-   by day; amber light on near-black by night, for eyes that tire in glare.
+/* Lumos's world on top of S-System: high contrast first. Black on white with
+   a yellow mark by day; yellow on pure black by night, the pairing many
+   low-vision readers set on their own phones.
    Atkinson Hyperlegible throughout. axe checks the contrast in the E2E tests,
    in both themes. */
 .ss-root {
   --ss-font-family-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
-  --ss-bg: #fbf8f1;
+  --ss-bg: #ffffff;
   --ss-surface: #ffffff;
-  --ss-surface-sunken: #f1ebdf;
-  --ss-text: #1c1a16;
-  --ss-text-muted: #4d473d;
-  --ss-border: #d9d1c1;
-  --ss-border-strong: #8a8070;
-  --ss-accent: #8a4b00;
-  --ss-accent-hover: #6d3b00;
-  --ss-accent-subtle: #fbe8c8;
-  --ss-on-accent: #ffffff;
-  --ss-focus: #8a4b00;
+  --ss-surface-sunken: #f2f2f2;
+  --ss-text: #000000;
+  --ss-text-muted: #333333;
+  --ss-border: #bdbdbd;
+  --ss-border-strong: #555555;
+  --ss-accent: #000000;
+  --ss-accent-hover: #222222;
+  --ss-accent-subtle: #ffe600;
+  --ss-on-accent: #ffe600;
+  --ss-focus: #000000;
   --ss-radius-md: 0.75rem;
   --ss-radius-lg: 1.125rem;
   accent-color: var(--ss-accent);
@@ -43,34 +44,34 @@ body {
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-ss-theme="light"]) .ss-root {
-    --ss-bg: #12100c;
-    --ss-surface: #1c1914;
-    --ss-surface-sunken: #0c0a07;
-    --ss-text: #f6efe2;
-    --ss-text-muted: #cfc4b0;
-    --ss-border: #3a342a;
-    --ss-border-strong: #8a7f6c;
-    --ss-accent: #ffb547;
-    --ss-accent-hover: #ffc976;
-    --ss-accent-subtle: #3a2a10;
-    --ss-on-accent: #1a1206;
-    --ss-focus: #ffb547;
+    --ss-bg: #000000;
+    --ss-surface: #121212;
+    --ss-surface-sunken: #000000;
+    --ss-text: #ffffff;
+    --ss-text-muted: #e0e0e0;
+    --ss-border: #444444;
+    --ss-border-strong: #9a9a9a;
+    --ss-accent: #ffe600;
+    --ss-accent-hover: #fff176;
+    --ss-accent-subtle: #3a3500;
+    --ss-on-accent: #000000;
+    --ss-focus: #ffe600;
   }
 }
 
 [data-ss-theme="dark"] .ss-root {
-  --ss-bg: #12100c;
-  --ss-surface: #1c1914;
-  --ss-surface-sunken: #0c0a07;
-  --ss-text: #f6efe2;
-  --ss-text-muted: #cfc4b0;
-  --ss-border: #3a342a;
-  --ss-border-strong: #8a7f6c;
-  --ss-accent: #ffb547;
-  --ss-accent-hover: #ffc976;
-  --ss-accent-subtle: #3a2a10;
-  --ss-on-accent: #1a1206;
-  --ss-focus: #ffb547;
+  --ss-bg: #000000;
+  --ss-surface: #121212;
+  --ss-surface-sunken: #000000;
+  --ss-text: #ffffff;
+  --ss-text-muted: #e0e0e0;
+  --ss-border: #444444;
+  --ss-border-strong: #9a9a9a;
+  --ss-accent: #ffe600;
+  --ss-accent-hover: #fff176;
+  --ss-accent-subtle: #3a3500;
+  --ss-on-accent: #000000;
+  --ss-focus: #ffe600;
 }
 
 /* The parts the browser draws, in the same light. */
