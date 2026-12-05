@@ -1,6 +1,5 @@
 // The app is served under /pt and /en. Everything Lumos says comes in the
-// person's language, except answers about their own photos, made by a model
-// on the phone that was written and tested in Portuguese.
+// person's language, answers about their own photos included.
 
 export const LOCALES = ["pt", "en"] as const;
 export type Locale = (typeof LOCALES)[number];

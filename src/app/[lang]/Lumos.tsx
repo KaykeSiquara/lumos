@@ -15,7 +15,7 @@ import {
 } from "@kaykesiquara/s-system";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { preparePhoto, readEvents, type PreparedPhoto } from "@/look/client";
-import { PROMPT, answerOnDevice } from "@/look/device";
+import { PROMPTS, answerOnDevice } from "@/look/device";
 import { readText, type OcrAnswer } from "@/look/ocr";
 import { localScene, SCENES, type Scene } from "@/look/scenes";
 import { HTML_LANG, pick, type Locale } from "@/i18n/locales";
@@ -194,7 +194,7 @@ export function Lumos({ locale }: { locale: Locale }) {
 
     const id = nextId.current++;
     const label = task === "ask" ? asked!.label : taskLabel(t)[task];
-    const prompt = task === "ask" ? asked!.prompt : PROMPT[task];
+    const prompt = task === "ask" ? asked!.prompt : PROMPTS[locale][task];
     // Earlier answers go back to the model so a follow-up can refer to them.
     const history = turns.filter((t) => t.state === "done" && t.text).map((t) => ({ question: t.prompt, answer: t.text }));
     setTurns((all) => [...all.map((t) => (t.state === "streaming" ? { ...t, state: "cancelled" as const } : t)), { id, task, label, prompt, text: "", state: "streaming" }]);
@@ -202,7 +202,7 @@ export function Lumos({ locale }: { locale: Locale }) {
     try {
       let events: AsyncIterable<LookEvent>;
       if (photo.kind === "own") {
-        events = answerOnDevice({ task, photo: photo.photo.blob, question: prompt, history }, controller.signal, ENGINES);
+        events = answerOnDevice({ task, photo: photo.photo.blob, question: prompt, history }, controller.signal, ENGINES, locale);
       } else {
         const response = await fetch("/api/look", {
           method: "POST",
@@ -280,11 +280,6 @@ export function Lumos({ locale }: { locale: Locale }) {
               </Button>
               <input ref={cameraRef} type="file" accept="image/*" capture="environment" hidden onChange={(e) => void onFile(e.target.files?.[0])} />
               <input ref={galleryRef} type="file" accept="image/*" hidden onChange={(e) => void onFile(e.target.files?.[0])} />
-              {locale === "en" && (
-                <p className={styles.note}>
-                  The model that reads your own photos was written and tested in Portuguese, so its answers come in Portuguese for now.
-                </p>
-              )}
             </div>
           ) : (
             <p className={styles.note}>

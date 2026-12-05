@@ -1,6 +1,6 @@
 import { MODEL_CONFIDENCE, UNSURE_CONFIDENCE, answerOnDevice, type Engines } from "./device";
 import { NO_TEXT, type OcrAnswer } from "./ocr";
-import { MEDICINE_NOTE } from "./safety";
+import { MEDICINE_NOTE, MEDICINE_NOTE_EN } from "./safety";
 import type { LookEvent } from "./types";
 import type { Turn } from "./vlm-protocol";
 
@@ -85,5 +85,33 @@ describe("answers made on the phone", () => {
     };
     const events = await collect(answerOnDevice({ task: "describe", photo, history: [] }, signal(), e));
     expect(events).toEqual([{ type: "error", message: "O modelo parou no meio da resposta. Tente de novo." }]);
+  });
+});
+
+describe("answers made on the phone, in English", () => {
+  it("ask the model in English and add the English notes", async () => {
+    const systems: string[] = [];
+    const questions: string[] = [];
+    const e: Engines = {
+      readText: async () => ({ text: "", level: "low", reason: "" }),
+      async *ask(_photo, system, turns) {
+        systems.push(system);
+        questions.push(turns.at(-1)!.question);
+        yield "A box of pills, 500 mg.";
+      },
+    };
+    const events = await collect(answerOnDevice({ task: "describe", photo, history: [] }, signal(), e, "en"));
+    expect(systems[0]).toContain("Answer in English");
+    expect(questions[0]).toBe("Describe this photo.");
+    expect(textOf(events)).toBe(`A box of pills, 500 mg. ${MEDICINE_NOTE_EN}`);
+    expect(events).toContainEqual({ type: "confidence", ...MODEL_CONFIDENCE });
+  });
+
+  it("read text in English when there is none, and mark an English 'can't see' as low", async () => {
+    const none = engines({ text: "", level: "low", reason: "Nenhum texto legível" });
+    expect(textOf(await collect(answerOnDevice({ task: "read", photo, history: [] }, signal(), none.e, "en")))).toMatch(/^I found no text/);
+    const unsure = engines({ text: "", level: "low", reason: "" }, ["I can't read the price."]);
+    const events = await collect(answerOnDevice({ task: "ask", question: "What's the price?", photo, history: [] }, signal(), unsure.e, "en"));
+    expect(events).toContainEqual({ type: "confidence", ...UNSURE_CONFIDENCE });
   });
 });
