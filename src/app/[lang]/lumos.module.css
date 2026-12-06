@@ -2,48 +2,49 @@
    nothing that depends on colour. From 64rem the photo takes the left column
    and stays in view while answers and questions run down the right. */
 
+/* The landing kit's colours and sizes on the demo (src/ui/kit.module.css),
+   doubled to win over its defaults. */
+.shell.shell {
+  --kit-b: #ffe600;
+  --kit-c: #ffd000;
+  --kit-accent-font: inherit;
+  --kit-accent-style: normal;
+  --kit-accent-weight: inherit;
+  --kit-accent-bg: #ffe600;
+  --kit-accent-ink: #000;
+  --kit-accent-pad: 0 0.12em;
+  --kit-pill-bg: #ffe600;
+  --kit-pill-ink: #000;
+  --kit-glow: #ffe600;
+  --kit-glow-ink: #000;
+  --kit-r1: #ffe600;
+  --kit-r2: var(--ss-bg);
+  --kit-r3: #ffe600;
+  --kit-r4: var(--ss-bg);
+  --kit-r5: #ffe600;
+  --kit-r6: var(--ss-bg);
+  --kit-r7: var(--ss-bg);
+  --kit-fs-label: 1.0625rem;
+  --kit-fs-tiny: 1.0625rem;
+  --kit-fs-small: 1.0625rem;
+}
+
+.homeLink {
+  min-height: 2.75rem;
+  color: var(--ss-text);
+  text-decoration: none;
+}
+
 .page {
   max-width: 40rem;
   margin: 0 auto;
   padding: var(--ss-space-4) var(--ss-space-4) var(--ss-space-7);
 }
 
-.header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--ss-space-2) var(--ss-space-3);
-  margin: var(--ss-space-2) 0 var(--ss-space-3);
-}
 
-.brand {
-  display: flex;
-  align-items: center;
-  gap: var(--ss-space-3);
-}
 
-.mark {
-  flex: none;
-  width: 2.5rem;
-  height: 2.5rem;
-  color: var(--ss-accent);
-}
 
-.title {
-  margin: 0;
-  font-size: clamp(2rem, 6vw, 2.75rem);
-  font-weight: 700;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-}
 
-.intro {
-  margin: 0 0 var(--ss-space-5);
-  max-width: 36rem;
-  font-size: clamp(1.125rem, 2.4vw, 1.375rem);
-  line-height: 1.5;
-}
 
 .app,
 .photoSide,

@@ -21,15 +21,3 @@
 .lang:hover {
   background: var(--ss-surface-sunken);
 }
-/* The theme button shows only its icon on a phone; its name stays for screen readers. */
-@media (max-width: 30rem) {
-  .prefs :global(.ss-button__label) {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-}
-

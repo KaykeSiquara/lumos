@@ -12,7 +12,7 @@ export function Prefs({ locale }: { locale: Locale }) {
   const t = pick(locale);
   return (
     <div className={styles.prefs}>
-      <ThemeToggle label={t("Tema escuro", "Dark theme")} />
+      <ThemeToggle label={t("Tema", "Theme")} light={t("Tema claro", "Light theme")} dark={t("Tema escuro", "Dark theme")} />
       {/* A plain <a>: the root layout changes with the language, so the page loads whole. */}
       <a
         href={swapLocale(pathname, other)}
