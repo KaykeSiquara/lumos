@@ -3,7 +3,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 // The first screen comes in with GSAP; wait until it has fully arrived.
 const entered = (page: Page) =>
-  page.waitForFunction(() => [...document.querySelectorAll("[data-enter]")].every((el) => getComputedStyle(el).opacity === "1"));
+  page.waitForFunction(() => document.documentElement.dataset.intro === "done");
 
 for (const lang of ["pt", "en"] as const) {
   for (const colorScheme of ["light", "dark"] as const) {
