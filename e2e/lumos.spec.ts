@@ -130,8 +130,12 @@ test("does not scroll sideways, even with larger text", async ({ page }) => {
 test.describe("in English", () => {
   test.use({ locale: "en-US" });
 
-  test("lands on /en and answers in English", async ({ page }) => {
+  test("asks for the language first, then answers in English", async ({ page }) => {
     await page.goto("/");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Choose your language");
+    const choice = await new AxeBuilder({ page }).analyze();
+    expect(choice.violations.map((v) => v.id)).toEqual([]);
+    await page.getByRole("link", { name: /English/ }).click();
     await expect(page).toHaveURL(/\/en$/);
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
     await page.getByRole("link", { name: "Try the demo" }).first().click();
