@@ -109,7 +109,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     <>
       <LandingMotion />
       <header className={styles.top}>
-        <div className={`${styles.wrap} ${styles.topWrap}`}>
+        <div className={styles.topWrap}>
           <span className={styles.brand}>
             <svg className={styles.mark} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
               <circle cx="16" cy="16" r="15" fill="currentColor" />
@@ -128,32 +128,56 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
 
       <main>
         <section className={styles.hero} aria-labelledby="hero-heading">
-          <div className={`${styles.wrap} ${styles.heroWrap}`}>
-            <div className={styles.heroCopy}>
-              <h1 id="hero-heading" className={styles.headline} data-enter>
-                {t("Assistente visual para pessoas cegas ou com baixa visão", "A visual assistant for blind and low-vision people")}
-              </h1>
-              <p className={styles.lead} data-enter>
-                {t(
-                  "Tire uma foto de um rótulo, de uma conta ou de uma placa. O Lumos lê o texto, descreve a cena e responde o que você perguntar, no ritmo do seu leitor de tela.",
-                  "Take a photo of a label, a bill or a sign. Lumos reads the text, describes the scene and answers your questions, at the pace of your screen reader.",
-                )}
-              </p>
-              <div className={styles.ctaRow} data-enter>
-                <Link href={demo} className={styles.cta}>
-                  {t("Testar a demo", "Try the demo")}
-                </Link>
-                <a href="#como-funciona" className={styles.textLink}>
-                  {t("Ver como funciona", "See how it works")}
-                </a>
-              </div>
-              <p className={styles.fact} data-enter>
-                {t("A foto não sai do aparelho: a leitura e a descrição rodam no próprio navegador.", "The photo never leaves the device: reading and describing run in the browser itself.")}
-              </p>
-            </div>
+          <div className={styles.heroMedia} aria-hidden="true">
+            <picture data-hero-bg>
+              <source media="(max-width: 39.99rem)" srcSet="/img/photo-f90068275-780x975.webp" />
+              <img
+                src="/img/photo-f90068275.webp"
+                srcSet="/img/photo-f90068275-500.webp 500w, /img/photo-f90068275-960.webp 960w, /img/photo-f90068275-1280.webp 1280w, /img/photo-f90068275.webp 1920w"
+                sizes="100vw"
+                width={1920}
+                height={1280}
+                alt=""
+                fetchPriority="high"
+                decoding="async"
+              />
+            </picture>
+          </div>
 
+          <div className={`${styles.wrap} ${styles.heroCopy}`}>
+            <p className={styles.eyebrow} data-enter>
+              {t("A foto não sai do aparelho", "The photo never leaves the device")}
+            </p>
+            <h1 id="hero-heading" className={styles.headline} data-enter>
+              {lang === "pt" ? (
+                <>
+                  Assistente visual para pessoas <span className={styles.mark2}>cegas ou com baixa visão</span>
+                </>
+              ) : (
+                <>
+                  A visual assistant for <span className={styles.mark2}>blind and low-vision</span> people
+                </>
+              )}
+            </h1>
+            <p className={styles.lead} data-enter>
+              {t(
+                "Tire uma foto de um rótulo, de uma conta ou de uma placa. O Lumos lê o texto, descreve a cena e responde o que você perguntar, no ritmo do seu leitor de tela.",
+                "Take a photo of a label, a bill or a sign. Lumos reads the text, describes the scene and answers your questions, at the pace of your screen reader.",
+              )}
+            </p>
+            <div className={styles.ctaRow} data-enter>
+              <Link href={demo} className={styles.cta}>
+                {t("Testar a demo", "Try the demo")}
+              </Link>
+              <a href="#como-funciona" className={styles.ctaGhost}>
+                {t("Ver como funciona", "See how it works")}
+              </a>
+            </div>
+          </div>
+
+          <div className={`${styles.wrap} ${styles.heroFrame}`} data-rise>
             <figure className={styles.frame} data-enter aria-hidden="true">
-              <Image className={styles.framePhoto} src={bill.image} alt="" width={1200} height={900} sizes="(min-width: 64rem) 34rem, 90vw" priority />
+              <Image className={styles.framePhoto} src={bill.image} alt="" width={1200} height={900} sizes="(min-width: 64rem) 26rem, 90vw" priority />
               <figcaption className={styles.frameAnswer}>
                 <span className={styles.frameTask}>{t("Ler texto", "Read text")}</span>
                 <span className={styles.said}>{firstSentences(billRead.body, 4)}</span>
@@ -166,8 +190,17 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <section id="como-funciona" className={styles.how} aria-labelledby="how-heading" data-steps>
           <div className={styles.wrap}>
             <div className={styles.howHead}>
+              <p className={styles.kicker}>{t("Passo a passo", "Step by step")}</p>
               <h2 id="how-heading" className={styles.sectionTitle}>
-                {t("Como funciona, em três passos", "How it works, in three steps")}
+                {lang === "pt" ? (
+                  <>
+                    Como funciona, <span className={styles.underline}>em três passos</span>
+                  </>
+                ) : (
+                  <>
+                    How it works, <span className={styles.underline}>in three steps</span>
+                  </>
+                )}
               </h2>
               {/* Desktop with motion only: a quiet sign that the steps move with the scroll. */}
               <span className={styles.scrollCue} data-scroll-hint aria-hidden="true" />
@@ -196,9 +229,20 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
 
         <section className={styles.privacy} aria-labelledby="privacy-heading">
           <div className={`${styles.wrap} ${styles.privacyWrap}`}>
-            <h2 id="privacy-heading" className={styles.sectionTitle}>
-              {t("Sua foto não sai do aparelho", "Your photo stays on your device")}
-            </h2>
+            <div className={styles.privacyHead}>
+              <p className={styles.kicker}>{t("Privacidade", "Privacy")}</p>
+              <h2 id="privacy-heading" className={styles.sectionTitle}>
+                {lang === "pt" ? (
+                  <>
+                    Sua foto <span className={styles.mark2}>não sai do aparelho</span>
+                  </>
+                ) : (
+                  <>
+                    Your photo <span className={styles.mark2}>stays on your device</span>
+                  </>
+                )}
+              </h2>
+            </div>
             <ul className={styles.facts}>
               <li>
                 <strong>{t("Nada vai para servidor", "Nothing goes to a server")}</strong>
@@ -220,7 +264,20 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         </section>
 
         <section className={styles.close} aria-labelledby="try-heading">
-          <div className={`${styles.wrap} ${styles.closeWrap}`}>
+          <div className={styles.closeMedia} data-expand aria-hidden="true">
+            {/* eslint-disable-next-line @next/next/no-img-element -- the sizes are already cut */}
+            <img
+              src="/img/photo-f61852721.webp"
+              srcSet="/img/photo-f61852721-500.webp 500w, /img/photo-f61852721-960.webp 960w, /img/photo-f61852721.webp 1280w"
+              sizes="100vw"
+              width={1280}
+              height={853}
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div className={styles.closeCard}>
             <h2 id="try-heading" className={styles.closeTitle}>
               {t("Teste com quatro fotos de exemplo", "Try it with four example photos")}
             </h2>
@@ -228,7 +285,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               {t("Sem instalar nada. As fotos de exemplo respondem na hora; as suas, depois de baixar o modelo uma vez.", "Nothing to install. The example photos answer straight away; your own, once the model has downloaded.")}
             </p>
             <div className={styles.ctaRow}>
-              <Link href={demo} className={`${styles.cta} ${styles.closeCta}`}>
+              <Link href={demo} className={`${styles.cta} ${styles.ctaSolid}`}>
                 {t("Testar a demo", "Try the demo")}
               </Link>
               <a href={github} className={styles.textLink}>
@@ -238,6 +295,19 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
       </main>
+
+      <footer className={styles.footer}>
+        <div className={`${styles.wrap} ${styles.footRow}`}>
+          <span className={styles.footBrand}>Lumos</span>
+          <a href={github}>{t("Código no GitHub", "Code on GitHub")}</a>
+        </div>
+        <p className={`${styles.wrap} ${styles.credits}`}>
+          {t("Fotos", "Photos")}: <a href="https://commons.wikimedia.org/wiki/File:Sunflowers_field_in_Cholula.jpg">Lizbeth Vargas Cabrera</a> (
+          <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),{" "}
+          <a href="https://commons.wikimedia.org/wiki/File:Through_the_leaves_(Unsplash).jpg">Devil_Jameson</a> (CC0), Wikimedia Commons
+        </p>
+        <p className={styles.wordmark} data-word="Lumos" aria-hidden="true" />
+      </footer>
     </>
   );
 }
